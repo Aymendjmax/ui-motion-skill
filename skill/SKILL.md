@@ -1,0 +1,27 @@
+---
+name: ui-motion-video
+description: Build programmatic UI-motion videos (ads, shorts, product promos) on HTML canvas that look hand-crafted. Use when the user asks for an ad, short, promo, explainer or animated UI video made with code.
+---
+# UI Motion Video
+
+الفيديو دالة: `render(frame) → صورة`. كل شيء يُحسب من رقم الإطار، بلا حالة متراكمة، فيمكن القفز لأي إطار وتصديره.
+
+## خط العمل
+1. افهم الطلب والهوية: `01-workflow/brief.md`
+2. النص الصوتي وتوقيت كلماته: `01-workflow/voice-timing.md`
+3. خطط المشاهد وتسليمها لبعضها: `04-scenes/scene-building.md`
+4. نفّذ كل مشهد بالمنحنيات والقواعد
+5. افحص: `08-quality/`
+
+## الفهرس
+| المجلد | المحتوى | الكود |
+|---|---|---|
+| 02-motion | منحنيات الحركة والسرعة، تمويه الحركة | examples/curves.js, blur.js |
+| 03-transitions | الأشكال المتقطعة وباقي الانتقالات | examples/transitions.js |
+| 04-scenes | بناء المشاهد، الطبقات، الخلفيات | examples/depth.js |
+| 05-elements | العناصر والتحوّل | examples/morph.js |
+| 06-camera | حركة الكاميرا | examples/camera.js |
+| 07-text | الخط، دخول وخروج النص | examples/text.js |
+
+## قاعدة أساسية
+الأمثلة **فلسفة لا قالب**. الألوان والعناصر والخط والمشاهد تُشتق من هوية كل مشروع. الاستثناء النسبي: أنماط أنيميشن النص، فهي تُعاد كما هي غالبًا. لا تكرر تسلسل المشاهد نفسه بين فيديوين.
