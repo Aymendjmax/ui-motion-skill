@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "deterministic-text-motion",
+  "implementation": "../../primitives/text-motion.js",
+  "board_adapter": "../../primitives/text-motion.js#textMotionBoardKeys",
+  "presets": [
+    {"id":"word-blur-up","layer":"primitive","category":"text","roles":["type","subject"],"motion_role":"reveal","granularity":"words","use_for":["voiceover emphasis","editorial explainer"],"avoid_for":["dense paragraphs","rapid factual lists"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"fade-up-words","layer":"primitive","category":"text","roles":["type"],"motion_role":"reveal","granularity":"words","use_for":["clean editorial entrance"],"avoid_for":["high urgency"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"masked-line-rise","layer":"primitive","category":"text","roles":["type","subject"],"motion_role":"reveal","granularity":"line","use_for":["titles","section headers"],"avoid_for":["body copy"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"character-blur-reveal","layer":"primitive","category":"text","roles":["type"],"motion_role":"softness","granularity":"chars","use_for":["cinematic title"],"avoid_for":["long Arabic paragraphs"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"typewriter","layer":"primitive","category":"text","roles":["type"],"motion_role":"reveal","granularity":"chars","use_for":["literal typing","terminal UI"],"avoid_for":["luxury titles"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"tracking-expand","layer":"primitive","category":"text","roles":["type"],"motion_role":"softness","granularity":"whole","use_for":["brand title"],"avoid_for":["body copy"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"scale-pop","layer":"primitive","category":"text","roles":["type","accent"],"motion_role":"emphasis","granularity":"whole","use_for":["single-word emphasis","confirmation"],"avoid_for":["every title"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"bounce-text","layer":"primitive","category":"text","roles":["type","accent"],"motion_role":"emphasis","granularity":"whole","use_for":["playful impact"],"avoid_for":["serious editorial"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"word-slide-up","layer":"primitive","category":"text","roles":["type"],"motion_role":"urgency","granularity":"words","use_for":["short social caption"],"avoid_for":["slow cinematic reveal"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"soft-focus-in","layer":"primitive","category":"text","roles":["type"],"motion_role":"softness","granularity":"whole","use_for":["quiet transition"],"avoid_for":["high-energy hook"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"flicker-in","layer":"primitive","category":"text","roles":["type","accent"],"motion_role":"urgency","granularity":"whole","use_for":["digital accent"],"avoid_for":["readability-critical copy"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"},
+    {"id":"rotate-rise","layer":"primitive","category":"text","roles":["type"],"motion_role":"reveal","granularity":"whole","use_for":["casual kinetic entrance"],"avoid_for":["formal body copy"],"evidence":"browser-study-adapted","runtime":"deterministic-canvas"}
+  ]
+}

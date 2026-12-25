@@ -9,3 +9,18 @@
 | Exit | blur, scale 1.07, rise 4px, faster than entrance | `focusWord` with `out` |
 
 No more than 2-3 patterns in a short video.
+
+## Preset library
+
+For reusable text motion, use `text-motion-presets.md` and `../primitives/text-motion.js`. The preset is selected after the motion role, not before it. The preset catalog is also available as `../library/index/text-motion.json` for metadata-first selection.
+
+Every selected preset must record:
+
+- preset ID and motion role;
+- granularity: whole layer, line, word, or character;
+- duration and stagger;
+- properties being changed: position, opacity, blur, scale, rotation, or tracking;
+- `use_for` and `avoid_for` decision;
+- a generated board with arrows, numbered steps, and a legend.
+
+Do not translate a browser CSS preview into runtime code. Use the independent deterministic Canvas implementation and validate it at arbitrary frames, including RTL and mixed-script text.
