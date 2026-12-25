@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "catalog": "index/catalog.json",
+  "cache_policy": {
+    "content_addressed": "sha256",
+    "deduplicate": true,
+    "lock_requests": true,
+    "allow_unmatched_fetch": false,
+    "default_mode": "direct-read"
+  },
+  "sources": [
+    {
+      "id": "local-private-library",
+      "kind": "local",
+      "root": "../../reference-packs/library",
+      "license": "private-reference",
+      "visibility": "private",
+      "enabled": true
+    },
+    {
+      "id": "private-http-source",
+      "kind": "http",
+      "base_url": null,
+      "license": "private-reference",
+      "visibility": "private",
+      "enabled": false,
+      "configure_with": "UI_MOTION_LIBRARY_URL"
+    }
+  ]
+}

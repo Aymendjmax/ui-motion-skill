@@ -1,4 +1,9 @@
 project/
 __pycache__/
+*.py[cod]
 *.mp4
 .env
+.cache/
+.ui-motion/
+ui-motion-cache/
+*.lock
