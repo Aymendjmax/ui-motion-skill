@@ -1,0 +1,87 @@
+project: semantic-product-story
+fps: 30
+
+message_map:
+  promise: one product reduces a fragmented workflow
+  audience: product-minded operators
+  action: try the product
+
+attention:
+  - from: 0
+    through: 36
+    primary: hook-word
+    secondary: []
+    forbidden_motion: [background]
+    handoff_to: action-pill
+  - from: 36
+    through: 84
+    primary: action-pill
+    secondary: [support-word]
+    forbidden_motion: [background-icons]
+    handoff_to: command-bar
+  - from: 84
+    through: 150
+    primary: command-bar
+    secondary: [cursor]
+    forbidden_motion: [logo]
+    handoff_to: progress
+  - from: 150
+    through: 186
+    primary: progress
+    secondary: []
+    forbidden_motion: [background-icons]
+    handoff_to: logo
+
+continuity:
+  - id: action-pill
+    semantic_identity: unified product action
+    appears_in: [scene-02, scene-03]
+    roles:
+      scene-02: highlighted word
+      scene-03: command origin
+    handoff:
+      preserve_position: true
+      preserve_direction: true
+      preserve_velocity: true
+      preserve_color: true
+      preserve_scale_relationship: false
+
+tracks:
+  - id: hook-word
+    role: reveal
+    curve: expoOut
+    from: 0
+    to: 18
+    focus_from: 18
+    focus_to: 36
+  - id: action-pill
+    role: transformation
+    curve: cubicInOut
+    from: 30
+    to: 66
+    focus_from: 66
+    focus_to: 84
+    handoff: true
+  - id: command-bar
+    role: continuity
+    curve: monoSpline
+    from: 78
+    to: 112
+    focus_from: 112
+    focus_to: 150
+    inherited_from: action-pill
+    handoff: true
+  - id: progress
+    role: confirmation
+    curve: cubicOut
+    from: 138
+    to: 156
+    focus_from: 156
+    focus_to: 174
+  - id: logo
+    role: reveal
+    curve: cubicInOut
+    from: 168
+    to: 186
+    focus_from: 186
+    focus_to: 240
