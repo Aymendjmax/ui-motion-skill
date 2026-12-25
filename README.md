@@ -21,3 +21,6 @@
 
 ## السكيل
 المسودة الأولى في مجلد [`skill/`](skill/SKILL.md).
+
+## المكتبة
+دُمجت مكتبة المهارات في [`skill/library/`](skill/library/README.md) (خاصة، لا تُنشر).

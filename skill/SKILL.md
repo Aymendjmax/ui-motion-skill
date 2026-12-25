@@ -22,6 +22,7 @@ description: Build programmatic UI-motion videos (ads, shorts, product promos) o
 | 05-elements | العناصر والتحوّل | examples/morph.js |
 | 06-camera | حركة الكاميرا | examples/camera.js |
 | 07-text | الخط، دخول وخروج النص | examples/text.js |
+| library | 216 دليل مرجعي مصنفة حسب النوع: [الجدول](library/README.md) | — |
 
 ## قاعدة أساسية
 الأمثلة **فلسفة لا قالب**. الألوان والعناصر والخط والمشاهد تُشتق من هوية كل مشروع. الاستثناء النسبي: أنماط أنيميشن النص، فهي تُعاد كما هي غالبًا. لا تكرر تسلسل المشاهد نفسه بين فيديوين.
