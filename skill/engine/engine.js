@@ -9,7 +9,8 @@
   const load = src => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('image: ' + src.slice(0, 60))); i.src = src; });
   function create(o) {
     const host = window.FOOTAGE || null;                 // injected by overlay.py
-    const W = host?.width ?? o.width ?? 1920, H = host?.height ?? o.height ?? 1080;
+    const size = window.FORMAT || null;                  // injected by export.py / qa.py --size
+    const W = host?.width ?? size?.width ?? o.width ?? 1920, H = host?.height ?? size?.height ?? o.height ?? 1080;
     const fps = host?.fps ?? o.fps ?? 30, duration = host?.duration ?? o.duration;
     const total = Math.round(duration * fps);
     const canvas = document.getElementById('c') || document.body.appendChild(Object.assign(document.createElement('canvas'), { id: 'c' }));
@@ -17,7 +18,10 @@
     const out = canvas.getContext('2d');
     const buffer = () => Object.assign(document.createElement('canvas'), { width: W, height: H }).getContext('2d');
     const sub = buffer(), acc = buffer(), images = {};
-    const info = { W, H, fps, total, images, safe: o.safe || [], footage: !!host, unit: Math.min(W, H) / 100 };
+    const info = { W, H, fps, total, images, safe: o.safe || [], footage: !!host, unit: Math.min(W, H) / 100, portrait: H > W };
+    // content area for text and key elements. 9:16 leaves room for app UI (approximate; check the target platform)
+    const m = H / W > 1.5 ? [.12, .08, .20, .06] : [.05, .05, .05, .05];   // top right bottom left
+    info.area = { x: W * m[3], y: H * m[0], w: W * (1 - m[1] - m[3]), h: H * (1 - m[0] - m[2]) };
 
     function paint(ctx, f) {
       const t = f / fps;
@@ -54,5 +58,5 @@
     Object.assign(window, { FPS: fps, TOTAL: total, render, ready });
     return { render, info };
   }
-  window.Motion = { create };
+  (window.Motion ||= {}).create = create;
 })();

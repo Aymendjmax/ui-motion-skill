@@ -3,10 +3,12 @@
 import argparse, base64, pathlib, subprocess
 from playwright.sync_api import sync_playwright
 p = argparse.ArgumentParser(description=__doc__); p.add_argument("page"); p.add_argument("--out", default="out.mp4")
-p.add_argument("--audio"); p.add_argument("--still", type=int, help="export only this frame as PNG"); a = p.parse_args()
+p.add_argument("--audio"); p.add_argument("--size", help="WxH, e.g. 1080x1920 (engine pages)"); p.add_argument("--still", type=int, help="export only this frame as PNG"); a = p.parse_args()
 def shot(g, f): return base64.b64decode(g.evaluate("f=>{window.render(f);return document.getElementById('c').toDataURL('image/png')}", f).split(",")[1])
 with sync_playwright() as pw:
-    b = pw.chromium.launch(); g = b.new_page(); g.goto(pathlib.Path(a.page).resolve().as_uri()); g.wait_for_function("window.render && window.TOTAL")
+    b = pw.chromium.launch(); g = b.new_page()
+    if a.size: g.add_init_script("window.FORMAT={width:%s,height:%s}" % tuple(a.size.split("x")))
+    g.goto(pathlib.Path(a.page).resolve().as_uri()); g.wait_for_function("window.render && window.TOTAL")
     g.evaluate("document.fonts.ready.then(()=>window.ready)")
     if a.still is not None: open(a.out, "wb").write(shot(g, a.still))
     else:

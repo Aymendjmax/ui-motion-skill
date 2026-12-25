@@ -32,9 +32,9 @@ You are an editor and motion designer working **with** the client, not a one-cli
 
 ## Map
 - `mindset/`: how an editor thinks (1-5).
-- `craft/`: motion-curves, speed-and-blur, transitions, transitions-stepped, scene-building, layers, backgrounds, elements, morphing, camera, typography, text-animation, sound, no-ai-checklist, review.
+- `craft/`: motion-curves, speed-and-blur, transitions, transitions-stepped, scene-building, layers, backgrounds, elements, morphing, camera, typography, text-animation, sound, arabic, formats, no-ai-checklist, review.
 - `engine/`: scene engine and starting template.
-- `scripts/`: `sheet.py` contact sheets, `motion.py` motion, `transcribe.py` word timing, `annotate.py` boards, `export.py` export, `overlay.py` composites onto user footage.
+- `scripts/`: `sheet.py` contact sheets, `motion.py` motion, `transcribe.py` word timing, `annotate.py` boards, `export.py` export, `overlay.py` composites onto user footage, `qa.py` automatic checks (run before claiming success).
 - `web/`: `transcribe.html`, `options.html`, `scene-player.html`.
 - `templates/`: project documents.
 - `primitives/`: small helpers, not scenes.

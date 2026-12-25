@@ -11,7 +11,7 @@ skill/
   mindset/      how an editor thinks
   craft/        motion, transitions, scenes, text, quality
   engine/       scene engine and template
-  scripts/      compositing over footage, contact sheets, motion analysis, word timing, boards, export
+  scripts/      compositing over footage, quality checks, contact sheets, motion analysis, word timing, boards, export
   web/          transcription page, option picker, scene player
   templates/    project documents
   primitives/   small helper functions
