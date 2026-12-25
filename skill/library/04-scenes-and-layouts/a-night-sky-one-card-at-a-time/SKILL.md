@@ -12,14 +12,14 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
 #### A  night  sky, one  card at  a  time with  Claude  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
 ![the reel the same reel on a monitor](assets/image-0002.jpeg)
@@ -31,7 +31,7 @@ One AI host tells a 53-second story. Every sentence lands on a new card, a numbe
 
 **11  prompts 8  takes,  1  voice 16  scenes**
 
-### الصفحة 2
+### Page 2
 
 #### 53  seconds, 16  scenes  
 
@@ -113,15 +113,15 @@ She talks the whole time. The picture changes on every sentence: a card, a count
 
 Black = a card or a picture tells the line for her.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0015.jpeg)
+![Embedded image from page 3](assets/image-0015.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0016.webp)
+![Embedded image from page 3](assets/image-0016.webp)
 
 1. **A story of about 140 words**
 
@@ -147,7 +147,7 @@ Whooshes, a few pops and thuds, risers, a click, and a beat.
 
 It writes the Python that draws, cuts and mixes every frame.
 
-### الصفحة 4
+### Page 4
 
 #### Eight  clips, one  story  
 
@@ -181,7 +181,7 @@ Write a[55]-second story told by[an invented teacher who built a telescope in he
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Look  at  the clothes  first  
 
@@ -194,7 +194,7 @@ Each clip starts from a still picture. We made four clips before we noticed the 
 *first  try in  use*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0018.jpeg)
+![Embedded image from page 5](assets/image-0018.jpeg)
 
 Fix the picture, not the video.Flow’s image edit changed only her top: same face, same yard, same pose. Picture edits cost nothing, so we did it for all three places and shot the eight clips again.  
 
@@ -208,7 +208,7 @@ Edit my picture. Keep exactly the same woman, face, hair, pose, place, light and
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Three  places, eight  clips  
 
@@ -246,7 +246,7 @@ Create one 8-second video, 9:16, with sound, from my picture as the first frame.
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### The  voice runs  in  one  piece  
 
@@ -255,7 +255,7 @@ Her eight clips play one after another at normal speed. The cards and cuts wait 
 **1 2 3 4 5 6 7 8**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 **0 s
 53.2 s**  
@@ -276,7 +276,7 @@ Here are my eight clips[V1.mp4 to V8.mp4]and the story. Put the voices one after
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Night  navy and  amber  
 
@@ -322,7 +322,7 @@ Make the look for my reel from its story: [a backyard at night]. Two colours: [n
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Numbers  that roll  in  
 
@@ -366,23 +366,23 @@ Make a rolling counter for “[$115]”. Every digit is its own wheel that turns
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Every  word fully  readable  
 
 Small labels sit in chips with an icon. On our first pass the icon covered the last letter: “in the garag”. Now each chip measures its own words before it is drawn.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0029.jpeg)
+![Embedded image from page 10](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.jpeg)
+![Embedded image from page 10](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0031.jpeg)
+![Embedded image from page 10](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0032.jpeg)
+![Embedded image from page 10](assets/image-0032.jpeg)
 
 Lines never touch.“the next evening” and THE WHOLE CLASS were only 27 px apart and looked stacked. Now there are at least 75 px between them.  
 
@@ -398,7 +398,7 @@ Before drawing a chip, measure its words in the font and make the chip wide enou
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Moves  without a  single  pop  
 
@@ -454,7 +454,7 @@ Write a check that compares every frame of my video with the next one in 64-pixe
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A  sound  for every  move  
 
@@ -490,7 +490,7 @@ Make the sound for my reel. Voice: [voice.wav]. Sounds: the folder [sounds]. Lis
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Then  put  it on  a  monitor  
 
@@ -539,7 +539,7 @@ Put my finished reel[reel.mp4]on the monitor in my room[room passes]. The screen
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Now  all  of  it  
 
@@ -566,7 +566,7 @@ Render a small version first and run the pop check on every frame before you sho
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Every “first pass” in this guide really happened.
 
-### الصفحة 15
+### Page 15
 
 
 ![Before  youpost  it](assets/image-0041.jpeg)
@@ -575,7 +575,7 @@ Be honest with yourself: the first try won’t be perfect. Ours wasn’t either.
 *Before  youpost  it*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0042.webp)
+![Embedded image from page 15](assets/image-0042.webp)
 
 Check the clothes in the first picture.Smooth and fitted, closed shoes, before any clip is made.  
 

@@ -1,6 +1,6 @@
-# العناصر
-مفردات شائعة: بطاقات، فقاعات محادثة، مؤشرات بأسماء، شريط أدوات، صور رمزية، ملاحظات، شارات، بلاطات مدارية. اختر ما يمثّل **منتج المستخدم**.
-- لكل جزء حركته: سهم المؤشر يدور عند الدخول ونقاط الكتابة تتموج.
-- عدة عناصر: مسار مشترك مفهوم (مدار، صف، اندفاع)، بلا عشوائية غير مثبتة (استعمل بذرة).
-- المدار: دوران سريع يتباطأ (~220°) + انجراف لا يتوقف + تنفّس 5% في القطر، والنص ثابت في الوسط.
-- أصول المستخدم فقط؛ ارسم الباقي بالكود.
+# Elements
+Common vocabulary: cards, chat bubbles, named cursors, toolbars, avatars, notes, badges, orbiting tiles. Choose what represents **the user's product**.
+- Parts have their own motion: a cursor arrow rotates on entry, typing dots wave.
+- Many items share a readable path (orbit, row, burst); any randomness is seeded.
+- Orbit: fast spin that slows (~220°), endless drift, 5% radius breathing, still text in the middle.
+- Use only the user's assets; draw the rest in code.

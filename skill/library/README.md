@@ -1,24 +1,24 @@
-# مكتبة المراجع (216 دليلًا)
+# Reference library (216 guides)
 
-مراجع خاصة من طرف ثالث: **لا تُنشر**. اقرأ عقلية الممنتج أولًا، ثم افتح فقط الدليل أو الدليلين الأقرب للقطة، وخذ الفكرة لا الشكل.
-التصنيف حسب العنوان، فراجعه عند الحاجة.
+Private third-party references: **do not publish**. Read the mindset first, open only the one or two guides closest to your shot, and take the idea, not the look.
+Sorted by title, so verify when in doubt.
 
-| القسم | العدد |
+| Section | Count |
 |---|---|
-| [القصة والهوك](#00-story-and-hooks) | 24 |
-| [سير عمل المونتاج](#01-editing-workflow) | 102 |
-| [الحركة بالكود](#02-motion-in-code) | 10 |
-| [الانتقالات والإيقاع](#03-transitions-and-rhythm) | 5 |
-| [بناء المشاهد](#04-scenes-and-layouts) | 20 |
-| [العناصر و3D](#05-elements-and-3d) | 5 |
-| [النص والكابشن](#07-text-and-captions) | 22 |
-| [إعلانات التطبيقات والمنتجات](#brand-and-app-ads) | 24 |
-| [عام (خارج المونتاج)](#lifestyle-and-learning) | 4 |
+| [Story and hooks](#00-story-and-hooks) | 24 |
+| [Editing workflow](#01-editing-workflow) | 102 |
+| [Motion in code](#02-motion-in-code) | 10 |
+| [Transitions and rhythm](#03-transitions-and-rhythm) | 5 |
+| [Scenes and layouts](#04-scenes-and-layouts) | 20 |
+| [Elements and 3D](#05-elements-and-3d) | 5 |
+| [Text and captions](#07-text-and-captions) | 22 |
+| [Brand and app ads](#brand-and-app-ads) | 24 |
+| [General (not editing)](#lifestyle-and-learning) | 4 |
 
 <a id="00-story-and-hooks"></a>
-## القصة والهوك
+## Story and hooks
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [One rhythm, two stories, with Claude](00-story-and-hooks/one-rhythm-two-stories-with-claude/SKILL.md) | rebuild-and-restyle |
 | [A photo story where every cut has a reason, with Claude](00-story-and-hooks/a-photo-story-where-every-cut-has-a-reason-with-claude/SKILL.md) | photo-and-image-stories |
@@ -46,9 +46,9 @@
 | [One story, one picture per line](00-story-and-hooks/one-story-one-picture-per-line/SKILL.md) | photo-and-image-stories |
 
 <a id="01-editing-workflow"></a>
-## سير عمل المونتاج
+## Editing workflow
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [A keyboard that opens four edits](01-editing-workflow/a-keyboard-that-opens-four-edits/SKILL.md) | short-form-reels |
 | [A laptop reel with a live timer strip](01-editing-workflow/a-laptop-reel-with-a-live-timer-strip/SKILL.md) | short-form-reels |
@@ -154,9 +154,9 @@
 | [Talking head to a 28-second reel](01-editing-workflow/talking-head-to-a-28-second-reel/SKILL.md) | short-form-reels |
 
 <a id="02-motion-in-code"></a>
-## الحركة بالكود
+## Motion in code
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [A keyboard, made only of code](02-motion-in-code/a-keyboard-made-only-of-code/SKILL.md) | code-and-screen-design |
 | [A luxury watch, made only of code](02-motion-in-code/a-luxury-watch-made-only-of-code/SKILL.md) | code-and-screen-design |
@@ -170,9 +170,9 @@
 | [Storyboard to 3D motion ad](02-motion-in-code/storyboard-to-3d-motion-ad/SKILL.md) | animation-and-3d |
 
 <a id="03-transitions-and-rhythm"></a>
-## الانتقالات والإيقاع
+## Transitions and rhythm
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [10 effects in one reel, with Claude](03-transitions-and-rhythm/10-effects-in-one-reel-with-claude/SKILL.md) | short-form-reels |
 | [Six skills, cut to a real song](03-transitions-and-rhythm/six-skills-cut-to-a-real-song/SKILL.md) | short-form-reels |
@@ -181,9 +181,9 @@
 | [Swap the colour, keep her red](03-transitions-and-rhythm/swap-the-colour-keep-her-red/SKILL.md) | rebuild-and-restyle |
 
 <a id="04-scenes-and-layouts"></a>
-## بناء المشاهد
+## Scenes and layouts
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [Sketch on the left, movie on the right, with Claude](04-scenes-and-layouts/sketch-on-the-left-movie-on-the-right-with-claude/SKILL.md) | raw-to-finished-edits |
 | [Cook up a poster for every line, with Claude](04-scenes-and-layouts/cook-up-a-poster-for-every-line-with-claude/SKILL.md) | brand-and-personal-stories |
@@ -207,9 +207,9 @@
 | [Talking head to a reel that shows it](04-scenes-and-layouts/talking-head-to-a-reel-that-shows-it/SKILL.md) | short-form-reels |
 
 <a id="05-elements-and-3d"></a>
-## العناصر و3D
+## Elements and 3D
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [A mascot that walks out of the post](05-elements-and-3d/a-mascot-that-walks-out-of-the-post/SKILL.md) | animation-and-3d |
 | [A founder reel with a robot editor](05-elements-and-3d/a-founder-reel-with-a-robot-editor/SKILL.md) | short-form-reels |
@@ -218,9 +218,9 @@
 | [A reel with a 3D mascot](05-elements-and-3d/a-reel-with-a-3d-mascot/SKILL.md) | short-form-reels |
 
 <a id="07-text-and-captions"></a>
-## النص والكابشن
+## Text and captions
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [Type that wraps around you, with Claude](07-text-and-captions/type-that-wraps-around-you-with-claude/SKILL.md) | typography-and-graphics |
 | [A podcast for two, word by word](07-text-and-captions/a-podcast-for-two-word-by-word/SKILL.md) | podcast-edits |
@@ -246,9 +246,9 @@
 | [Words that move around him](07-text-and-captions/words-that-move-around-him/SKILL.md) | rebuild-and-restyle |
 
 <a id="brand-and-app-ads"></a>
-## إعلانات التطبيقات والمنتجات
+## Brand and app ads
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [Turn four sentences into a moving app ad, with Claude](brand-and-app-ads/turn-four-sentences-into-a-moving-app-ad-with-claude/SKILL.md) | apps-and-saas |
 | [A coffee shop ad in six looks](brand-and-app-ads/a-coffee-shop-ad-in-six-looks/SKILL.md) | business-and-commercials |
@@ -276,9 +276,9 @@
 | [Rebuild an ad from its before-after](brand-and-app-ads/rebuild-an-ad-from-its-before-after/SKILL.md) | rebuild-and-restyle |
 
 <a id="lifestyle-and-learning"></a>
-## عام (خارج المونتاج)
+## General (not editing)
 
-| الدليل | الفئة الأصلية |
+| Guide | Original category |
 |---|---|
 | [Walk a new city like a local, with Claude](lifestyle-and-learning/walk-a-new-city-like-a-local-with-claude/SKILL.md) | travel-and-local-guides |
 | [Pick your guitar back up, with Claude](lifestyle-and-learning/pick-your-guitar-back-up-with-claude/SKILL.md) | general-guides |

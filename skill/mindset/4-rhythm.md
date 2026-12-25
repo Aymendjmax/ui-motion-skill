@@ -1,7 +1,7 @@
-# الإيقاع
-- ارسم خريطة طاقة قبل التنفيذ: لكل جملة 1–5. لا تتجاوز 3 ذروات متتالية.
-- بعد الفوضى **نَفَس**: كلمة واحدة على فراغ.
-- حدث بصري (دخول، تبديل، نبضة) كل ثانية تقريبًا؛ في الفيديو المدروس وسيط الفاصل بين القمم الكبيرة 26 إطارًا @30fps (قياس آلي لفيديو واحد).
-- المدد غير متساوية: قصير، قصير، طويل.
-- الكشف الكبير يسبقه هدوء، ويأخذ أقوى انتقال في الفيديو.
-- الشعار الأخير يثبت ثانيتين.
+# Rhythm
+- Draw an energy map first: 1-5 per line. No more than 3 peaks in a row.
+- After chaos, a **breath**: one word on empty space.
+- A visual event roughly every second; in the studied video the median gap between large peaks was 26 frames at 30fps (automatic measure, one video).
+- Unequal durations: short, short, long.
+- Calm before the big reveal, which gets the strongest transition.
+- The final logo holds two seconds.

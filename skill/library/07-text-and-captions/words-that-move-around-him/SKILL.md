@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built from a 4K talk: a new room in 3D
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the before/after you just watched was built from a 4K talk: a new room in 3D
 *BEFORE: THE STORYBOARD AFTER: THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A 4K talk that fits the reference line by line.**
 
@@ -52,7 +52,7 @@ How the before/after you just watched was built from a 4K talk: a new room in 3D
 
 04. **His voice cleaned, 50 quiet effects. No music added.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE RAW  
 
@@ -61,7 +61,7 @@ STEP 01 / 10  ·  THE RAW
 Use footage you’re allowed to rework: yours or a client’s. Choose it by shape, not by topic. Text needs air around the head, so people at a desk behind a mic didn’t work here. This talk’s intro follows the referencesentence by sentence, in 4K, with three camera angles.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 THE RAW: A WIDE 4K FRAME, ROOM TO CROP AND TO CUT OUT  
 
@@ -75,7 +75,7 @@ Transcribe this reel. Here are talks I’m allowed to use. Which one has the sam
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE RAW  
 
@@ -109,7 +109,7 @@ A brightness threshold grabs his hands and misses the letters while they slide. 
 
 ProPainter fills the hole over him. The wall and chair don’t move, so they come from a per-pixel median of frames where he isn’t on that pixel.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE ROOM  
 
@@ -145,7 +145,7 @@ The soft edge still carries his bright old wall. Pull its colour from inside him
 
 *THE NEW ROOM*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE ROOM  
 
@@ -154,7 +154,7 @@ STEP 04 / 10  ·  THE ROOM
 Two backgrounds in Blender: curtains with a plant’s shadow, and a warm room with a lamp. A blurred plant in front of him gets its own layer. Render them larger than the frame, so they can drift with the camera. Then match him to the room.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 
 ![THE ROOM](assets/image-0013.webp)
@@ -176,7 +176,7 @@ Two backgrounds in Blender: curtains with a plant’s shadow, and a warm room wi
 
 **HIS OWN COLOURS**
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE WORDS  
 
@@ -214,7 +214,7 @@ A whip along the tilt. A small line, then “none” in red glass.
 9.0 S
 A dashed box draws itself, line by line, last word big italic.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE WORDS  
 
@@ -252,7 +252,7 @@ STEP 06 / 10  ·  THE WORDS
 
 Words arrive when he says them.Each has its own frame from the transcript, then a few frames of blur-in. Small text gets a soft shade where it crosses his shirt.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE WORDS  
 
@@ -276,7 +276,7 @@ Each point holds position, size, rotation, turn, blur and opacity, with a smooth
 
 The words are drawn before him, so they go behind the cap by themselves.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -289,7 +289,7 @@ Demucs separates it. His video’s own whooshes under the caption stay behind in
 THE SOUND MAP: 50 EFFECTS IN 11.4 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **BOOM**  
 
@@ -311,7 +311,7 @@ DETAILS 19–30 dB under: paper, air, a soft shine
 
 Effects follow what the picture does, not every word. No pops, no bubbles. One master at −14 LUFS. No music: add yours in the app.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -345,7 +345,7 @@ Storyboard left, edit right, one call to action under them, the edit’s sound.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -367,7 +367,7 @@ Your cover frame: mouth closed, eyes open, every line finished.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

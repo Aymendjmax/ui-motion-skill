@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: seven lines in one AI narrator voice, ni
 *ONE OF NINE PICTURES*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: seven lines in one AI narrator voice, ni
 
 **04.74 sounds and a small B-minor score, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -72,7 +72,7 @@ Copy the shape of an edit, not its words. The reel we liked ran six scenes on on
 SEVEN LINES, SIX SCENES, 49 WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **megaphone bulb eyes frame hearts quote**  
 
@@ -112,7 +112,7 @@ Write a 7-line voiceover, under 16 seconds, on one idea: [your idea]. Line 1 is 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE VOICE  
 
@@ -123,7 +123,7 @@ Chatterbox reads each line in one cloned male voice, three or four times. Speech
 THE PICTURE LEADS THE VOICE BY 0.22 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-02.webp)
+![Vector figure from page 4](assets/diagram-page-004-02.webp)
 
 **megaphone bulb eyes**  
 
@@ -160,7 +160,7 @@ Read each line 3 times with Chatterbox in this voice [ref.wav]. Transcribe every
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE PICTURES  
 
@@ -204,7 +204,7 @@ Nano Banana only makes 1:1, 9:16, 16:9, 3:4 and 4:3. A 4:5 request just stops.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE CUT-OUTS  
 
@@ -213,7 +213,7 @@ STEP 04 / 11  ·  THE CUT-OUTS
 A key that measures distance from the backdrop colour keeps the magenta drop shadows as a pink rim. Measuring how magenta a pixel is, min(R, B) − G, takes the shadows too and leaves silver silver.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
 ![MAGENTA KEY: CLEAN](assets/image-0010.webp)
@@ -257,7 +257,7 @@ Cut these out. Silver on magenta: key on min(R, B) − G so the shadows go too, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  SCENES 1 + 2  
 
@@ -293,7 +293,7 @@ Its glow pulses on the word. HOOK, STORY and PAYOFF draw out on leader lines in 
 
 “change” types at 0.045 s a letter behind a caret, then lifts and shrinks so “the way they watch.” can land under it.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  SCENE 3  
 
@@ -337,7 +337,7 @@ Her portrait sits under two torn sheets of paper. The gap between them is the wh
 
 A ragged edge from a random walk, a white fibre rim, a soft shadow on her face, and a real tearing sound under the move.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  SCENE 4  
 
@@ -373,7 +373,7 @@ Inside the glass circle the page is redrawn 1.55× bigger with a faint cool tint
 
 The magnifier glides in over his phone as the word is said, with a glass ting.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  SCENES 5 + 6  
 
@@ -415,7 +415,7 @@ The first quote was 4 lines of 42 px. Shrunk onto a monitor inside a phone feed,
 
 Dark bars wipe in under “never chases the whole feed.” “stays.” is a script word with a swash drawn on after it.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE TRANSITIONS  
 
@@ -480,7 +480,7 @@ The first render zoomed into the bulb through a radial blur and melted into the 
 
 Each slide gets motion blur from how far it moves in one frame: sharp when slow, streaked at its fastest.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE MONITOR  
 
@@ -525,7 +525,7 @@ Graphite wall, blue dusk through the window, a paper lantern beside the monitor.
 
 “Comment CLAUDE for the full guide” sits about 40 px over the monitor’s top edge, never on the edit.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -534,7 +534,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 74 SOUNDS AND A SCORE IN 16.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 **AIR**  
 
@@ -561,7 +561,7 @@ the beat starts on the bulb and drops out under the quote
 THE WORD CHECK: EVERY WORD OVER THE REST BY 7.4 DB OR MORE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-04.webp)
+![Vector figure from page 13](assets/diagram-page-013-04.webp)
 
 30  
 
@@ -579,7 +579,7 @@ dB of voice over music + effects, per word (300 Hz–4 kHz) lowest: “reel” 7
 
 ##### −14 LUFS, true peak −1.7 dBTP. No tick on every word.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

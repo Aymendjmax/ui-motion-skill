@@ -12,7 +12,7 @@ vector_figure_crops: 7
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 
 ![Sketch on the left,](assets/image-0001.jpeg)
@@ -35,19 +35,19 @@ vector_figure_crops: 7
 *the  right,*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0004.webp)
+![Embedded image from page 1](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0005.webp)
+![Embedded image from page 1](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0006.jpeg)
+![Embedded image from page 1](assets/image-0006.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0007.jpeg)
+![Embedded image from page 1](assets/image-0007.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0008.webp)
+![Embedded image from page 1](assets/image-0008.webp)
 
 
 ![with Claude](assets/image-0009.webp)
@@ -63,7 +63,7 @@ The plan and the finished scene run side by side, through seven scenes.
 
 **7 scenes**
 
-### الصفحة 2
+### Page 2
 
 
 ![Two  films  in](assets/image-0010.webp)
@@ -115,12 +115,12 @@ Same place from the first frame to the last.
 We made it twice.The first reel is black and orange with paper cut-outs, the second one is purple with clay. Different topic, different look, the same edit. This guide shows both.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0013.jpeg)
+![Embedded image from page 2](assets/image-0013.jpeg)
 
-### الصفحة 3
+### Page 3
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 #### Seven stops, one trip  
 
@@ -141,7 +141,7 @@ The sketch, the finished scene, the words you hear. On the far right is the same
 *0.0 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0016.jpeg)
+![Embedded image from page 3](assets/image-0016.jpeg)
 
 A tree grows. The first big word lands on the grass.  
 
@@ -160,7 +160,7 @@ A tree grows. The first big word lands on the grass.
 *1.5 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0019.jpeg)
+![Embedded image from page 3](assets/image-0019.jpeg)
 
 The fruit pops open like a badge.  
 
@@ -179,7 +179,7 @@ The fruit pops open like a badge.
 *3.2 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0022.jpeg)
+![Embedded image from page 3](assets/image-0022.jpeg)
 
 A photo, and a hand that really does something.  
 
@@ -198,7 +198,7 @@ A photo, and a hand that really does something.
 *7.1 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0025.jpeg)
+![Embedded image from page 3](assets/image-0025.jpeg)
 
 A day counter runs from 1 to 12.  
 
@@ -217,7 +217,7 @@ A day counter runs from 1 to 12.
 *8.8 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0028.jpeg)
+![Embedded image from page 3](assets/image-0028.jpeg)
 
 One long shot. No cut.  
 
@@ -236,7 +236,7 @@ One long shot. No cut.
 *13.1 s*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0031.jpeg)
+![Embedded image from page 3](assets/image-0031.jpeg)
 
 Small machines: a flip board and a thermometer.  
 
@@ -249,19 +249,19 @@ Small machines: a flip board and a thermometer.
 *7*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0033.jpeg)
+![Embedded image from page 3](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0034.jpeg)
+![Embedded image from page 3](assets/image-0034.jpeg)
 
 All the earlier scenes come back, inside the cup.  
 
 **15.8 s**
 
-### الصفحة 4
+### Page 4
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-02.webp)
+![Vector figure from page 4](assets/diagram-page-004-02.webp)
 
 #### What you need  
 
@@ -282,15 +282,15 @@ Sounds and one song Whooshes, pops, paper, clicks. Only what you’re allowed to
 Claude Code It builds the page, takes a picture of every frame and mixes the sound.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0035.webp)
+![Embedded image from page 4](assets/image-0035.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0036.webp)
+![Embedded image from page 4](assets/image-0036.webp)
 
-### الصفحة 5
+### Page 5
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-03.webp)
+![Vector figure from page 5](assets/diagram-page-005-03.webp)
 
 #### Find a trip, not a topic  
 
@@ -330,7 +330,7 @@ Which picture from step 1 could come back at the very end?
 
 ```
 
-### الصفحة 6
+### Page 6
 
 
 ![0 s
@@ -398,7 +398,7 @@ Shorten long pauses, but cut only in silence and keep the whole last sound of ev
 
 ```
 
-### الصفحة 7
+### Page 7
 
 
 ![cut out](assets/image-0040.jpeg)
@@ -427,10 +427,10 @@ A ship, a hand and a coffee machine look like one film when they’re all made o
 *the picture*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0044.jpeg)
+![Embedded image from page 7](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0045.jpeg)
+![Embedded image from page 7](assets/image-0045.jpeg)
 
 
 ![in the reel](assets/image-0046.jpeg)
@@ -451,7 +451,7 @@ A ship, a hand and a coffee machine look like one film when they’re all made o
 *with a paper edge*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0049.jpeg)
+![Embedded image from page 7](assets/image-0049.jpeg)
 
 
 ![in the first reel](assets/image-0050.jpeg)
@@ -460,22 +460,22 @@ A ship, a hand and a coffee machine look like one film when they’re all made o
 *in the first reel*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0051.jpeg)
+![Embedded image from page 7](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0052.jpeg)
+![Embedded image from page 7](assets/image-0052.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0053.jpeg)
+![Embedded image from page 7](assets/image-0053.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0054.jpeg)
+![Embedded image from page 7](assets/image-0054.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0055.jpeg)
+![Embedded image from page 7](assets/image-0055.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0056.jpeg)
+![Embedded image from page 7](assets/image-0056.jpeg)
 
 One photo of a clay wall, six colors.Same bumps, same light.  
 
@@ -493,7 +493,7 @@ Add one picture of a plain wall of the same material. When everything is in [ass
 
 ```
 
-### الصفحة 8
+### Page 8
 
 
 ![Your  reel  is](assets/image-0057.webp)
@@ -516,13 +516,13 @@ Claude builds one page that can draw any moment of the video. You ask for pictur
 **render(205)**  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0059.jpeg)
+![Embedded image from page 8](assets/image-0059.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0060.jpeg)
+![Embedded image from page 8](assets/image-0060.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0061.jpeg)
+![Embedded image from page 8](assets/image-0061.jpeg)
 
 Any second, right away.Don’t like second 6? Claude fixes it and shows you that one picture, without building the rest again.  
 
@@ -546,20 +546,20 @@ Then write a script that opens the page, photographs every frame at[30] per seco
 
 ```
 
-### الصفحة 9
+### Page 9
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-04.webp)
+![Vector figure from page 9](assets/diagram-page-009-04.webp)
 
 #### Trace your own pictures  
 
 Our drawings aren’t drawn. Claude takes the finished cut-out, finds its outline and turns it into pencil lines. That’s why both sides have the same shapes.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0062.jpeg)
+![Embedded image from page 9](assets/image-0062.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0063.jpeg)
+![Embedded image from page 9](assets/image-0063.jpeg)
 
 
 ![the cut-out its outline on the page](assets/image-0064.jpeg)
@@ -568,7 +568,7 @@ Our drawings aren’t drawn. Claude takes the finished cut-out, finds its outlin
 *the cut-out its outline on the page*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0065.jpeg)
+![Embedded image from page 9](assets/image-0065.jpeg)
 
 It draws itself.Each line grows from its start to its end while the voice talks.  
 
@@ -594,7 +594,7 @@ The lines draw themselves while the voice talks and wobble a little every [4]fra
 
 ```
 
-### الصفحة 10
+### Page 10
 
 
 ![same trick,](assets/image-0066.jpeg)
@@ -623,7 +623,7 @@ Nobody can read a whole sentence and watch a ship at the same time. So the sente
 *typed along*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0070.jpeg)
+![Embedded image from page 10](assets/image-0070.jpeg)
 
 
 ![there it is](assets/image-0071.jpeg)
@@ -640,7 +640,7 @@ Nobody can read a whole sentence and watch a ship at the same time. So the sente
 *first reel:*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0073.jpeg)
+![Embedded image from page 10](assets/image-0073.jpeg)
 
 
 ![flat white letters](assets/image-0074.jpeg)
@@ -677,10 +677,10 @@ before the next line starts.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0075.jpeg)
+![Embedded image from page 11](assets/image-0075.jpeg)
 
 
 ![Let  the  story](assets/image-0076.webp)
@@ -697,55 +697,55 @@ before the next line starts.
 Something that belongs to the story runs over the whole card. When it’s gone, you’re somewhere else.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0078.jpeg)
+![Embedded image from page 11](assets/image-0078.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0079.jpeg)
+![Embedded image from page 11](assets/image-0079.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0080.jpeg)
+![Embedded image from page 11](assets/image-0080.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0081.jpeg)
+![Embedded image from page 11](assets/image-0081.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0082.jpeg)
+![Embedded image from page 11](assets/image-0082.jpeg)
 
 **Bushes push up, the next scene hangs under them.
 2.8 to 3.8 s**  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0083.jpeg)
+![Embedded image from page 11](assets/image-0083.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0084.jpeg)
+![Embedded image from page 11](assets/image-0084.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0085.jpeg)
+![Embedded image from page 11](assets/image-0085.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0086.jpeg)
+![Embedded image from page 11](assets/image-0086.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0087.jpeg)
+![Embedded image from page 11](assets/image-0087.jpeg)
 
 **A wave washes over the table, the ship is under it.
 8.6 to 9.4 s**  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0088.jpeg)
+![Embedded image from page 11](assets/image-0088.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0089.jpeg)
+![Embedded image from page 11](assets/image-0089.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0090.jpeg)
+![Embedded image from page 11](assets/image-0090.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0091.jpeg)
+![Embedded image from page 11](assets/image-0091.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0092.jpeg)
+![Embedded image from page 11](assets/image-0092.jpeg)
 
 **First reel: a torn sheet of paper rises.
 3.3 to 4.2 s**  
@@ -773,7 +773,7 @@ Each change takes[0.5 to 0.8]s. Give me five stills of each.
 
 ```
 
-### الصفحة 12
+### Page 12
 
 
 ![11.9 s](assets/image-0040.jpeg)
@@ -844,7 +844,7 @@ In the middle of the reel the camera just goes up for three seconds: from the be
 *11.7 s*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0102.jpeg)
+![Embedded image from page 12](assets/image-0102.jpeg)
 
 
 ![13.6 s](assets/image-0104.jpeg)
@@ -880,7 +880,7 @@ One curve for the camera: slow start, fast middle, then a slow drift. Draw its s
 
 ```
 
-### الصفحة 13
+### Page 13
 
 
 ![5  the photo falls away](assets/image-0066.jpeg)
@@ -909,10 +909,10 @@ The voice says “picked by hand”. A hand next to some berries isn’t enough,
 *1  it comes in*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0108.jpeg)
+![Embedded image from page 13](assets/image-0108.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0109.jpeg)
+![Embedded image from page 13](assets/image-0109.jpeg)
 
 
 ![2  it grabs the stem](assets/image-0111.jpeg)
@@ -960,10 +960,10 @@ word “[by hand]” comes in while it pulls. Show me one still per step.
 
 ```
 
-### الصفحة 14
+### Page 14
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0113.jpeg)
+![Embedded image from page 14](assets/image-0113.jpeg)
 
 
 ![Small](assets/image-0114.webp)
@@ -980,44 +980,44 @@ word “[by hand]” comes in while it pulls. Show me one still per step.
 “For days” and “turns it brown” are hard to film. A little machine shows them in a second.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0116.jpeg)
+![Embedded image from page 14](assets/image-0116.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0117.jpeg)
+![Embedded image from page 14](assets/image-0117.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0118.jpeg)
+![Embedded image from page 14](assets/image-0118.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0119.jpeg)
+![Embedded image from page 14](assets/image-0119.jpeg)
 
 A calendar pageruns from day 1 to day 12 in one second.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0120.jpeg)
+![Embedded image from page 14](assets/image-0120.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0121.jpeg)
+![Embedded image from page 14](assets/image-0121.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0122.jpeg)
+![Embedded image from page 14](assets/image-0122.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0123.jpeg)
+![Embedded image from page 14](assets/image-0123.jpeg)
 
 A flip boardturns GREEN into BROWN, and the beans follow.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0124.jpeg)
+![Embedded image from page 14](assets/image-0124.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0125.jpeg)
+![Embedded image from page 14](assets/image-0125.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0126.jpeg)
+![Embedded image from page 14](assets/image-0126.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0127.jpeg)
+![Embedded image from page 14](assets/image-0127.jpeg)
 
 A typewriterin the first reel, and then a red pen.  
 
@@ -1045,7 +1045,7 @@ clicks, so every click can get a sound later.
 
 ```
 
-### الصفحة 15
+### Page 15
 
 
 ![stop 5](assets/image-0075.jpeg)
@@ -1080,7 +1080,7 @@ At the last stop the coffee turns into a little round screen and plays the trip 
 *stop 3*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0132.jpeg)
+![Embedded image from page 15](assets/image-0132.jpeg)
 
 
 ![stop 6](assets/image-0133.jpeg)
@@ -1095,23 +1095,23 @@ At the last stop the coffee turns into a little round screen and plays the trip 
 *and stop 2*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0135.jpeg)
+![Embedded image from page 15](assets/image-0135.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0136.jpeg)
+![Embedded image from page 15](assets/image-0136.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0137.jpeg)
+![Embedded image from page 15](assets/image-0137.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0138.jpeg)
+![Embedded image from page 15](assets/image-0138.jpeg)
 
 **First reel: an old TV flips through the channels.**  
 
 The call becomes part of the world.A clay sign lands on the table. It says what stood below the card all the time, so it doesn’t feel like an ad.  
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0139.jpeg)
+![Embedded image from page 15](assets/image-0139.jpeg)
 
 Find something with a frame.A cup, a window, a TV, a mirror, a plate, a phone.  
 
@@ -1131,7 +1131,7 @@ Below it lands[a clay sign]with: Comment “[CLAUDE]” for the full guide. Some
 
 ```
 
-### الصفحة 16
+### Page 16
 
 
 ![0 s 5 s 10 s 15 s 20 s](assets/image-0037.jpeg)
@@ -1191,7 +1191,7 @@ Place the song so that its drums come in at[the start of the long climb]. Keep i
 
 ```
 
-### الصفحة 17
+### Page 17
 
 
 ![Or  all  of  it](assets/image-0142.webp)
@@ -1235,52 +1235,52 @@ every frame.
 Build one stop at a time and show me stills. At the end go through the reel frame by frame and fix what you find before you show it to me.
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0144.jpeg)
+![Embedded image from page 17](assets/image-0144.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0145.jpeg)
+![Embedded image from page 17](assets/image-0145.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0146.jpeg)
+![Embedded image from page 17](assets/image-0146.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0147.jpeg)
+![Embedded image from page 17](assets/image-0147.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0148.jpeg)
+![Embedded image from page 17](assets/image-0148.jpeg)
 
 
 ```
 
-### الصفحة 18
+### Page 18
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 18](assets/diagram-page-018-05.webp)
+![Vector figure from page 18](assets/diagram-page-018-05.webp)
 
 #### Same edit, new trip  
 
 The seven beats and the rhythm stay. Everything you look at changes, so nobody feels they’ve seen it before.  
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0149.jpeg)
+![Embedded image from page 18](assets/image-0149.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0150.jpeg)
+![Embedded image from page 18](assets/image-0150.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0151.jpeg)
+![Embedded image from page 18](assets/image-0151.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0152.jpeg)
+![Embedded image from page 18](assets/image-0152.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0153.jpeg)
+![Embedded image from page 18](assets/image-0153.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0154.jpeg)
+![Embedded image from page 18](assets/image-0154.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0155.jpeg)
+![Embedded image from page 18](assets/image-0155.jpeg)
 
 
 ![first reel second reel](assets/image-0156.jpeg)
@@ -1289,10 +1289,10 @@ The seven beats and the rhythm stay. Everything you look at changes, so nobody f
 *first reel second reel*
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0157.jpeg)
+![Embedded image from page 18](assets/image-0157.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0158.jpeg)
+![Embedded image from page 18](assets/image-0158.jpeg)
 
 Look photos cut out of paper clay figures  
 
@@ -1324,10 +1324,10 @@ First give me a table: which material, which hand action, what the long climb fo
 
 Take all times from the new voice. When it’s finished, put both reels side by side and tell me where they still look too much alike.
 
-### الصفحة 19
+### Page 19
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 19](assets/diagram-page-019-06.webp)
+![Vector figure from page 19](assets/diagram-page-019-06.webp)
 
 #### What we got wrong 1. We cut a word in half  
 
@@ -1369,10 +1369,10 @@ This is what the voice looks like. The cut fell inside “weeks”, so you heard
 
 “At 12.3 s the last sound of ‘weeks’ is missing, and I hear it before ‘a roaster’. Move the cut to real silence.” “The hand comes in and nothing happens. Let it grab, pull and take the berries along.”
 
-### الصفحة 20
+### Page 20
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 20](assets/diagram-page-020-07.webp)
+![Vector figure from page 20](assets/diagram-page-020-07.webp)
 
 #### Before you post it  
 
@@ -1397,13 +1397,13 @@ Let it play in a loop. Does the end lead back to the start?
 Check your rights. Fonts, sounds, music, voice.  
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0163.jpeg)
+![Embedded image from page 20](assets/image-0163.jpeg)
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0164.jpeg)
+![Embedded image from page 20](assets/image-0164.jpeg)
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0165.jpeg)
+![Embedded image from page 20](assets/image-0165.jpeg)
 
 
 ![Copying](assets/image-0166.webp)
@@ -1412,7 +1412,7 @@ Check your rights. Fonts, sounds, music, voice.
 *Copying*
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0167.webp)
+![Embedded image from page 20](assets/image-0167.webp)
 
 ##### a  prompt?  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a man who doesn’t exist, seven 8-secon
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a man who doesn’t exist, seven 8-secon
 *THE EDIT THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One man from one Google Flow picture. Seven 8-second clips with his voice.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a man who doesn’t exist, seven 8-secon
 
 04. **Real pushes and whips, 148 sounds in the pauses, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -67,7 +67,7 @@ He is invented. One picture in Google Flow, and that one picture is the start fr
 *THE PICTURE CLIP 4, MID-SENTENCE*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE (NANO BANANA, FREE)
@@ -81,7 +81,7 @@ Leave room above his head and around him.The edit crops in up to 1.9× and puts 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -131,7 +131,7 @@ Flow can rewrite a prompt. Start with “Use this prompt exactly, do not rewrite
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -142,7 +142,7 @@ The AI voice talks slower than a creator who edits for pace: 44 seconds of speec
 THE VOICE: 44.5 S HEARD FROM 7 CLIPS → 38.5 S AT 1.15×  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 clip 1  
 
@@ -185,7 +185,7 @@ Build one voice track from my seven clips. Cut only inside pauses measured from 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FOOTAGE  
 
@@ -231,7 +231,7 @@ Upscale my 720p clips 2x, cut a matte of me on every frame and refine its edge w
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE WORDS  
 
@@ -273,7 +273,7 @@ SMALL Satoshi Medium, 26–40 px, white, with a soft shadow
 
 MOTION each letter grows from 62 % with a blur, 0.46 s, 28 ms after the one before
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE GRAPHICS  
 
@@ -335,7 +335,7 @@ Long-term success gets a progress bar with a bolt and a search pill typing the w
 
 The two prints on “wake up excited” and “crush the day” are Flow pictures of him, made with the first picture as the reference.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -389,7 +389,7 @@ Use the uploaded image of the man as the character reference: the same face, hai
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FIX  
 
@@ -404,7 +404,7 @@ The first version timed each word to the voice only. After a jump cut the framin
 *FIRST VERSION: STILL THERE NOW: GONE ON THE CUT*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.webp)
+![Embedded image from page 10](assets/image-0030.webp)
 
 18–30 S, ZOOMED IN: EACH LINE OF WORDS ENDS WITH ITS SHOT  
 
@@ -425,7 +425,7 @@ on screen the cut blurs out before the next line
 
 Every word’s window ends exactly where its shot ends. A word that would still be growing in at the cut starts earlier, so it is whole before the shot goes.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -436,7 +436,7 @@ Big moves only where he breathes. The pushes, whips and subs sit in the pauses; 
 **THE SOUND MAP: 148 SOUNDS AND A SOFT PAD IN 39 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -470,17 +470,17 @@ A tock on each print and chip, typing for the search pill, a pluck on each week,
 
 Am, F, C, G, changing with the scenes, quiet and low.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  FRAME + QA  
 
 #### Your frame, then check.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0031.webp)
+![Embedded image from page 12](assets/image-0031.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0032.webp)
+![Embedded image from page 12](assets/image-0032.webp)
 
 The reel you saw is a before-after page built from zero in code, with our fonts and our blue: “No editor.” and “Just Claude.”, the edit large, the raw clip as a print, a timeline with the real waveform. Make yours the same way.  
 
@@ -505,7 +505,7 @@ agency
 every  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 fade  
 
@@ -522,7 +522,7 @@ a push or a whip
 
 ##### 1867 frames at 48 fps, −14 LUFS, true peak −0.95 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

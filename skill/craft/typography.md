@@ -1,5 +1,5 @@
-# الخط
-- خط واحد بوزن أو وزنين من هوية المشروع؛ 500 للعناوين مناسب غالبًا. حمّله قبل أول رسم.
-- الحجم: العبارة ≈5% من العرض (أكبر في 9:16)، والكلمة الافتتاحية حتى ~29%.
-- 2–6 كلمات على الشاشة. السطر متمركز ويعيد التمركز بانزلاق مع كل كلمة.
-- العربية: حرّك **الكلمة** كاملة لا الحرف (تفكيك الحروف يقطع الاتصال)، و`ctx.direction='rtl'`.
+# Typography
+- One family, one or two weights, from the project identity; 500 often suits headlines. Load before first draw.
+- A phrase ≈5% of width (larger in 9:16); an opening word up to ~29%.
+- 2-6 words on screen. The line stays centered and glides to re-center as words arrive.
+- Arabic and other joined scripts: animate whole **words**, never letters, and set `ctx.direction='rtl'`.

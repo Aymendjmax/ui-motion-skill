@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE — BLUE ACCENT YOURS — ORANGE ACCENT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A finished reel, broken into 13 scenes.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **New sound on every move, a storyboard as the before.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -78,7 +78,7 @@ Here are frames from my reel, every 5 frames, with timestamps. Find every cut an
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -108,7 +108,7 @@ BLUE FLASH → orange duotone flash
 
 *YOURS*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -138,7 +138,7 @@ Feather the mask so blurred and fading letters turn with the rest — no blue fr
 
 *RECOLOURED*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -161,16 +161,16 @@ A duotone flash is one colour over the whole frame — rebuild it in yours.
 Leftover blue hides in the 2–3 frames of every transition.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0006.webp)
+![Embedded image from page 6](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 **PAGE 1**  
 
 **PAGE 2**
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -204,7 +204,7 @@ Fonts and positions stay exactly where they were.
 
 *B-ROLL*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -238,7 +238,7 @@ Voice + effects to −14 LUFS with a limiter. Music goes on in the app.
 
 *BIG WORD*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -272,7 +272,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 10 — BIG WORD*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -292,7 +292,7 @@ Every move has a sound; the voice is clean, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

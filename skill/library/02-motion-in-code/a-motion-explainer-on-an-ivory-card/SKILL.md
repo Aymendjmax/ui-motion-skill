@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / code and screen design
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: ten lines in one AI narrator voice, elev
 *SCENE 1, ON THE CARD*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: ten lines in one AI narrator voice, elev
 
 **04.87 sounds on a 100 BPM score in D minor that ducks under the voice, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -103,7 +103,7 @@ Say it out loud first.A line that trips your tongue trips the narrator too: shor
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE VOICE  
 
@@ -180,7 +180,7 @@ Read each line twice with Chatterbox in this voice [ref.wav]. Transcribe every t
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE TIMING  
 
@@ -191,7 +191,7 @@ The word list from step 2 is the edit. Every scene start, every reveal and every
 11. **SCENES ON** 10 LINES, 67 WORDS, 27.5 S
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **focus ring tiles pills typed chosen**  
 
@@ -231,7 +231,7 @@ Most scenes start 0.06–0.18 s before their first word, so the picture is there
 
 “superpower”, “second”, “guessing”, “drift”, each tile and each pill: every reveal lands on its own word.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE DESIGN  
 
@@ -275,7 +275,7 @@ Design one card for the whole explainer: 900 x 1440, ivory paper with a faint gr
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE SCENES  
 
@@ -355,7 +355,7 @@ STEP 05 / 11  ·  THE SCENES
 
 Draw, don’t download.The dial, eyes, tags, tiles, speaker and pills are paths in skia: no icons, no stock, nothing to license.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  ROUND 2  
 
@@ -405,14 +405,14 @@ came. Now “they drift.” and the grey tiles hold until a cut placed 0.20 s an
 
 A whip between scenes.In 0.16 s the new scene slides in from the right with a horizontal smear while the old one slides out and fades. A soft swish rides each one.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE SCREEN  
 
 #### The whole editor, drawn in code.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.webp)
+![Embedded image from page 9](assets/image-0025.webp)
 
 01. **Real data, not decoration**
 
@@ -436,7 +436,7 @@ Draw a full editor at 2560 x 1440 around my card film: media pool, a source pane
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE HOOK  
 
@@ -480,7 +480,7 @@ For 1.45 s the reel is the whole desk under “AI can’t do motion design?”, 
 
 In 0.5 s the card’s four corners travel from the player to a tilted rectangle, with five sub-frames of motion blur. The room behind goes soft and dark.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE ROOM  
 
@@ -516,7 +516,7 @@ Every frame, the average colour of the editor and of the laptop tints their ligh
 
 The camera stays level and the editor is drawn at the screen’s exact 2560 x 1440, so the card in the player is never squeezed.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -525,7 +525,7 @@ STEP 10 / 11  ·  THE SOUND
 THE SOUND MAP: 87 SOUNDS ON A 100 BPM SCORE, 27.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **LIFT**  
 
@@ -573,7 +573,7 @@ Score it at 100 BPM in D minor, quiet under the hook, the drop on the card’s l
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -609,7 +609,7 @@ Compare every frame of the render with the next and list the biggest jumps. Then
 
 ```
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

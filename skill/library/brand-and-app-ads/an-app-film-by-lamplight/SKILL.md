@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Amber cards, a black monitor, a forest-green wall and a lamp switched on at 8:05
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ Amber cards, a black monitor, a forest-green wall and a lamp switched on at 8:05
 
 04. **Instrumental: 112 BPM, G major, 150 UI sounds, mixed to −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -113,7 +113,7 @@ Invent a believable app with one job. Name it, write a 3-4 word tagline, and bre
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE MOTION  
 
@@ -151,7 +151,7 @@ Give my UI cards weight: render them in 3D perspective, enter tilted, settle on 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENES 01 + 02  
 
@@ -187,7 +187,7 @@ The reading bar fills in 24 counted steps with a climbing tick and ends on All l
 
 Five dish lines light amber in turn with a tick each; the total rolls up; a badge lands with a ring.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 03 + 04  
 
@@ -236,7 +236,7 @@ By item turns $46.05 each into $52.10, $44.30, $46.40 and $41.40, still $184.20 
 
 Three payments fill the ring to $132.10 and the pill switches to Settled.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CUTS  
 
@@ -286,7 +286,7 @@ Make every card change a move: push left with the next card 800 px behind, or fl
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE LOGO  
 
@@ -328,7 +328,7 @@ Design the end card: the icon lands on a spring, the name rises letter by letter
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -372,7 +372,7 @@ Build an evening desk in Blender: deep green wall, a lit linen lamp, an amber bi
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  OPENING + EDITOR  
 
@@ -417,7 +417,7 @@ The first 0.85 s live inside the player at 1.4×, so the app is the hook. Then a
 
 Falloff, veil, the lamp’s warm reflection on the left edge, a soft sheen: the picture sits behind glass.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE VERSIONS  
 
@@ -479,7 +479,7 @@ Clone this finished film into four other looks. Shared: words, timing, audio. Pe
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -488,7 +488,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 150 SOUNDS OVER A 112 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -528,7 +528,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 864 FRAMES
 
 ##### Bill, shares and payback total re-added before the render.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

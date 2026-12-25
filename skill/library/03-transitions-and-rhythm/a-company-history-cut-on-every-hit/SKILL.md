@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,27 +25,27 @@ ETHERON STUDIO  ·  FREE GUIDE
 *THE SHOP’S SEAL LANDS ON A HIT*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 How the Nintendo reel was made: real photos, a voice fitted to the beat, one object per scene and a picture on every sound. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 54 seconds. One company, 135 years.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.webp)
+![Embedded image from page 2](assets/image-0003.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.webp)
+![Embedded image from page 2](assets/image-0006.webp)
 
 
 ![THE HOOK](assets/image-0007.webp)
@@ -89,7 +89,7 @@ Every sound in the bed has something on screen: a card, a seal, a year clicking 
 
 03.3234 frames at 60 fps, −14 LUFS, all 17 lines readable by speech to text, and a “Comment CLAUDE” pill from the first frame.
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  HITS  
 
@@ -100,7 +100,7 @@ This edit was built on top of a finished sound bed. Split the voice off it, list
 122 HITS IN THE SOUND BED, 19 CUTS, 17 LINES ON TOP  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 bed  
 
@@ -133,7 +133,7 @@ Split the sound bed from the voice with Demucs. Find every hit with spectral flu
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  VOICE  
 
@@ -142,7 +142,7 @@ STEP 02 / 10  ·  VOICE
 EACH LINE FITTED INTO ITS WINDOW, 1.04–1.16× SPEED  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-02.webp)
+![Vector figure from page 4](assets/diagram-page-004-02.webp)
 
 window  
 
@@ -200,20 +200,20 @@ reads best, squeeze the pauses and fit it into its window at
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  PICTURES  
 
 #### Real photos, real objects.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0011.webp)
+![Embedded image from page 5](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0012.webp)
+![Embedded image from page 5](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0013.webp)
+![Embedded image from page 5](assets/image-0013.webp)
 
 
 ![THE SHOP, 1889 · PD](assets/image-0014.webp)
@@ -255,7 +255,7 @@ Each card is cut from one scan of a full deck. The Switch screen is measured as 
 
 corners, so graphics can sit on it in perspective.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  NOTE 1  
 
@@ -301,7 +301,7 @@ The Switch counts to 150,000,000 on its own screen.
 
 A soft tilt instead of squashing a photo to look like it turns.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  NOTE 2  
 
@@ -343,7 +343,7 @@ caption line on top.
 
 Pins, glass cards, lines with corner squares, icon tiles, a conveyor of remotes.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TIME  
 
@@ -419,20 +419,20 @@ Make the year roll like an odometer. On every hit in the list, step to the next 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  SYNC  
 
 #### Every hit gets a picture.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.webp)
+![Embedded image from page 9](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.webp)
+![Embedded image from page 9](assets/image-0031.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.webp)
+![Embedded image from page 9](assets/image-0032.webp)
 
 
 ![0.77 · 0.95 S  CARDS FAN OUT](assets/image-0033.webp)
@@ -468,7 +468,7 @@ For every hit, the biggest change in the picture within ±0.25 s is found. A hit
 
 nothing on screen gets flagged.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  NOTE 3  
 
@@ -551,7 +551,7 @@ STEP 08 / 10  ·  NOTE 3
 13 TRANSITIONS, EACH ON A WHOOSH OR A HIT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-03.webp)
+![Vector figure from page 10](assets/diagram-page-010-03.webp)
 
 hits  
 
@@ -559,7 +559,7 @@ moves
 
 push whip slam cover ring
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  MIX  
 
@@ -568,7 +568,7 @@ STEP 09 / 10  ·  MIX
 THE BED DIPS 4 DB UNDER EVERY WORD, THEN COMES BACK  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-04.webp)
+![Vector figure from page 11](assets/diagram-page-011-04.webp)
 
 bed  
 
@@ -587,7 +587,7 @@ Two-pass loudness to −14 LUFS, true peak −1.5 dB.
 
 Speech to text on the final mix reads all 17 lines.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -607,7 +607,7 @@ No caption is half-typed in a still you post, and no box is ever empty.
 
 The CTA pill is on from the first frame, and photo credits are on the end card.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

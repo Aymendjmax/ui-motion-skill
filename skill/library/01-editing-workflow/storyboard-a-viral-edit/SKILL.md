@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The creators’ own clean upload — no captions, no music.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Our colours, fonts, real faces and sound.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -63,7 +63,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 The reel we copied was a small card inside someone’s before/after, captions burned in. Its line wasn’t in any long episode — it wasa short. So we matched pictures instead of words: the thumbnail of every short on the channel against frames of the reel. One out of 333 matched.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -75,7 +75,7 @@ Write a Python script: download the thumbnail of every video ID in ids.txt and r
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -107,7 +107,7 @@ chat card — her line types out, cursor clicks +
 13.4–16.3 S
 dark page — creators float up on glowing trails
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -118,13 +118,13 @@ dark page — creators float up on glowing trails
 Trace each scene’s frame in pencil, add arrows for what moves, a marker on the keyword and two notes for camera and sound. Thenplay the sketches at the real timings— an animatic. If it works as a sketch, it will work as an edit.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -136,7 +136,7 @@ Turn this scene list into storyboard panels. For each scene: what’s on screen,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -161,9 +161,9 @@ CUTS their wipes → blur dissolve and push up
 *THEIRS OURS*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -182,18 +182,18 @@ Bars grow on “four” and “five”. Her line types at speaking pace; the cur
 Punch in on the keyword. Captions appear word by word, one big word per line.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -219,7 +219,7 @@ Add a licensed track in the app when you post.
 
 1080×1920, the source’s 29.97 fps, about −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -241,7 +241,7 @@ No music in the file.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

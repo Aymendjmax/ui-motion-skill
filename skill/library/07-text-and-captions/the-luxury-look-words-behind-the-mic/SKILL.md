@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Podcasts & talking-heads / talking heads
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 *REFERENCE YOURS: YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The speaker’s own raw take, cut to 7 sentences.**
 
@@ -54,7 +54,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 **04.70 quiet sounds, the big ones only in his pauses.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -103,7 +103,7 @@ Here are frames from an edit, every 3 frames, with timestamps. Find every scene.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SOURCE  
 
@@ -135,7 +135,7 @@ Transcribe this raw with word timings. Keep these sentences: [list]. Cut each on
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE SOURCE  
 
@@ -144,7 +144,7 @@ STEP 03 / 10  ·  THE SOURCE
 The camera never moves: under 0.15 px across the take. So the mic needs one matte, not one per frame, and every word can slide behind it.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
 ![MEDIAN PLATE ONE MATTE WORDS BEHIND](assets/image-0010.webp)
@@ -153,7 +153,7 @@ The camera never moves: under 0.15 px across the take. So the mic needs one matt
 *MEDIAN PLATE ONE MATTE WORDS BEHIND*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0011.webp)
+![Embedded image from page 5](assets/image-0011.webp)
 
 01. **A clean plate first**
 
@@ -177,7 +177,7 @@ Check that my camera is locked. If it is, build one clean matte of the mic from 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
@@ -202,7 +202,7 @@ PAGES an ivory medallion, obsidian orbits, a satin folder under a spotlight
 *RAW GRADED*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -214,7 +214,7 @@ Keep every scene, size, position and timing of this edit. Change only the look: 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE MOTION  
 
@@ -260,7 +260,7 @@ Punch in and out only where he breathes. A focus pull only between him and a pag
 
 Each 25 fps frame shows twice and the graphics move at 50: smooth type over real footage.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PAGES  
 
@@ -310,7 +310,7 @@ Their red disc becomes a gold medallion, their red orbits champagne lines, their
 
 Each element lands on the same word as theirs.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGES  
 
@@ -323,7 +323,7 @@ STEP 07 / 10  ·  THE PAGES
 *4K STILL THE MEDALLION*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.webp)
+![Embedded image from page 9](assets/image-0024.webp)
 
 01. **One 4K frame**
 
@@ -339,7 +339,7 @@ His wall was almost as dark as his hair, so the matte’s soft edge
 carried the wall: a grey haze on ivory. A curve on the alpha, ((a −
 0.25) / 0.6)^1.2, drops it and keeps the strands.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -356,7 +356,7 @@ The subs, comets and glints wait for those. On a word only the lows carry, the r
 **THE SOUND MAP: 70 SOUNDS IN 34 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **LOWS**  
 
@@ -380,7 +380,7 @@ Find every pause in my voice longer than 80 ms. Put one sound on each visual mov
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -410,7 +410,7 @@ Drawn at 25 fps, every frame written twice, so it runs beside the 50 fps edit.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -429,10 +429,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 Yours next to the reference: every word on the same beat.  
 
@@ -446,7 +446,7 @@ Exact frame count (1720 at 50 fps), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

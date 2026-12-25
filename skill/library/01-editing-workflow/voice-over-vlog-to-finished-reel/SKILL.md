@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — the teleport hoo
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — the teleport hoo
 *BEFORE — RAW AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A “teleport” hook in the very first second.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — the teleport hoo
 
 04. **Cut where the story peaks: 22 s, not 41.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -82,7 +82,7 @@ Here are screenshots and the transcript of a reel I want to match. Write a style
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -106,7 +106,7 @@ My b-roll has white captions burned in at [position]. Write a script that builds
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -115,13 +115,13 @@ My b-roll has white captions burned in at [position]. Write a script that builds
 Put the caption next to the subject, not always bottom-centre. A small light line sets upone key phrasein a bold style — rotate between 2–3 styles so it never feels like a template. Small words fade up; the key phrase types in letter by letter, timed to the voice.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0005.webp)
+![Embedded image from page 5](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -133,7 +133,7 @@ Split my transcript into caption pairs: a short light line + one key phrase. Giv
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -175,7 +175,7 @@ Write a Python script for my 9:16 clip: mask the person with SAM 2 (I'll give cl
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -217,7 +217,7 @@ Read my script and pick 4-5 moments for a graphic card. For each: the exact word
 
 ```
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -243,7 +243,7 @@ Your own video with balanced music? Keep it — splitting adds artifacts.
 
 1080×1920, 30 fps, about −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -265,7 +265,7 @@ The cut lands in a pause — no half word at the end.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

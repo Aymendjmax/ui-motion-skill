@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A viral editing-test reel, copied scene by scene.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A hand-drawn storyboard of every scene as the before.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 09**  
 
@@ -78,7 +78,7 @@ Here are frames from a reel, every 3 frames, with timestamps. Find every cut. Fo
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 09**  
 
@@ -102,7 +102,7 @@ My reference has 10 scenes: name, title, promise, a list of three, a punchline, 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 09**  
 
@@ -136,7 +136,7 @@ Join the pieces where she breathes — check every cut by ear.
 
 *MEDIUM SHOT*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 09**  
 
@@ -157,15 +157,15 @@ THEIR WIDE FONT Unbounded Black
 THEIR SCRIPT Instrument Serif Italic  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 09**  
 
@@ -199,7 +199,7 @@ The laptop guy is a stock video frame turned into a neon drawing — nothing lif
 
 *LAPTOP PAGE*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 09**  
 
@@ -228,9 +228,9 @@ A violet rim from the glow bars, a soft fade into the floor.
 *THE PAGE 2× ON THE EDGE*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 09**  
 
@@ -268,7 +268,7 @@ Voice + effects to −14 LUFS with a limiter. Music goes on in the app.
 
 *BIG WORD*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 09**  
 
@@ -302,7 +302,7 @@ Each card draws itself at its scene’s start, under her voice — so it plays n
 
 *SC 08 — LAPTOP*
 
-### الصفحة 11
+### Page 11
 
 **STEP 09 / 09**  
 
@@ -324,7 +324,7 @@ Nothing on screen taken from the reel you copied.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

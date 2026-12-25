@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 *THE COMMAND, TYPED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE SKILL AT WORK](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 
 *THE SKILL AT WORK*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -69,7 +69,7 @@ One AI clip of one woman. The app and all six effects drawn in Python with skia,
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 07  ·  THE PHONE  
 
@@ -103,7 +103,7 @@ Not a screen recording: the Claude phone app is drawn frame by frame with skia. 
 
 The sent message is the clip plus a coral /skill chip. Under it one line, “Using the reel-ring-3d skill…”, and the panel resolves from a mosaic.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 07  ·  THE FOOTAGE  
 
@@ -139,7 +139,7 @@ Every clip is watched frame by frame before it’s used: hands calm on the desk,
 
 A matte gives depth.A matting model cuts her out on every frame, so the ring’s back half goes behind her and the front half in front.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 07  ·  EFFECTS 1-2  
 
@@ -173,7 +173,7 @@ A frosted card blurs the room behind it. The views roll up to 3.12M while a mint
 
 Small first, then full screen.Each effect starts inside the chat panel at 1.05 s, the mosaic clears by 1.45 s, the panel zooms to full screen by 1.9 s. At 3 s the next command pushes in from below.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 07  ·  EFFECTS 3-4  
 
@@ -207,7 +207,7 @@ Amber dots with a glow. “No keyframes.” and “No plugins.” type out lette
 
 Lock one thing, move the rest.With the page changing five times a second, the eye holds on the only thing standing still, the green “Claude” block.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 07  ·  EFFECTS 5-6  
 
@@ -241,7 +241,7 @@ A views card pops in top right and climbs from 412 to 1.2M in under half a secon
 
 Count like a real counter.The number climbs on a log curve: it races through the small values and slows at the top, so 1.2M stays long enough to read.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 07  ·  THE ENDING  
 
@@ -283,7 +283,7 @@ the title swaps to Comment “CLAUDE” / for the full guide
 
 Every tile is one of our edits or one of the six effects. Tiles that opened on a dull frame were swapped for a better moment.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 07  ·  THE SOUND  
 
@@ -313,7 +313,7 @@ Key clicks, the send pop, a shimmer while the panel loads, a whoosh on each zoom
 
 The beat never restarts. Every effect is the next turn of the same loop, so 22 seconds feel like one take. −14 LUFS.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

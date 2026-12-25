@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a motion film drawn in code and cut on t
 *SCENE 3, ON THE SCREEN*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -75,7 +75,7 @@ A motion film on the screen: boot line, wordmark, a 3D wave, four words, a dashb
 
 04. **Five trial versions from one film, 865 frames at 60 fps, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE RHYTHM  
 
@@ -86,7 +86,7 @@ The music comes first. Its quiet intro carries the boot scene, the drop lands on
 THE TRACK FIRST: 76 BPM, DROP AT 3.1 S, 11 CUTS ON IT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **boot wordmark wave 4 words dashboard particles export blobs end**  
 
@@ -120,7 +120,7 @@ Here is my track [music.wav]. Find the tempo, the beats, the drop and the loudes
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SCREEN FILM  
 
@@ -216,14 +216,14 @@ Draw a 14-second motion film at 2150 x 900 in skia, one function per scene, on m
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE JOINS  
 
 #### Transitions that carry the cut.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0020.webp)
+![Embedded image from page 5](assets/image-0020.webp)
 
 
 ![8.2 S · PIXELS FLIP TO PARTICLES](assets/image-0021.webp)
@@ -255,7 +255,7 @@ The four words cut hard. On a loud beat a hard cut feels intended, while a fade 
 
 Keep a thread.The orange dot opens the film, comes back as the last blob and ends next to the wordmark. One shape ties nine scenes together.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE ROOM  
 
@@ -301,7 +301,7 @@ In Blender, build a dark desk: a curved 34-inch 21:9 monitor (1500R, UV-mapped p
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  RELIGHTING  
 
@@ -345,7 +345,7 @@ Render the room once per screen patch (6 x 2), each patch glowing white and the 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE REFLECTION  
 
@@ -381,7 +381,7 @@ The reflection samples a smaller, blurred copy of the frame, so it reads as lacq
 
 The sharp coat is this reflection. The broad sheen stays in the light passes from step 5.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE COMP  
 
@@ -429,7 +429,7 @@ GRAIN a light grain, so dark gradients never band
 
 Drop the screen from its own light.The light passes also see the glowing panel. Leave it in and the film looks washed out, so it is masked out before the panel goes on top.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  VARIANTS  
 
@@ -458,7 +458,7 @@ ONE FILM, FIVE LOOKS: PALETTE · MONITOR · ANGLE · HOOK
 34", low from the right  ·  JUST / ASK. / IT / moves.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.webp)
+![Embedded image from page 10](assets/image-0038.webp)
 
 
 ![01. Same timing, new look](assets/image-0039.webp)
@@ -467,13 +467,13 @@ ONE FILM, FIVE LOOKS: PALETTE · MONITOR · ANGLE · HOOK
 *01. Same timing, new look*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.webp)
+![Embedded image from page 10](assets/image-0040.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0041.webp)
+![Embedded image from page 10](assets/image-0041.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0042.webp)
+![Embedded image from page 10](assets/image-0042.webp)
 
 The cuts and the track stay. Each version changes the palette, the words on screen, the room, the monitor, the angle and the hook.  
 
@@ -487,7 +487,7 @@ Make five versions of this reel for trial posts. Keep the timing and the track. 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  TEXT  
 
@@ -523,7 +523,7 @@ The first frame is also the cover. The call to comment is already there, with no
 
 Where the far corner of the monitor sits high, the camera moves down until the text has its own space.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -559,7 +559,7 @@ Compare every frame of the render with the next and list every jump that isn’t
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

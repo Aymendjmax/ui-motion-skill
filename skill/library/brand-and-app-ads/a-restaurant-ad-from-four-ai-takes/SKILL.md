@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Brand & commercial content / business and commercials
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one host image, four 8-second Veo clips,
 *THE ONLY PICTURE WE STARTED FROM*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: one host image, four 8-second Veo clips,
 
 04. **It opens on an editor drawn in code, the ad lifts out of the player, and an 808 drops: 83 sounds, -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  GOOGLE FLOW  
 
@@ -109,7 +109,7 @@ account for a while. One account, one job at a time.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  VEO  
 
@@ -147,7 +147,7 @@ We watched every frame we use. Take 1 has one open-hand move at 4 s with no fing
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  THE VOICE  
 
@@ -158,7 +158,7 @@ Every Veo clip invents its own voice. Chatterbox voice conversion turns all four
 TAKE 1: HOW FAR HER LIPS OPEN VS THE LOUDNESS OF HER VOICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 0 s
 7.9 s
@@ -188,7 +188,7 @@ Convert the speech of all four clips to the voice of clip 1 with Chatterbox, two
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  CUT-OUT  
 
@@ -232,7 +232,7 @@ Interpolate each take to 60 fps, crop 1.5% in, cut her out with RVM on the GPU, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  TYPE  
 
@@ -251,7 +251,7 @@ STEP 05 / 12  ·  TYPE
 *MATTERS*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 TABLES?  
 
@@ -281,7 +281,7 @@ Put the key word of each line behind her head, huge, in a heavy grotesque, its b
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  THE EDIT  
 
@@ -290,7 +290,7 @@ STEP 06 / 12  ·  THE EDIT
 12. **BEATS ON** 4 TAKES, 67 WORDS, 26.6 S
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 **the card floats over the room**  
 
@@ -332,7 +332,7 @@ A new take gets a 0.5 s push-in. The same take glides to its new framing in 0.62
 
 “restaurant” and “tables?” sit on one take. Our first render gave each its own drift and jumped 3 px between them, so now one drift spans both.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  PROPS  
 
@@ -380,7 +380,7 @@ Photorealistic product photo, portrait 9:16: the back of a silver mirrorless cam
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  CARDS  
 
@@ -446,14 +446,14 @@ Each pill pops on its own word, the follower count runs on “packed tables”, 
 
 CLAUDE types letter by letter as she says it.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE HOOK  
 
 #### Out of the player, into the air.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0027.webp)
+![Embedded image from page 11](assets/image-0027.webp)
 
 
 ![0.8 S · THE EDITOR](assets/image-0028.webp)
@@ -485,7 +485,7 @@ Behind the card the night room blurs and darkens by 42%; the card sways a degree
 
 two and bobs 7 px.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE NOTE  
 
@@ -506,7 +506,7 @@ DROP a long saturated 808 with the kick, on the card’s lift
 OUR SCORE: 136 BPM HALF-TIME IN C MINOR, 26.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 drop 1.55 s re-drop 19.72 s  
 
@@ -540,7 +540,7 @@ Write an edit-style trap score: 136 BPM half-time in C minor, a dark bell motif,
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  SOUND DESIGN  
 
@@ -549,7 +549,7 @@ STEP 11 / 12  ·  SOUND DESIGN
 THE SOUND MAP: 83 SOUNDS ON THE PICTURE, 26.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-04.webp)
+![Vector figure from page 13](assets/diagram-page-013-04.webp)
 
 **LIFT**  
 
@@ -593,7 +593,7 @@ Put a sound on every move in the picture, timed from the same word list: whooshe
 
 ```
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  PICTURE + SOUND  
 
@@ -632,7 +632,7 @@ Compare every frame of the render with the next and list the biggest jumps. Anyt
 
 ```
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

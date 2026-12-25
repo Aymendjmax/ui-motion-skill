@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one 8-second AI clip of a man who never 
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one 8-second AI clip of a man who never 
 *THE EDIT ON THE AFTER CARD THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One 8-second AI clip with sound: a man on a stool says one sentence.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one 8-second AI clip of a man who never 
 
 04. **Real push transitions, smooth zooms, 57 sounds over a warm pad, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CLIP  
 
@@ -98,7 +98,7 @@ Static camera. He talks straight to the camera with energy and natural hand gest
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE LINE  
 
@@ -161,7 +161,7 @@ Here is my 8-second clip and its line. Time every word from the audio, then give
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE CLIP  
 
@@ -203,7 +203,7 @@ Upscale my clip 2x (AI upscale blended 60/40 with Lanczos), cut a matte of me in
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FRAME  
 
@@ -239,7 +239,7 @@ Build a 1080x1920 frame: dark fluted wall with a drifting light, a comment pill 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE WORDS  
 
@@ -277,7 +277,7 @@ TYPE DM Serif Display Italic for keywords, Inter Tight for lead words, Bebas Neu
 
 CHROME a vertical silver gradient, a dark edge, a soft shadow
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE WORDS  
 
@@ -317,7 +317,7 @@ A dark card with three rows; each gets its check exactly on its word.
 
 A blue line rises behind him, a Rendered · 8 s pill gets its check, confetti falls after the last word.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -369,7 +369,7 @@ On the word Claude, cut to the chip picture with a push: the new shot comes up f
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE CAMERA  
 
@@ -409,7 +409,7 @@ Give the edit four framings (zoom and head height), switch between them with a s
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -432,7 +432,7 @@ THE SOUND MAP: 57 SOUNDS AND A WARM PAD IN 8.5 S
 Editing Over Claude Cut Whole  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **MOVES**  
 
@@ -450,7 +450,7 @@ Editing Over Claude Cut Whole
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -469,10 +469,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY GRAPHIC AND BOTH PUSHES, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0025.webp)
+![Embedded image from page 12](assets/image-0025.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0026.webp)
+![Embedded image from page 12](assets/image-0026.webp)
 
 No word over his eyes; every keyword stays behind his head.  
 
@@ -486,7 +486,7 @@ No sound on top of a word; a speech check on the final mix hears the exact line.
 
 Test stills caught a title over his chin, Claude hidden under the terminal, pills too small and a wall too bright. Each one was fixed before the full render.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

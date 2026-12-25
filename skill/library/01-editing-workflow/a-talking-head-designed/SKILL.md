@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Podcasts & talking-heads / talking heads
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One clip from a 4K video — pauses cut, her own graphics covered.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A list that takes turns on a split screen.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -78,7 +78,7 @@ Here is the transcript of a 10-minute video with word timings. Find the 25–30 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -112,7 +112,7 @@ A medal sticker on “prize”; on “spoiler alert” the card opens to full sc
 
 *STACK*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -142,7 +142,7 @@ BEST IDEAS / SELF a split screen, one card at a time
 
 RUNNING ON FUMES head down on a desk at night
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -165,12 +165,12 @@ A calendar card rises under her face; Downtime drops in between meetings.
 For a strong push-in, load the stock at 1.4× so it stays sharp.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -193,9 +193,9 @@ Each word fades in on its own word.
 A polaroid with a stock clip and a “Rest: scheduled” chip.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -218,15 +218,15 @@ The next card lands with a soft glow; the old one blurs away.
 01 / 03, 02 / 03, 03 / 03 — the viewer knows where the list ends.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0011.webp)
+![Embedded image from page 8](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0012.webp)
+![Embedded image from page 8](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -252,7 +252,7 @@ Whips and air whooshes, 3–5 dB under the voice.
 
 Voice + effects to −14 LUFS with a limiter. Music goes on in the app.
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -274,7 +274,7 @@ No word clipped at a cut — transcribe the edit again.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

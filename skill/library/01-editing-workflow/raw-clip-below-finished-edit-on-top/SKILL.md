@@ -12,14 +12,14 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
 #### Raw clip below, finished edit on top  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 A 38-second reel that shows its own work: the grey take runs below, the finished edit plays above it.  
 
@@ -27,23 +27,23 @@ A 38-second reel that shows its own work: the grey take runs below, the finished
 
 ready to paste
 
-### الصفحة 2
+### Page 2
 
 #### One clip, shown twice  
 
 Both cards play the same moment of the same clip. Only the top one gets edited.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0002.jpeg)
+![Embedded image from page 2](assets/image-0002.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.jpeg)
+![Embedded image from page 2](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.jpeg)
+![Embedded image from page 2](assets/image-0005.jpeg)
 
 Below: the raw take.Small, grey, no words, no graphics. It never changes its look.  
 
@@ -51,7 +51,7 @@ On top: the edit.Bigger and in color. Words, pictures, camera moves and changes 
 
 One clock.When the man below closes his mouth, the man above does too. You can see it’s the same clip.
 
-### الصفحة 3
+### Page 3
 
 
 ![Beforeyou start](assets/image-0006.jpeg)
@@ -87,7 +87,7 @@ Thuds, whooshes, pops, paper. Only ones you’re allowed to use.
 
 It works in a folder on your computer. It cuts, draws and checks the video for you.
 
-### الصفحة 4
+### Page 4
 
 #### Write in8-second pieces  
 
@@ -139,14 +139,14 @@ I make it in takes of 8 seconds, so give me[5]pieces of 25 to 30 words. Every pi
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### One picturestarts every take  
 
 Already have a clip? Skip this page and the next one.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.jpeg)
+![Embedded image from page 5](assets/image-0008.jpeg)
 
 Make one good still first.Every take begins on it, so the face, shirt, light and room match from start to end.  
 
@@ -166,7 +166,7 @@ A black podcast microphone on a silver boom arm stands just in front of his chin
 
 ```
 
-### الصفحة 6
+### Page 6
 
 
 ![The same man, five times](assets/image-0011.jpeg)
@@ -175,16 +175,16 @@ A black podcast microphone on a silver boom arm stands just in front of his chin
 *The same man, five times*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.jpeg)
+![Embedded image from page 6](assets/image-0009.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.jpeg)
+![Embedded image from page 6](assets/image-0010.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.jpeg)
+![Embedded image from page 6](assets/image-0012.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.jpeg)
+![Embedded image from page 6](assets/image-0013.jpeg)
 
 Five takes, one still camera. We made them in Google Flow with Veo 3.1 Lite: one take for each piece of the script.  
 
@@ -212,7 +212,7 @@ An “uh”between two sentences. We muted it.
 
 A strange handat the end of the last take. The reel is over before it comes in.
 
-### الصفحة 7
+### Page 7
 
 #### The editfollows the voice  
 
@@ -246,7 +246,7 @@ Then save when every word starts and ends as[words.json]. Compare the words with
 
 ```
 
-### الصفحة 8
+### Page 8
 
 
 ![Two cardson one page](assets/image-0014.jpeg)
@@ -289,7 +289,7 @@ Both cards always read the same frame of the clip. Words, graphics and camera mo
 
 ```
 
-### الصفحة 9
+### Page 9
 
 
 ![Small, big, italic](assets/image-0015.jpeg)
@@ -304,19 +304,19 @@ Big word: the one word people should remember. One per sentence.
 Italic: an extra, only now and then.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0016.jpeg)
+![Embedded image from page 9](assets/image-0016.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0017.jpeg)
+![Embedded image from page 9](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0018.jpeg)
+![Embedded image from page 9](assets/image-0018.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.jpeg)
+![Embedded image from page 9](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.jpeg)
+![Embedded image from page 9](assets/image-0020.jpeg)
 
 Red, then white, in five frames.The word grows a little while it changes color and settles within half a second. The red catches the eye, the white stays readable.  
 
@@ -341,7 +341,7 @@ Tell me first which word you’d make big in each sentence. Wait for my OK.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 
 ![The word goesbehind him](assets/image-0021.jpeg)
@@ -376,7 +376,7 @@ Put the head in a gap.He sits between AT and HOME, so you can still read all of 
 Leave the microphone out of the cut-out.Words may go behind a person, never behind a thing. It just looks like a mistake.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0025.jpeg)
+![Embedded image from page 10](assets/image-0025.jpeg)
 
 Same cut-out, second trick: the card slides down, but his head stays up and looks out over the edge. The free space above fills with the next line.  
 
@@ -392,7 +392,7 @@ Put the big words[AT HOME]between the background and the person, so the head sta
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Can youread it?  
 
@@ -426,37 +426,37 @@ Anything under 3 : 1 gets a lighter or darker color. Change only that word, leav
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Every picturesays the line  
 
 No decoration. For each sentence we asked: what would I draw to explain this without a sound?  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.jpeg)
+![Embedded image from page 12](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0029.jpeg)
+![Embedded image from page 12](assets/image-0029.jpeg)
 
 “in a cold pan” Ice cubes fall through the shot.  
 
 “salt it well, and early” Crystals land and pile up in steps.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0030.jpeg)
+![Embedded image from page 12](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0031.jpeg)
+![Embedded image from page 12](assets/image-0031.jpeg)
 
 “about ten minutes” A ring closes around the steak, dot by dot.  
 
 “you don’t need a fancy grill” A cook buried in gear. Each tag gets crossed out.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0032.jpeg)
+![Embedded image from page 12](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0033.jpeg)
+![Embedded image from page 12](assets/image-0033.jpeg)
 
 “let the crust form” Behind him, raw steaks turn dark, row by row.  
 
@@ -464,7 +464,7 @@ No decoration. For each sentence we asked: what would I draw to explain this wit
 
 The test: turn the sound off and point at the picture. If you can guess the sentence, keep it. If it’s only pretty, take it out.
 
-### الصفحة 13
+### Page 13
 
 
 ![The first frameis a shape](assets/image-0035.jpeg)
@@ -473,13 +473,13 @@ The test: turn the sound off and point at the picture. If you can guess the sent
 *The first frameis a shape*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0034.jpeg)
+![Embedded image from page 13](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0036.jpeg)
+![Embedded image from page 13](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0037.jpeg)
+![Embedded image from page 13](assets/image-0037.jpeg)
 
 The reel opens on an outline of the man that fills with the real picture in about a quarter of a second. Below him the grey card is already running. It makes you look, and it’s gone before he finishes the first sentence.  
 
@@ -507,60 +507,60 @@ Show me the plan as a table. After my OK, build them one at a time and send me t
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Calm pictures, soft changes  
 
 13 scenes, 12 changes, no hard cut. Each change takes about half a second, and each has a reason:  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0038.jpeg)
+![Embedded image from page 14](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0039.jpeg)
+![Embedded image from page 14](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0040.jpeg)
+![Embedded image from page 14](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0041.jpeg)
+![Embedded image from page 14](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0042.jpeg)
+![Embedded image from page 14](assets/image-0042.jpeg)
 
 Cut like a steak Three strips slide apart. Behind the bad result stands the good one.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0043.jpeg)
+![Embedded image from page 14](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0044.jpeg)
+![Embedded image from page 14](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0045.jpeg)
+![Embedded image from page 14](assets/image-0045.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0046.jpeg)
+![Embedded image from page 14](assets/image-0046.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0047.jpeg)
+![Embedded image from page 14](assets/image-0047.jpeg)
 
 The next page A new thought pushes the old one out, with a bit of motion blur.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0048.jpeg)
+![Embedded image from page 14](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0049.jpeg)
+![Embedded image from page 14](assets/image-0049.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0050.jpeg)
+![Embedded image from page 14](assets/image-0050.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0051.jpeg)
+![Embedded image from page 14](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0052.jpeg)
+![Embedded image from page 14](assets/image-0052.jpeg)
 
 Only the room changes He keeps talking in the same spot while the wall behind him turns into a graphic.  
 
@@ -586,14 +586,14 @@ Send me five stills of every change before you render the whole reel.
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### 56 sounds, none for nothing  
 
 Whenever you hear something, something moves. The 56 sounds come from only 15 files.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 15](assets/diagram-page-015-01.webp)
+![Vector figure from page 15](assets/diagram-page-015-01.webp)
 
 Words  
 
@@ -633,7 +633,7 @@ The music gets quieter while I speak and has one lift at[5 seconds]. Final loudn
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### Let Claudecheck itself  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ A woman in a grey studio gets a cobalt lounge that grows out from behind her, a 
 
 *AFTER: CLAUDE’S EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -66,7 +66,7 @@ Claude cut her out at 60 fps, kept the chair solid and grew a cobalt lounge out 
 
 04. **It plays in a Claude window on a monitor in a Blender room: a trap score and 94 sounds, -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -128,7 +128,7 @@ None of the six failed clips cost a credit. Only the Omni clip did.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  CUT-OUT  
 
@@ -170,7 +170,7 @@ RVM alone: 0.24–0.95, so the lounge would shine through the leather
 
 The rust leather is hue 8–11 at saturation 165–197; her camel trousers are hue 16 at 136. A strong-leather pass adds every pixel past hue 12 and saturation 150 to the mask, even where RVM half-counts it as her.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  TRANSITION 1  
 
@@ -234,7 +234,7 @@ Instead of a cut, reveal the new room with a soft ring that grows from behind my
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  HOOK GRAPHICS  
 
@@ -280,7 +280,7 @@ Vertical photo of an empty moody lounge bar at night, static camera one metre ab
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  HEAD LINE  
 
@@ -295,7 +295,7 @@ STEP 05 / 10  ·  HEAD LINE
 *4.40 S · HOURS*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0022.webp)
+![Embedded image from page 7](assets/image-0022.webp)
 
 
 ![ON THE MONITOR](assets/image-0004.webp)
@@ -313,7 +313,7 @@ Each word grows from 86% with a blur that clears in 0.17 s, while the last one s
 
 Only “edit?” takes the tangerine and a soft glow. The first and the last word get a sound, the middle ones only a faint air pass.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TRANSITION 2  
 
@@ -362,7 +362,7 @@ A tangerine square pops next to “edit?” and grows over the frame. Under it t
 THE NOTE ON V1: THE SAME FOUR MOMENTS, 6.30 / 6.33 / 6.37 / 6.42 S  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.webp)
+![Embedded image from page 8](assets/image-0028.webp)
 
 
 ![V1: HALF THE SIZE IN ONE FRAME](assets/image-0029.webp)
@@ -371,10 +371,10 @@ THE NOTE ON V1: THE SAME FOUR MOMENTS, 6.30 / 6.33 / 6.37 / 6.42 S
 *V1: HALF THE SIZE IN ONE FRAME*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0030.webp)
+![Embedded image from page 8](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0031.webp)
+![Embedded image from page 8](assets/image-0031.webp)
 
 
 ![V2: AN EVEN SHRINK](assets/image-0032.webp)
@@ -383,19 +383,19 @@ THE NOTE ON V1: THE SAME FOUR MOMENTS, 6.30 / 6.33 / 6.37 / 6.42 S
 *V2: AN EVEN SHRINK*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0033.webp)
+![Embedded image from page 8](assets/image-0033.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0034.webp)
+![Embedded image from page 8](assets/image-0034.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0035.webp)
+![Embedded image from page 8](assets/image-0035.webp)
 
 01. **Why v1 jumped**
 
 An ease-out-quint shrink drops 43% of the size in its first frame. v2 uses ease-in-out over 0.29 s and scales the size geometrically, so every frame shrinks by the same ratio.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  TRANSITION 3  
 
@@ -459,7 +459,7 @@ Dissolve the typed line instead of a glitch: spread it wider, lift and blur it, 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  TRANSITION 4  
 
@@ -526,7 +526,7 @@ its edge. I push in underneath.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  HOOK + ROOM  
 
@@ -560,7 +560,7 @@ Its four corners travel to the player’s corners in perspective, the corners sq
 
 The Blender room is lit by the screen every frame; the panel gets an angle falloff, a faint veil and the lamp’s reflection.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -569,7 +569,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 94 SOUNDS OVER A HALF-TIME TRAP SCORE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -619,7 +619,7 @@ lift
 
 ##### Her hands checked in every Omni frame; the mouth closed in every still.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

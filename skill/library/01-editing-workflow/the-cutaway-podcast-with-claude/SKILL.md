@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio Claude guide**  
 
@@ -36,7 +36,7 @@ vector_figure_crops: 3
 
 **13 prompts 2 reels 9 guest shots, 6 cutaways**
 
-### الصفحة 2
+### Page 2
 
 #### Two cards, one tall page  
 
@@ -86,7 +86,7 @@ Build my reel in Python, 1080 x 1920, 30 fps, with one function frame(n). The pa
 
 ```
 
-### الصفحة 3
+### Page 3
 
 #### Fifteen scenes, one voice  
 
@@ -275,7 +275,7 @@ guest**
 
 Scene 4 is a flash of four frames, scene 14 lasts four seconds. Long and short take turns, so the eye never settles.
 
-### الصفحة 4
+### Page 4
 
 #### What youneed  
 
@@ -309,7 +309,7 @@ It measures the clip, builds every frame in Python and mixes the sound.
 
 The clip we learned from has no song under the voice, so ours doesn’t either. It sounds like a real conversation, and every sound you hear belongs to something you see.
 
-### الصفحة 5
+### Page 5
 
 #### A guest, not a presenter  
 
@@ -322,7 +322,7 @@ In a podcast the person talks to someone beside the camera, not to you. That one
 *the words go here*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0020.jpeg)
+![Embedded image from page 5](assets/image-0020.jpeg)
 
 First reel: the same pose and the same empty corner, with a different man in front of a dark plaster wall.  
 
@@ -342,7 +342,7 @@ Create one photorealistic picture with Nano Banana, landscape 16:9: a still from
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### One take perthought  
 
@@ -351,7 +351,7 @@ Veo gives you 8 seconds with sound. We split the script into five thoughts and a
 **the voice of the reel, 31.1 s**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **take 1 take 2 take 3 take 4 take 5**  
 
@@ -373,14 +373,14 @@ Create one video with Veo 3.1 Lite, 720p, 8 seconds, 16:9, with sound, from the 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Every scene onits own clock  
 
 Our guest spoke at her own pace: up to 1.1 s ahead of the original and 1.1 s behind it. So every cut moved to her words, and each scene was stretched or squeezed to fit between two cuts.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 **the cuts of the original**  
 
@@ -410,7 +410,7 @@ Here is the beat sheet of the original with its[15]scene cuts, and my voice trac
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Words in theempty half  
 
@@ -484,7 +484,7 @@ Put the words in the empty upper right of the card. First a small line in[Outfit
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A flashon the beat  
 
@@ -527,7 +527,7 @@ When the voice hits a key word, a band of the picture flips into two colors for 
 *all of it, on the word*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0036.jpeg)
+![Embedded image from page 9](assets/image-0036.jpeg)
 
 
 ![first reel: red and pink second reel: green and saffron](assets/image-0037.jpeg)
@@ -551,7 +551,7 @@ Add flashes on the beat. A flash turns part of the frame into two colors only: [
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### One objectin the dark  
 
@@ -611,29 +611,29 @@ First a picture for Nano Banana: a studio product photo of[one wet whetstone] ly
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Photosbeside the guest  
 
 Two columns of photo cards run past the guest, one down and one up, while she keeps talking. They say “there are many of these” without a word.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0044.jpeg)
+![Embedded image from page 11](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0045.jpeg)
+![Embedded image from page 11](assets/image-0045.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0046.jpeg)
+![Embedded image from page 11](assets/image-0046.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0047.jpeg)
+![Embedded image from page 11](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0048.jpeg)
+![Embedded image from page 11](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0049.jpeg)
+![Embedded image from page 11](assets/image-0049.jpeg)
 
 
 ![the cards](assets/image-0050.jpeg)
@@ -642,13 +642,13 @@ Two columns of photo cards run past the guest, one down and one up, while she ke
 *the cards*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0051.jpeg)
+![Embedded image from page 11](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0052.jpeg)
+![Embedded image from page 11](assets/image-0052.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0053.jpeg)
+![Embedded image from page 11](assets/image-0053.jpeg)
 
 Two columns, two speeds.One falls, one rises, both start fast and brake smoothly.  
 
@@ -666,7 +666,7 @@ Make[12]portrait photos with Nano Banana about[my topic]: overhead, one thing ea
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Little screenson the wall  
 
@@ -724,14 +724,14 @@ Draw small screens on the empty wall, in code and in my colors. 1. A white searc
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Photosthat float  
 
 For one sentence the guest is gone. Photos hang in the dark at different depths, and one search bar in the middle types the line.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0060.jpeg)
+![Embedded image from page 13](assets/image-0060.jpeg)
 
 
 ![first reel](assets/image-0061.jpeg)
@@ -767,7 +767,7 @@ A dark scene with[14]of my photo cards floating at different depths. Give each c
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### The pagethat turns  
 
@@ -827,14 +827,14 @@ Build a page of videos as one picture: a chip bar on top ([All, and 11 words fro
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### Soundwithout a song  
 
 No music at all. Only the voice and small sounds, each one sitting on something that moves.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 15](assets/diagram-page-015-03.webp)
+![Vector figure from page 15](assets/diagram-page-015-03.webp)
 
 **Voice**  
 
@@ -870,7 +870,7 @@ Make the sound. Voice: [voice.wav]. Effects: the folder[sounds]. No music. Go th
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### Or all of itin one go  
 
@@ -900,40 +900,40 @@ screens, the floating photos, the page of videos.
 At the end put my reel next to the original and go through it frame by frame. Fix what you find before you show it to me.
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0070.jpeg)
+![Embedded image from page 16](assets/image-0070.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0071.jpeg)
+![Embedded image from page 16](assets/image-0071.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0072.jpeg)
+![Embedded image from page 16](assets/image-0072.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0073.jpeg)
+![Embedded image from page 16](assets/image-0073.jpeg)
 
 
 ```
 
-### الصفحة 17
+### Page 17
 
 #### New topic, same shapes  
 
 The second reel keeps every scene type, every cut and every sound file. Only what you see and hear changes. The trick is the script: each new sentence fills the slot of an old one.  
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0074.jpeg)
+![Embedded image from page 17](assets/image-0074.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0075.jpeg)
+![Embedded image from page 17](assets/image-0075.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0076.jpeg)
+![Embedded image from page 17](assets/image-0076.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0077.jpeg)
+![Embedded image from page 17](assets/image-0077.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0078.jpeg)
+![Embedded image from page 17](assets/image-0078.jpeg)
 
 
 ![syllables per take original ours](assets/image-0079.jpeg)
@@ -942,7 +942,7 @@ The second reel keeps every scene type, every cut and every sound file. Only wha
 *syllables per take original ours*
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0080.jpeg)
+![Embedded image from page 17](assets/image-0080.jpeg)
 
 
 ![44 42](assets/image-0081.jpeg)
@@ -986,7 +986,7 @@ Sounds 32 files the same 32, new places
 
 My first reel is done. Now a second one on the same scenes about[my new topic]. Write the new script first: one sentence for each old one, a few syllables fewer, the key word in the same place. Then a table: new guest and room, page color, three colors, two fonts, every picture scene with its new object or photos, the names on the small screens. Keep the scene list, the moves and the sound files, but put every sound on the new moves.
 
-### الصفحة 18
+### Page 18
 
 #### What wegot wrong  
 
@@ -1014,7 +1014,7 @@ Every Veo frame had three black rows at the top and the bottom. Left alone, they
 
 “At 5.2 s the big word is dark on dark, I can’t read it on my phone.” “In take 3 she says ‘yeah’ twice. Find the second one and cut it in the quiet.”
 
-### الصفحة 19
+### Page 19
 
 #### Before youpost it  
 
@@ -1037,11 +1037,11 @@ Look at the call. Same place on the first and the last frame?
 Check what’s yours. Guest, pictures, words, fonts, sounds, the names on the small screens.  
 
 
-![صورة مضمّنة من الصفحة 19](assets/image-0083.jpeg)
+![Embedded image from page 19](assets/image-0083.jpeg)
 
 **Copying a prompt?**  
 
  The green words in brackets are yours to change, the rest can stay.  
 
 
-![صورة مضمّنة من الصفحة 19](assets/image-0084.jpeg)
+![Embedded image from page 19](assets/image-0084.jpeg)

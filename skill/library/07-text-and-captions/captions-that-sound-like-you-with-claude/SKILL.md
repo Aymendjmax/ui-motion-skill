@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Creator learning & habits / creator practice
 
-### الصفحة 1
+### Page 1
 
 **ETHERON STUDIO  ·  CLAUDE GUIDE**  
 
@@ -21,9 +21,9 @@ vector_figure_crops: 0
 Three steps. Every prompt is ready to copy.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
-### الصفحة 2
+### Page 2
 
 **WHY THEY SOUND THE SAME**  
 
@@ -32,7 +32,7 @@ Claude doesn’t know youyet.
 Ask for “a caption about my video” and you get the one everybody gets. Show it how you write first, and the next caption starts from you.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0002.jpeg)
+![Embedded image from page 2](assets/image-0002.jpeg)
 
 **WITHOUT YOUR VOICE**  
 
@@ -50,7 +50,7 @@ Ask for “a caption about my video” and you get the one everybody gets. Show 
 
  Replace everything in[brackets]. The example captions here are made up.
 
-### الصفحة 3
+### Page 3
 
 **STEP 1 OF 3**  
 
@@ -92,7 +92,7 @@ Love one that isn’t yours?Keep at least three of your own and write “not min
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 2 OF 3**  
 
@@ -132,7 +132,7 @@ A point with no line behind it is a guess. Take it out with prompt 2b.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 2 OF 3  ·  CORRECT IT, SAVE IT**  
 
@@ -174,7 +174,7 @@ Or in a Claude Project.Make one called “Captions”, put the card in its instr
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 3 OF 3**  
 
@@ -194,7 +194,7 @@ Idea: [what happens, in one line] True details: [2 or 3 real things: a moment, a
 Under 30 words each. Open the first with a question, the second with a flat statement, and start the third in the middle of the story. Use only facts I gave you. If you need one more, ask me first.
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0005.jpeg)
+![Embedded image from page 6](assets/image-0005.jpeg)
 
 **EXAMPLE: WHAT YOU TYPE**
 
@@ -223,7 +223,7 @@ Then pick one and push it: “Number 2. Cut it by a third and keep the last line
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 3 OF 3  ·  MORE SHAPES**  
 
@@ -259,7 +259,7 @@ Here are my next 5 ideas: [idea 1] [idea 2] [idea 3] [idea 4] [idea 5] Write one
 
 “5am. 30 days. Coffee’s still hot.”
 
-### الصفحة 8
+### Page 8
 
 **WHEN IT STILL SOUNDS GENERIC**  
 
@@ -305,7 +305,7 @@ When a fix works twice, add it to your voice card. Then you won’t have to say 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 **WORDS TO BAN**  
 
@@ -343,7 +343,7 @@ Swapping the word keeps the empty sentence: “a real game-changer” becomes �
 
 ```
 
-### الصفحة 10
+### Page 10
 
 **SAME VOICE, OTHER JOBS**  
 
@@ -383,12 +383,12 @@ Ask for one thing per caption. A question that takes three words is easier to an
 
 ```
 
-### الصفحة 11
+### Page 11
 
 **THE ONE-PAGE VERSION**  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0006.jpeg)
+![Embedded image from page 11](assets/image-0006.jpeg)
 
 #### Save this page.  
 

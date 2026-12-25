@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: two silent AI clips of a woman, three re
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: two silent AI clips of a woman, three re
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Two 8-second Google Flow clips. She never says a word.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: two silent AI clips of a woman, three re
 
 04. **A night room around the monitor. A lo-fi groove and 151 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CLIPS  
 
@@ -94,7 +94,7 @@ Static locked-off tripod shot, no camera movement. She does not speak, her lips 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE STORY  
 
@@ -103,7 +103,7 @@ STEP 02 / 10  ·  THE STORY
 The brief is one sentence: $200 to $4000 in two years, with three moves. Each scene gets one idea and one picture, and nothing stays longer than 3.4 seconds.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **HOW $4000 three Room 1 Bars Office 2 Sky 3 Pitch**  
 
@@ -154,7 +154,7 @@ Cut my two clips into a 20-second story reel at 60 fps. HOW behind her head, $20
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE EDIT  
 
@@ -190,7 +190,7 @@ Scene 1: a huge HOW behind her head, Oswald ExtraLight squeezed to 80 % wide. Le
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE 3D SETS  
 
@@ -232,7 +232,7 @@ In Blender from Python, build a 90s beige CRT computer (bevelled bezel, curved g
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE SCREEN  
 
@@ -278,7 +278,7 @@ Render three passes of each set: the room, the screen’s light on the room, and
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -318,7 +318,7 @@ COLOUR orange 255, 110, 43, white, near black
 
 ENTER grow out of a blur on a quint ease, exits on smootherstep
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -382,7 +382,7 @@ Transitions: zoom cuts with a short radial blur between her shots; an orange pix
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -418,7 +418,7 @@ Put the reel on the monitor in my room render. Mix the light passes for night: t
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -441,7 +441,7 @@ THE SOUND MAP: 151 SOUNDS AND A GROOVE IN 19.5 S
 **S1 S2 S3 S4 S5 S6 S7 S8**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -459,7 +459,7 @@ THE SOUND MAP: 151 SOUNDS AND A GROOVE IN 19.5 S
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -478,10 +478,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0029.webp)
+![Embedded image from page 12](assets/image-0029.webp)
 
 No word over her face; HOW stays behind her head in every frame.  
 
@@ -495,7 +495,7 @@ Every glyph exists in the font you picked.
 
 The contact sheets caught three things: a washed-out CRT screen, an iris that filled the frame too fast, and a check mark the font didn’t have. All three were fixed before anyone saw it.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

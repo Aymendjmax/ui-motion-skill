@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: two people who don’t exist, four 8-sec
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -49,7 +49,7 @@ How the reel you just watched was made: two people who don’t exist, four 8-sec
 
 04. **Push, cover, whip, flash. 139 sounds and a night pad, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -70,7 +70,7 @@ Both are invented. One wide picture sets the place, the light and the clothes; t
 *HER CLOSE-UP HIS CLOSE-UP*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE WIDE PICTURE (NANO BANANA, FREE)
@@ -82,7 +82,7 @@ Photorealistic 16:9 frame from an outdoor video podcast on a city rooftop at blu
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -97,7 +97,7 @@ A clip is 8 seconds, so the script is four lines that each fit one breath: her q
 *HER QUESTION HIS FIRST ANSWER*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 
 ![THE WIDE HIS LAST LINE](assets/image-0009.webp)
@@ -106,7 +106,7 @@ A clip is 8 seconds, so the script is four lines that each fit one breath: her q
 *THE WIDE HIS LAST LINE*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0010.webp)
+![Embedded image from page 4](assets/image-0010.webp)
 
 
 #### PROMPT — HIS FIRST ANSWER (VEO 3.1 LITE, START FRAME)
@@ -126,7 +126,7 @@ Flow’s “Return silent videos” switch must be off for talking clips.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE FIX  
 
@@ -137,7 +137,7 @@ The words were right, so the clip looked fine at a glance. Her mouth wasn’t: s
 HER QUESTION CLIP, 8 S: LIPS AND VOICE DON'T LINE UP  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 her mouth moves here  
 
@@ -174,7 +174,7 @@ Check lip sync on every talking clip: measure the mouth opening per frame with f
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE VOICE  
 
@@ -213,7 +213,7 @@ The video is retimed with the same formula: source time = start + (reel time −
 
 His wide line has one cut. The edit cuts to the close-up on that exact frame, so the jump is never seen.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE FOOTAGE  
 
@@ -226,10 +226,10 @@ STEP 05 / 10  ·  THE FOOTAGE
 *1280 X 720, AS IT CAME HIS MATTE, EVERY FRAME*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 THE MATTE AT WORK: A WORD BEHIND HIM, AMBER DOTS ON HIM  
 
@@ -245,14 +245,14 @@ A video matting model cuts each person out on every frame, a guided filter follo
 
 A touch of contrast, navy shadows, warm highlights from the string lights.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE WORDS  
 
 #### Big words, behind their heads.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
 
 ![THE OPEN: CRINGE? BEHIND BOTH OF THEM, TWO ARROWS](assets/image-0014.webp)
@@ -276,14 +276,14 @@ LABELS General Sans Semibold; Space Mono for numbers, tags and the typed sentenc
 
 MOTION each letter grows from 62 % with a blur, 0.5 s, the word lands on the spoken word
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGES  
 
 #### Pages made of photos.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0016.webp)
+![Embedded image from page 9](assets/image-0016.webp)
 
 
 ![WHAT THEY SAID: THE LIST SCROLLS, ONE PRINT PER LINE](assets/image-0018.webp)
@@ -292,13 +292,13 @@ STEP 07 / 10  ·  THE PAGES
 *WHAT THEY SAID: THE LIST SCROLLS, ONE PRINT PER LINE*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0017.webp)
+![Embedded image from page 9](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.webp)
+![Embedded image from page 9](assets/image-0019.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.webp)
+![Embedded image from page 9](assets/image-0020.webp)
 
 
 ![A PRINT WITH TAPE A CARD STACK](assets/image-0021.webp)
@@ -307,13 +307,13 @@ STEP 07 / 10  ·  THE PAGES
 *A PRINT WITH TAPE A CARD STACK*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0022.webp)
+![Embedded image from page 9](assets/image-0022.webp)
 
 01. **Made, not found**
 
 Every photo is a Flow picture of the guest at 19: filming in his room, at the coffee machine, editing at night. Three invented people for the cards. The paper is ours: night navy, faint rules, string-light bokeh.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SCENES  
 
@@ -348,7 +348,7 @@ page*
 *A WORD ON HIS CHEST THE COMMENT*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0026.webp)
+![Embedded image from page 10](assets/image-0026.webp)
 
 01. **Typed on the word**
 
@@ -358,7 +358,7 @@ Each line types in when it is said. Earlier lines step back; the last one turns 
 
 Whip between faces, push into pages, cover between pages, a flash into the close. 0.40 s, motion blur only while it moves.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -369,7 +369,7 @@ Every move has a sound and every big one sits in a pause. While they talk, the e
 THE SOUND MAP: 139 SOUNDS AND A NIGHT PAD IN 23.7 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -405,17 +405,17 @@ A sub and a glint when the colour lands, on NEVER and on HATE.
 
 Dm, Bb, F, C, changing with the scenes, quiet and low.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  FRAME + QA  
 
 #### Your frame, then check.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 The reel you saw is a before-after page built from zero in code, in the reel’s own night navy and amber: “Two mics.” and “One prompt.”, the edit large, the raw take as a print, a transcript that lights up, a timeline with the real waveform. Make yours the same way.  
 
@@ -450,7 +450,7 @@ a scene change
 
 ##### 1138 frames at 48 fps, −14 LUFS, true peak −0.87 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

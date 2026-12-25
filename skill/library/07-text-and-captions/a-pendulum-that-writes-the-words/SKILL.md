@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the 19-second kinetic-type reel was made: a bouncing ball, a real pendulum, 
 *LETTERS ROCK AS THE BALL PASSES*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![SIX WAYS TO CHANGE A LOOK](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the 19-second kinetic-type reel was made: a bouncing ball, a real pendulum, 
 
 *SIX WAYS TO CHANGE A LOOK*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -71,7 +71,7 @@ Python with skia and numpy for every frame, a tiny 3D renderer for the blocks, o
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE PLAN  
 
@@ -102,7 +102,7 @@ DROP
 
 Poppins and Oswald instead of their fonts, a coral ball, our own track. Only the rhythm and the order of the scenes came from the reference.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE WORDS  
 
@@ -136,14 +136,14 @@ Three page-colour changes. Each one is a circle that grows out of the spot where
 
 Build, don’t replace.“we” moves up to make room for “build.”, and shape / light / depth stack line by line. Adding words reads calmer than swapping them.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE PHYSICS  
 
 #### A real pendulum, not a clock hand.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.webp)
+![Embedded image from page 5](assets/image-0010.webp)
 
 GREY: V2 HOLDS AND SNAPS. CORAL: V3 SWINGS LIKE A WEIGHT ON A STRING  
 
@@ -157,14 +157,14 @@ A wide swing takes longer than a small one, so gravity is set for 28°. Each hal
 
 A little air drag (28° down to 25°), a string that stretches a few pixels when it pulls hardest, motion blur on the ball.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE WIPE  
 
 #### Letters in the ball’s wind.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
 3.60 S: THE BALL WIPES THE OLD STACK INTO THE NEW LINE  
 
@@ -182,7 +182,7 @@ Old text on one side of the ball, new text on the other, with a 56 px soft edge.
 
 Pushed the way the ball goes, it rocks on its baseline, swings back once and settles in about 0.6 s. Letters in the middle, where the ball is fastest, rock the most.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE LAMP  
 
@@ -216,14 +216,14 @@ The lamp moves through nine keys and the cone opens from 7° to the whole frame,
 
 The dark rides the string.It slides in from the right edge, sticks to the string, is carried across by the last swing and closes the frame. No cut into the lamp scene.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE DROP  
 
 #### Eight looks, no hard cuts.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.webp)
+![Embedded image from page 8](assets/image-0015.webp)
 
 
 ![V1: 16 LOOKS, A HARD CUT EVERY 0.2 S](assets/image-0016.webp)
@@ -239,7 +239,7 @@ The note on v1: “not smooth at all, instant transitions”.The frame flipped o
 
 The lamp grows into a circle with the first look inside. It speeds up into the drop and keeps that speed through it, so the beat hits without a jolt.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE 3D  
 
@@ -273,7 +273,7 @@ Every slab arrives on its own delay, the word sways on the beat, and on the boom
 
 Blur where it moves fast.Only while the blocks fly in or blow apart, each frame is three sub-frames averaged, so the motion smears like a real camera.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE VERSIONS  
 
@@ -297,14 +297,14 @@ ONE FILE PER VERSION: PALETTE + SOUND KIT
 
 5 emerald + grape, a plucked string, paper and keys
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  SOUND + QA  
 
 #### A sound per move, a check per frame.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0020.webp)
+![Embedded image from page 11](assets/image-0020.webp)
 
 
 ![EVERY DOT IS A SOUND PLACED ON A MOVE](assets/image-0021.webp)
@@ -324,7 +324,7 @@ effects over our own 150 BPM track, mixed to −14 LUFS.
 
 A frame that changes far more than its neighbours is a hard cut. v1 had 34, v3 has 0.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

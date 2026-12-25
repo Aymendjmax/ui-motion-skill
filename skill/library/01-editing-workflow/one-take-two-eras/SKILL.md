@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -55,7 +55,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **A year behind her, verdict stamps, a thumbnail, 88 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -95,7 +95,7 @@ Here is a line from a talking-head reel: “[line]”. Find the original video o
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SOURCE  
 
@@ -127,7 +127,7 @@ On those frames the window ends above 80 % of the height. 4K leaves the room.
 
 The same script runs on every frame of the finished edit. Zero caption pixels.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE LOOK  
 
@@ -163,7 +163,7 @@ THUMB loud colour, yellow words with a black outline, a red arrow
 
 *2020*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
@@ -205,7 +205,7 @@ When the 2020 version starts, the year flies into the camera’s date stamp.
 
 *INTO THE DATE*
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE 2020 VERSION  
 
@@ -245,7 +245,7 @@ From the switch on, show the footage through a camcorder viewfinder: corner mark
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE 2020 VERSION  
 
@@ -287,7 +287,7 @@ Give each claim one graphic, never two at once: a red rubber stamp with ink text
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE TWIST  
 
@@ -327,7 +327,7 @@ On “hard things” shrink the frame into a 2020-style thumbnail with her head 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -344,7 +344,7 @@ Counter clicks, camera beeps, stamps, a tape stop when the 2020 video dies, a wa
 **THE SOUND MAP: 88 SOUNDS IN 27 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **TICKS**  
 
@@ -366,7 +366,7 @@ Keep her voice as it is. Put a click on every digit of the counter, beeps on the
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -400,7 +400,7 @@ Each card draws itself at its scene’s start, so the two play side by side.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -419,7 +419,7 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY GRAPHIC, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0025.webp)
+![Embedded image from page 12](assets/image-0025.webp)
 
 No pixel of her own captions in any frame (checked by script).  
 
@@ -433,7 +433,7 @@ Exact frame count (1640), 59.94 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

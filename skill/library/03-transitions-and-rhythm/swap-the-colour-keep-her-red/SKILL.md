@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 *REFERENCE YOURS: YOUR COLOUR*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The edit frame for frame: every cut, word and move kept.**
 
@@ -52,7 +52,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **Sound in their structure: the bed drops out, a click on each word, one hit.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -101,7 +101,7 @@ Here are frames of an edit, every 3 frames, with timestamps. List every scene: s
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SOURCE  
 
@@ -133,7 +133,7 @@ This is a before/after. Find the edit card: is it static? Measure its exact edge
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE SOURCE  
 
@@ -161,7 +161,7 @@ Recolour and every check run on the sharp frames, never the soft ones.
 
 On a PC without CUDA, DirectML runs it: about 15 minutes for 690 frames.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE COLOUR  
 
@@ -174,7 +174,7 @@ STEP 04 / 10  ·  THE COLOUR
 *HER MATTE HER RED, UNTOUCHED*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 01. **A matte on every frame**
 
@@ -198,7 +198,7 @@ Make a matte of the person on every frame, per shot. Protect everything inside i
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE COLOUR  
 
@@ -221,7 +221,7 @@ LEAK their green light leak turns blue-violet too
 *REFERENCE YOURS*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -233,7 +233,7 @@ Swap [colour] to [hex] in Lab, only in the frames where it lives, outside the pe
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE MOTION  
 
@@ -279,7 +279,7 @@ noise flash into black and white
 
 *B&W*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE SOUND  
 
@@ -296,7 +296,7 @@ Nothing of theirs is copied: your own sounds, placed where theirs sat.
 THE SOUND MAP: 104 SOUNDS IN 20.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **LOWS**  
 
@@ -320,7 +320,7 @@ Separate the voice from this edit and map what's left: bed, drops, whooshes, cli
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  PICTURE + SOUND  
 
@@ -348,7 +348,7 @@ STEP 08 / 10  ·  PICTURE + SOUND
 
 The bed stays out after the hit. Coming back for half a second sounds like a mistake.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -378,7 +378,7 @@ The before/after sits on your brand gradient, a shade deeper so the violet in th
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -397,10 +397,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0008.webp)
+![Embedded image from page 12](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0024.webp)
+![Embedded image from page 12](assets/image-0024.webp)
 
 Their colour gone everywhere. Hers kept: lips, nails, thread.  
 
@@ -414,7 +414,7 @@ Exact frame count (618 at 30 fps), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

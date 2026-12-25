@@ -12,10 +12,10 @@ vector_figure_crops: 1
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
 ![11 prompts 2 mistakes 1 final check](assets/image-0002.jpeg)
@@ -35,46 +35,46 @@ vector_figure_crops: 1
 
 One photo splits in two, an object comes out, and a beam of light carries the last words. Nothing was filmed.
 
-### الصفحة 2
+### Page 2
 
 #### One thought, three pictures  
 
 The voice says one long thought about a footballer. The pictures open it up, step by step.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.jpeg)
+![Embedded image from page 2](assets/image-0005.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.jpeg)
+![Embedded image from page 2](assets/image-0006.jpeg)
 
 1. **Open it**
 
 The photo slides apart. Inside is what it’s really about.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.jpeg)
+![Embedded image from page 2](assets/image-0007.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0008.jpeg)
+![Embedded image from page 2](assets/image-0008.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0009.jpeg)
+![Embedded image from page 2](assets/image-0009.jpeg)
 
 2. **Look closer**
 
 One detail fills the screen: an eye, for “has vision”.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0010.jpeg)
+![Embedded image from page 2](assets/image-0010.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0011.jpeg)
+![Embedded image from page 2](assets/image-0011.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0012.jpeg)
+![Embedded image from page 2](assets/image-0012.jpeg)
 
 3. **Step back**
 
@@ -84,15 +84,15 @@ A beam of light shows the last words. Then you see the whole field.
 
 The pictures tell the rest. So it still makes sense when somebody watches without sound.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.jpeg)
+![Embedded image from page 3](assets/image-0013.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0014.webp)
+![Embedded image from page 3](assets/image-0014.webp)
 
 1. **One thought**
 
@@ -122,7 +122,7 @@ Only ones you have the rights to.
 
 It works in a folder on your computer and puts everything together.
 
-### الصفحة 4
+### Page 4
 
 #### What’sinside?  
 
@@ -164,7 +164,7 @@ Give me ten real objects that could stand for this point. Each one should be eas
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Not this.That.  
 
@@ -206,7 +206,7 @@ Three sentences. 1: “… didn’t need …”. 2: very short, and it ends on t
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### The voice sets the time  
 
@@ -243,14 +243,14 @@ Then suggest the three moments for my pictures: where the photo opens, where we 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Thephoto  
 
 It gets cut right down the middle. So the person, or the thing, has to stand in the center, with calm space on both sides.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0017.jpeg)
+![Embedded image from page 7](assets/image-0017.jpeg)
 
 
 ![generated cropped, softer on the paper](assets/image-0018.jpeg)
@@ -259,7 +259,7 @@ It gets cut right down the middle. So the person, or the thing, has to stand in 
 *generated cropped, softer on the paper*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0019.jpeg)
+![Embedded image from page 7](assets/image-0019.jpeg)
 
 Our player doesn’t exist.No club, no badge, and we don’t use anybody’s face without asking.  
 
@@ -279,7 +279,7 @@ The person is exactly in the center, cropped from just above the hair to the wai
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Theobject, in 3D  
 
@@ -319,7 +319,7 @@ First show me four stills: front, half turned, from the side, taken apart. Once 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Thesplit  
 
@@ -392,14 +392,14 @@ The camera moves in very slowly the whole time. Nothing may jump. Show me ten st
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Nine words areenough  
 
 These aren’t subtitles. Only the two most important lines are on the screen, and each of them has one big word.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0028.jpeg)
+![Embedded image from page 10](assets/image-0028.jpeg)
 
 
 ![Small line thin, gray, quiet](assets/image-0029.jpeg)
@@ -408,10 +408,10 @@ These aren’t subtitles. Only the two most important lines are on the screen, a
 *Small line thin, gray, quiet*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.jpeg)
+![Embedded image from page 10](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0031.jpeg)
+![Embedded image from page 10](assets/image-0031.jpeg)
 
 Big word almost three times as large, very bold  
 
@@ -435,82 +435,82 @@ Check every frame: no word touches another one, the object or the edge of the sc
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Hide thecut  
 
 There are only two changes of scene in the whole reel, and you hardly notice them. Three ways to do it:  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0032.jpeg)
+![Embedded image from page 11](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0033.jpeg)
+![Embedded image from page 11](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0034.jpeg)
+![Embedded image from page 11](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0035.jpeg)
+![Embedded image from page 11](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0036.jpeg)
+![Embedded image from page 11](assets/image-0036.jpeg)
 
 Cut inside the blur The camera moves in and loses focus. The next scene starts just as blurry and gets sharp. Your eye takes it for one movement.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0037.jpeg)
+![Embedded image from page 11](assets/image-0037.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0038.jpeg)
+![Embedded image from page 11](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0039.jpeg)
+![Embedded image from page 11](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0040.jpeg)
+![Embedded image from page 11](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0041.jpeg)
+![Embedded image from page 11](assets/image-0041.jpeg)
 
 Go through a circle Round lens, round hole. A red circle opens behind the glass and becomes the new room. Later the circle closes, right onto the lantern.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0042.jpeg)
+![Embedded image from page 11](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0043.jpeg)
+![Embedded image from page 11](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0044.jpeg)
+![Embedded image from page 11](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0045.jpeg)
+![Embedded image from page 11](assets/image-0045.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0046.jpeg)
+![Embedded image from page 11](assets/image-0046.jpeg)
 
 Just step back No cut at all. The camera rises until you see the whole field. The small thing from the start now stands in something huge.  
 
 The rule behind it: something from the old picture leads into the new one. A blur, a shape or a place.
 
-### الصفحة 12
+### Page 12
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0047.jpeg)
+![Embedded image from page 12](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0048.jpeg)
+![Embedded image from page 12](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0049.jpeg)
+![Embedded image from page 12](assets/image-0049.jpeg)
 
 #### Light is thetext box  
 
 The last words exist only in the light. Where the beam ends, the letter ends too.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0050.webp)
+![Embedded image from page 12](assets/image-0050.webp)
 
 It arrives, waits, moves on.  
 
@@ -534,7 +534,7 @@ Show me stills: beam arriving, text complete, beam leaving, last frame.
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### 16 sounds and one drop  
 
@@ -543,7 +543,7 @@ Under the voice is one calm song. Everything else you hear belongs to something 
 **the drop bigger dot, louder sound**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-01.webp)
+![Vector figure from page 13](assets/diagram-page-013-01.webp)
 
 **Moves**  
 
@@ -573,7 +573,7 @@ Then list everything that visibly moves, with its second. Choose one fitting sou
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Now all of it  
 
@@ -608,26 +608,26 @@ Render a small version first and look at it frame by frame. Fix jumps, half lett
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Page 16 shows what we had to fix.
 
-### الصفحة 15
+### Page 15
 
 #### Same edit, new world  
 
 We made it twice. The steps are the same, the look isn’t.  
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0051.jpeg)
+![Embedded image from page 15](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0052.jpeg)
+![Embedded image from page 15](assets/image-0052.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0053.jpeg)
+![Embedded image from page 15](assets/image-0053.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0054.jpeg)
+![Embedded image from page 15](assets/image-0054.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0055.jpeg)
+![Embedded image from page 15](assets/image-0055.jpeg)
 
 
 ![Shape eight corners a circle](assets/image-0056.jpeg)
@@ -636,10 +636,10 @@ We made it twice. The steps are the same, the look isn’t.
 *Shape eight corners a circle*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0057.jpeg)
+![Embedded image from page 15](assets/image-0057.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0058.jpeg)
+![Embedded image from page 15](assets/image-0058.jpeg)
 
 **Color black and white peach, coral, sea green**  
 
@@ -659,7 +659,7 @@ Topic: [lighthouses]. Object: [glass lens]. Voice: [new voice.wav]. Colors: [pea
 
 Change the shape of the photo, the fonts, the close-up, how the scenes change and where the sounds are. Calculate all times again from the new voice. Then put both reels side by side and tell me where they still look too much alike.
 
-### الصفحة 16
+### Page 16
 
 #### Two things we gotwrong  
 
@@ -693,7 +693,7 @@ That’s how far the voice was above the effects at “small flame”. We made t
 
 The time, what’s wrong, what it should be.You don’t need more than that.
 
-### الصفحة 17
+### Page 17
 
 
 ![Before youpost it](assets/image-0061.jpeg)
@@ -702,7 +702,7 @@ The time, what’s wrong, what it should be.You don’t need more than that.
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0062.webp)
+![Embedded image from page 17](assets/image-0062.webp)
 
 Watch it without sound.Is the idea clear from the pictures alone?  
 

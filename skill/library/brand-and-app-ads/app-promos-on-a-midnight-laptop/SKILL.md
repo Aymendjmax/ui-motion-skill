@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A promo film for an app, rendered in five colour versions, playing on a laptop i
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A promo film for an app, rendered in five colour versions, playing on a laptop i
 *APP PROMO VIDEOS AMBER VERSION*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Halvo is an app we invented; its promo exists in emerald, cobalt, coral, berry and amber.**
 
@@ -50,7 +50,7 @@ A promo film for an app, rendered in five colour versions, playing on a laptop i
 
 03. **Bright keys in C minor and sixteenth-note hats give it a product-launch pace.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE ROOM  
 
@@ -71,11 +71,11 @@ The same Blender desk as the other trials, rendered once. Here the lights lean e
 *SCREEN OFF, COLOURS MIXED IN WITH THE SCREEN ON*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 A green rim, a neutral lamp.The rim pass carries most of the green and the lamp stays close to white, so the UI colours on screen still read true.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SCREEN  
 
@@ -105,7 +105,7 @@ Draw my laptop page at 2880 x 1800, warp it onto the screen corners from Blender
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE HOOK  
 
@@ -143,7 +143,7 @@ TYPE Satoshi Black for the topic and all small lines
 
 COLOUR white on a dark green room; emerald #2FD39A for the accent
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE EDITS  
 
@@ -165,7 +165,7 @@ The five versions were rendered straight from the promo's own code, without the 
 
 Each clip starts where a card flips, a number counts or the icon lands.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  STEP 1  
 
@@ -183,7 +183,7 @@ Four beats, real UI cards in 3D, spring motion, a cursor that taps, numbers that
 
 Make a 14-second promo video for my app from screens/. Four beats: scan, read, split, settle. One line each. Rebuild every screen as real UI cards in 3D, with spring motion and a cursor that taps buttons. Numbers must add up on screen. No fake values. One accent colour from my logo, soft fog background. End on the icon and the tagline. UI clicks on every tap, music that lands on the logo. Render final.mp4, then the same edit in 4 colours.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  STEP 2  
 
@@ -210,9 +210,9 @@ Rendering 5 colour versions, then Done with the 14-second file size.
 *STEP 1 IN THE REEL STEP 2 IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -244,7 +244,7 @@ Every 1.8 s the angle changes on the beat with a small punch-in.
 
 Two shots are mirror images of earlier angles with the screen corners re-ordered, which gives new compositions without a new render.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -255,7 +255,7 @@ The brightest kit of the five: C minor keys, sixteenth hats and claps at 100 BPM
 ALL 52 SOUNDS, BY KIND  ·  MUSIC AT 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 filtered breakdown (steps 1-2)  
 
@@ -287,7 +287,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1008 FRAMES (0-255)
 
 ##### −14 LUFS, true peak −1.8 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

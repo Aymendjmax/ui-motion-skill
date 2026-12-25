@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,10 +21,10 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the reel you just watched was made: a guest and a host from two pictures, eight talking clips, big words behind them, nine graphic pages, a real move on every cut, and the whole trailer on a monitor in a 3D room. With the prompts.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE TWO START PICTURES](assets/image-0003.webp)
@@ -32,7 +32,7 @@ How the reel you just watched was made: a guest and a host from two pictures, ei
 
 *THE TWO START PICTURES*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -45,7 +45,7 @@ How the reel you just watched was made: a guest and a host from two pictures, ei
 *A WORD BEHIND HER A PAGE ON HER LINE*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
 ![HIS QUESTION THE HEADLINES](assets/image-0006.webp)
@@ -54,7 +54,7 @@ How the reel you just watched was made: a guest and a host from two pictures, ei
 *HIS QUESTION THE HEADLINES*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.webp)
+![Embedded image from page 2](assets/image-0007.webp)
 
 01. **Two Nano Banana pictures, eight Veo clips: seven lines for her, both of his questions in one.**
 
@@ -64,7 +64,7 @@ How the reel you just watched was made: a guest and a host from two pictures, ei
 
 04. **The raw clip plays in the Source panel. 187 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE LOOK  
 
@@ -73,10 +73,10 @@ STEP 01 / 10  ·  THE LOOK
 Guest and host are two pictures of the same night studio. The host’s prompt is the reverse angle, so a cut between them reads like two cameras in one room. Slim, fitted clothes, closed shoes, mouth closed.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0008.webp)
+![Embedded image from page 3](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0009.webp)
+![Embedded image from page 3](assets/image-0009.webp)
 
 HER: THE FIRST FRAME OF 7 CLIPS HIM: THE FIRST FRAME OF 1 CLIP  
 
@@ -90,7 +90,7 @@ Photorealistic landscape 16:9 frame from a cinematic night-time podcast intervie
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -124,7 +124,7 @@ The slim woman with short curly hair in the fitted black turtleneck, at the waln
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE TEMPO  
 
@@ -135,7 +135,7 @@ Feedback on the first cut: “too many silences; everything faster and smooth, w
 SAME LINES, 58.1 S DOWN TO 49.3 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 first cut
 58.1 s  
@@ -158,7 +158,7 @@ Inside a line, a pause of 0.20 s or more keeps 0.10 s and the rest runs 6x. Paus
 0.03 s between lines, 0.08 s of picture before the first word. The silent brand
 card went too.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  3D WORDS  
 
@@ -171,7 +171,7 @@ STEP 04 / 10  ·  3D WORDS
 *BEHIND HER BEHIND HIM*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0006.webp)
+![Embedded image from page 6](assets/image-0006.webp)
 
 
 ![+0.04 S](assets/image-0010.webp)
@@ -209,7 +209,7 @@ A condensed black face from ivory to mint, extruded in dark layers with a soft s
 
 From 74 % to full size in 0.55 s with a blur that sharpens (the four frames above); it leaves with a 6 % shrink and a blur.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE PAGES  
 
@@ -258,7 +258,7 @@ STEP 05 / 10  ·  THE PAGES
 *AN EXPERIENCE*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0021.webp)
+![Embedded image from page 7](assets/image-0021.webp)
 
 
 ![MERGE](assets/image-0022.webp)
@@ -280,7 +280,7 @@ Ink, ivory and one mint. The fake headlines are grey cards, so mint stays for th
 
 “Every reel says one prompt…” plays in black and white and dissolves back to colour on “Sure”.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TRANSITIONS  
 
@@ -309,7 +309,7 @@ Feedback: “entrances have to be smooth, not just appear instantly … nothing 
 20 BOUNDARIES, 20 REAL MOVES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 shots  
 
@@ -331,7 +331,7 @@ A push slides both shots with motion blur from the speed. A page covers the shot
 
 No white flashes, no glitch hits, no card: only the move.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  MOTION  
 
@@ -371,7 +371,7 @@ A word that lives until a transition goes out with its frame instead of fading o
 
 A framing change inside a line is an eased zoom, and every line pushes in slowly by 2.8 %.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE EDITOR  
 
@@ -384,7 +384,7 @@ STEP 08 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0027.webp)
+![Embedded image from page 10](assets/image-0027.webp)
 
 01. **A landscape layout**
 
@@ -398,7 +398,7 @@ V1 coloured by speaker, V2 the nine pages, A1 the actual voice, a moving playhea
 
 “Opus 5.5 cooked this / Comment CLAUDE for the full guide”, about 40 px above the monitor.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE ROOM  
 
@@ -430,7 +430,7 @@ A Blender room as light passes: navy fluted walls, a dark walnut desk, a black l
 
 Each frame, the screen’s average colour lights the room through a second pass, so a bright page lifts the whole desk.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -439,7 +439,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 187 SOUNDS AND A BED IN D MINOR, 49.3 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **MOVES**  
 
@@ -471,7 +471,7 @@ Each word is checked in the speech band: an effect over a word drops 3 dB at a t
 
 ##### 2960 frames at 60 fps, −14 LUFS, true peak −1.6 dBTP; every face in this guide has closed lips.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

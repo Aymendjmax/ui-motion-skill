@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 *RAW: THE 4K VIDEO YOURS: THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A raw talking head, cut by sound, in our violet style.**
 
@@ -52,7 +52,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **An ending that draws his last line, and 153 sounds under it all.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SOURCE  
 
@@ -98,7 +98,7 @@ Find a 4K talking-head video where the speaker asks a question, gives a short li
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE CUT  
 
@@ -132,7 +132,7 @@ Cut these lines from the audio: [times]. Put every cut inside a measured silence
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE STYLE  
 
@@ -168,7 +168,7 @@ GRADE warm, the lower quarter sinks to black
 
 *BIG WORD*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE MATTE  
 
@@ -198,7 +198,7 @@ The wall’s seams were measured; the panels between them turn violet and keep t
 
 5. **MINUTES and SONNET are drawn under the matte: his head stays in front.**
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE SOURCE  
 
@@ -224,7 +224,7 @@ The wall is fitted from the circle’s own wall pixels, its seams continued; his
 
 A seek by timestamp came out 1.3 s late. Measure sync on the picture, not the file clock.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE B-ROLL  
 
@@ -268,7 +268,7 @@ Show B-roll only as a small rounded card above centre for 1.5 s. Blur and dim th
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE LOGO  
 
@@ -298,7 +298,7 @@ Spark and “Opus” on a dark pill: it springs in, the word wipes on, one light
 
 Through the cut it shrinks into its row of the ending: one object, two jobs.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE ENDING  
 
@@ -330,7 +330,7 @@ In colour, a usage card: Opus for everything hits its limit, matched to the job 
 
 The end is framed wider, his wall continued up, so nothing touches his head.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE SOUND  
 
@@ -351,7 +351,7 @@ Effects duck 10 dB while he talks; the hits sit in his breaths.
 THE SOUND MAP: 153 SOUNDS IN 25.8 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **LOWS**  
 
@@ -365,7 +365,7 @@ THE SOUND MAP: 153 SOUNDS IN 25.8 S
 
 **BED OUT THE HIT**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  TWO WAYS TO POST  
 
@@ -403,7 +403,7 @@ The edit on a laptop in a night room, rendered in Blender. The camera opens on t
 
 *LAST SHOT*
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -422,10 +422,10 @@ STEP 11 / 11  ·  PICTURE + SOUND
 *EVERY GRAPHIC, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0027.webp)
+![Embedded image from page 13](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0028.webp)
+![Embedded image from page 13](assets/image-0028.webp)
 
 Every word lands on its syllable, checked against the word times.  
 
@@ -439,7 +439,7 @@ Exact frame count (644), 25 fps, audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ An 8-second reel about views and hooks: a man who was never filmed, a gold line 
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ An 8-second reel about views and hooks: a man who was never filmed, a gold line 
 
 04. **An original 140 BPM trap score with a drop, a break and a re-drop, plus 105 effects, mixed to −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -72,7 +72,7 @@ The film sells one idea: views come from sharper cuts and a killer hook. Every s
 FOUR SCENES IN EIGHT SECONDS, AND EVERY BEAT ON SCREEN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 drop re-drop  
 
@@ -135,7 +135,7 @@ Write an 8-second reel for [my topic] in four scenes: the win, the hidden cost, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE PRESENTER (GOOGLE FLOW)  
 
@@ -181,7 +181,7 @@ Image, portrait 9:16, photorealistic: a slim man in his early thirties, short da
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  CUT-OUT + 60 FPS  
 
@@ -190,7 +190,7 @@ STEP 03 / 10  ·  CUT-OUT + 60 FPS
 Interpolation lifts the clip to 60 fps and RVM cuts him out frame by frame. The film frames him wider than the clip, so the top was empty, and the default edge fill mirrored his head into it (left). Extending the backdrop upward fixed it (right).  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
 ![EXTENDED BACKDROP: CLEAN](assets/image-0010.webp)
@@ -228,7 +228,7 @@ Interpolate my clip to 60 fps, cut the person out with RVM (one matte per frame)
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENE 01  
 
@@ -258,7 +258,7 @@ A gold path draws itself left to right in one second: a wide soft glow, a bright
 
 Title, card, line and the comets round the card are drawn first; he goes back on top through the matte, so his head covers the letters of “Climbing”.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  SCENE 02  
 
@@ -298,7 +298,7 @@ Make a glass counter card that rolls 24, 15, 8, 3, 0 % like an odometer: the old
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SCENE 03 · THE ORB  
 
@@ -342,7 +342,7 @@ Render a liquid-gold ball in numpy: reflect a studio with soft bands, let slow r
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  SCENE 03 · CARDS  
 
@@ -378,7 +378,7 @@ They arrive 35 ms apart, each with its own pop, panned to where it appears.
 
 At 5.23 s everything turns grey and inverted, with gold glitch bars, a sideways jolt and an RGB split. The drums and the 808 stop for exactly that long.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  SCENE 04  
 
@@ -418,7 +418,7 @@ Bring him back on the re-drop, zooming in out of a blur. Put “one killer” sm
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  EDITOR + ROOM  
 
@@ -427,7 +427,7 @@ STEP 09 / 10  ·  EDITOR + ROOM
 The film plays in an editor drawn in code: chat, scenes, audio and an inspector around a program player. It sits on a monitor in a green room built in Blender: a fluted bottle-green wall, a brass banker’s lamp, an oak desk.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0025.webp)
+![Embedded image from page 11](assets/image-0025.webp)
 
 THE EDITOR, 1900 PX WIDE: EXACTLY THE WIDTH OF THE SCREEN IN THE 3D ROOM  
 
@@ -451,7 +451,7 @@ THE EDITOR, 1900 PX WIDE: EXACTLY THE WIDTH OF THE SCREEN IN THE 3D ROOM
 
 The camera sits at the height of the player.Looking at the monitor from below tilts it into a keystone and the man on screen looks stretched. Level, the 9:16 player stays a true 9:16.One line on top: the first cut had two title lines; the note was to keep only the last one, the call to comment.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND, LIGHT + QA  
 
@@ -460,7 +460,7 @@ STEP 10 / 10  ·  SOUND, LIGHT + QA
 THE SOUND MAP: 105 EFFECTS OVER A 140 BPM TRAP SCORE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **WHOOSH**  
 
@@ -508,7 +508,7 @@ green = a kick in the score 0 s
 
 ##### “Comment CLAUDE” on every frame; every Omni frame checked: mouth closed, hands still.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

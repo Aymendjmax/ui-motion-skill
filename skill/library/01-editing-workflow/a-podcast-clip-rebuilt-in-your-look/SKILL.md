@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -57,7 +57,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **Your type and colours, a gold line behind him, 62 quiet sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE SOURCE  
 
@@ -105,7 +105,7 @@ Here are frames from a 16:9 edit, every 3 frames, with timestamps. Find every cu
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE SOURCE  
 
@@ -130,7 +130,7 @@ One colour curve from raw to card. Where they still differ, their words were dra
 *BEFORE CARD*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0010.webp)
+![Embedded image from page 4](assets/image-0010.webp)
 
 
 ![THEIR EDIT](assets/image-0012.webp)
@@ -156,7 +156,7 @@ This before/after shows the raw and the edit in sync. Crop both cards, fit one c
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE SOURCE  
 
@@ -175,7 +175,7 @@ Match each frame to the clean take (scale and offset) and you keep every zoom an
 A matte at full resolution. The big words go between the room and him.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0013.webp)
+![Embedded image from page 5](assets/image-0013.webp)
 
 
 ![AI UPSCALE](assets/image-0014.webp)
@@ -197,7 +197,7 @@ A matte at full resolution. The big words go between the room and him.
 
 **HIS TAKE**
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE LOOK  
 
@@ -237,7 +237,7 @@ Write a Blender Python script: a green chalkboard in a wooden frame on a warm wa
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE LOOK  
 
@@ -279,7 +279,7 @@ MOVES words rise in, banknotes fly over three cuts, B&W; with his head in a colo
 
 *ENGRAVING + TYPE*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE LINE  
 
@@ -319,7 +319,7 @@ A line behind him on “$4000” and “OUTCOME”. The first one was a comet wi
 
 The matte keeps it off his body. It never crosses his face.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE SOUND  
 
@@ -336,7 +336,7 @@ Low hits on the cuts, paper on the board, a soft sweep while the gold line draws
 **THE SOUND MAP: 62 SOUNDS IN 25 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **LOWS**  
 
@@ -358,7 +358,7 @@ Split the voice from this audio and remove clicks and rattles in it. Put a sound
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE BEFORE / AFTER  
 
@@ -392,7 +392,7 @@ Each card draws itself at its shot's start, so the two play side by side.
 
 *FINAL EDIT*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -411,7 +411,7 @@ STEP 09 / 09  ·  PICTURE + SOUND
 *ONE FRAME PER SHOT, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0031.webp)
+![Embedded image from page 11](assets/image-0031.webp)
 
 Yours over the reference: every word lands on the same frame.  
 
@@ -425,7 +425,7 @@ Exact frame count (1499), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

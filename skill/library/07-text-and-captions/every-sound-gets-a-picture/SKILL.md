@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 14-second talking-head ad on a cobalt stage: a host from Flow and Veo, a price that flies in, a collage, comment chips, and a move on every hit of the sound. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -72,7 +72,7 @@ Nine scenes: a price that flies in, type on a screen, a glitch into a collage, t
 
 **04.846 frames at 60 fps, −14 LUFS, and the lips checked against the voice in every host scene.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  HITS  
 
@@ -83,7 +83,7 @@ This edit was built on a finished sound bed. Split the voice off it, list every 
 46. **HITS IN THE SOUND** BED, THE MOVES ON SCREEN, 9 SCENES IN 14.1 S
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **SCENES hook type collage cards changed clicked CLAUDE words end**  
 
@@ -141,7 +141,7 @@ Split the voice from my sound bed with Demucs. List every hit (spectral flux, it
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  FLOW + VEO  
 
@@ -199,7 +199,7 @@ film in a dark studio, one person per prompt.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  VOICE  
 
@@ -271,7 +271,7 @@ Make one table: for every piece of every take, where it lands in the edit and ho
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  HOOK  
 
@@ -280,7 +280,7 @@ STEP 04 / 10  ·  HOOK
 The reel opens on an azure duotone with a halftone ring growing behind her. Then “$3,000” flies in letter by letter, a marker circle draws around it and “sponsor” types itself under it.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.jpeg)
+![Embedded image from page 6](assets/image-0011.jpeg)
 
 
 ![›](assets/image-0012.jpeg)
@@ -366,7 +366,7 @@ The ring is drawn behind her cut-out, the words in front, so the stage has depth
 
 the first frame.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TYPE  
 
@@ -440,14 +440,14 @@ Full-screen type while my voice continues. Each line enters from its own side on
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  COLLAGE  
 
 #### A glitch into a collage.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0026.jpeg)
+![Embedded image from page 8](assets/image-0026.jpeg)
 
 
 ![›](assets/image-0027.jpeg)
@@ -541,7 +541,7 @@ STEP 06 / 10  ·  COLLAGE
 
 *EYES FOUND*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CARDS  
 
@@ -560,7 +560,7 @@ STEP 07 / 10  ·  CARDS
 *V4*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0041.jpeg)
+![Embedded image from page 9](assets/image-0041.jpeg)
 
 
 ![V5](assets/image-0042.jpeg)
@@ -612,7 +612,7 @@ V5
 
 7.62 S
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  COMMENTS  
 
@@ -694,14 +694,14 @@ A dot swirls once, runs left to right, and the letters of “Changed” come up 
 
 ms apart.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  CTA  
 
 #### “comment CLAUDE”, then the end.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0057.jpeg)
+![Embedded image from page 11](assets/image-0057.jpeg)
 
 
 ![›](assets/image-0058.jpeg)
@@ -791,7 +791,7 @@ writes “Changed” to close.
 
 “Comment CLAUDE for the full guide” sits at the top from the first frame to the last.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -804,7 +804,7 @@ glitch squares
 +12  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 +6  
 
@@ -824,7 +824,7 @@ Lips vs voice: in every host scene the face shows the take frame the voice is pl
 
 Closed pumps in every frame of all three takes; every still in this guide holds a closed-mouth frame of the same take.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

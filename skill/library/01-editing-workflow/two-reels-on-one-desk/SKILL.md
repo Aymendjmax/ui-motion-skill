@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How both edits on the screen were made — and the desk they play on — with th
 *REEL 1 — REBUILT FROM 4K REEL 2 — NEW COLOUR*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How both edits on the screen were made — and the desk they play on — with th
 *THE ROOM — SCREEN OFF WITH BOTH REELS PLAYING*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Reel 1: a silent reel rebuilt from the 4K episode, with sound.**
 
@@ -52,7 +52,7 @@ How both edits on the screen were made — and the desk they play on — with th
 
 04. **Both reels on the monitor — their light falls on the room.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  REEL 1 — REBUILT FROM 4K  
 
@@ -76,7 +76,7 @@ Here is the transcript of a podcast clip and the link to the full episode. Find 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  REEL 1 — REBUILT FROM 4K  
 
@@ -110,7 +110,7 @@ Calendar, notes, chat — drawn as real layouts, sharp at any size.
 
 *YOURS, FROM 4K*
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  REEL 1 — REBUILT FROM 4K  
 
@@ -131,7 +131,7 @@ Main hits ~10 dB under the voice, details 15–20. One master at −14 LUFS.
 THE SOUND MAP — 46 EFFECTS + 97 KEY CLICKS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **WHOOSH**  
 
@@ -145,7 +145,7 @@ THE SOUND MAP — 46 EFFECTS + 97 KEY CLICKS
 
 **VOICE**
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  REEL 2 — A NEW BRAND COLOUR  
 
@@ -173,7 +173,7 @@ FLASH blue duotone → orange duotone
 
 *RECOLOURED*
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  REEL 2 — A NEW BRAND COLOUR  
 
@@ -207,7 +207,7 @@ Leftover blue hides in the 2–3 frames of every wipe — check each one.
 
 *CLIENT LOGO*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE DESK  
 
@@ -243,7 +243,7 @@ In Blender, build a 9:16 desk scene: wall, desk, monitor, keyboard, one window l
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE DESK  
 
@@ -269,7 +269,7 @@ A 25p and a 30p reel, both resampled to 60 fps — no stutter.
 
 Reel 1’s voice. Reel 2 plays muted and is cut to the same length.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE DESK  
 
@@ -303,7 +303,7 @@ The camera and the screen didn’t move: only the room pass changes, two minutes
 
 *SUNSET*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  BOTH REELS + THE DESK  
 
@@ -325,7 +325,7 @@ Your cover frame: every face on screen has its mouth closed.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one silent AI clip of a woman in a black
 *THE EDIT INSIDE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: one silent AI clip of a woman in a black
 
 **04.68 sounds over a 120 BPM digital pop groove, −14 LUFS, on a monitor in a 3D room.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CHARACTER  
 
@@ -93,7 +93,7 @@ Photorealistic vertical 9:16 frame from a cinematic studio video, evening. A sli
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE CLIP  
 
@@ -133,7 +133,7 @@ A video matting model cuts her out; the top row of the matte is her head top (32
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE BEATS  
 
@@ -144,7 +144,7 @@ STEP 03 / 11  ·  THE BEATS
 7.4 SECONDS, BEAT BY BEAT: NO VOICE, THE WORDS KEEP TIME  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **SCENE**  
 
@@ -224,7 +224,7 @@ My clip has no voice. Write one beat sheet: a time for every word on screen and 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  SCENE A  
 
@@ -266,7 +266,7 @@ FONT Unbounded SemiBold, one size for every word, fitted to 540 px
 
 CARD #05181A at 80 %, the page colour
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  SCENES A → B  
 
@@ -312,7 +312,7 @@ Cut to the page with a 0.24 s whip: both shots on screen, horizontal motion blur
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  SCENE C  
 
@@ -354,7 +354,7 @@ WORDS Put · time · into · ideas, the same face as scene A, smaller
 
 RING dots on three radii, 210–262 px, turning 0.35 rad/s
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  SCENE D  
 
@@ -400,7 +400,7 @@ Turn the square into a cream card with the Claude spark: grow it, then fill the 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  SCENE E  
 
@@ -436,7 +436,7 @@ Back on her the shot opens at 1.32x and 16 px blur, then eases to sharp and full
 
 “the rest” in Instrument Serif Italic, in the accent, tucked over the end of the word; viewfinder corners draw in around it. The last chord rings out.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE VERSIONS  
 
@@ -498,7 +498,7 @@ Make five versions of this edit: same beats and moves; per version a new charact
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE FRAME  
 
@@ -542,7 +542,7 @@ The edit plays in the program monitor; the raw clip plays in the Source panel at
 
 A Blender room (a teal wall and a white lamp on a stack of books) rendered once as light passes. Each frame the screen’s average colour lights it, so the room glows cream when the card fills.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -551,7 +551,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 68 SOUNDS OVER A 120 BPM GROOVE IN E MINOR  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **WHOOSH**  
 
@@ -583,7 +583,7 @@ A whoosh and a sub on the first word and the card, keys under the typing, a run 
 
 444 frames at 60 fps, −14 LUFS, true peak −1.6 dBTP; closed shoes, and closed lips in every still of this guide.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

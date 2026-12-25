@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,14 +21,14 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the reel you just watched was made: seven vintage photos from Google Flow on bone paper, a narrator, every word on his voice, little drawn moves, the card flying out of a monitor and back, and a light piece of piano. With the prompts.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 **PAGE 1 OF 7**
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -62,7 +62,7 @@ Seven pages, pushed on the words, each with one small drawn move: bubbles, a len
 
 04. **It starts and ends on a monitor in a dark room, over a light piano piece: -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -116,7 +116,7 @@ minutes.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  MULTIPLY  
 
@@ -162,7 +162,7 @@ Turn each photo into a grey plate: luminance only, 2x upscale, white point at 90
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -207,7 +207,7 @@ Read these seven lines with Chatterbox from my reference voice, three takes each
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  STRUCTURE  
 
@@ -220,7 +220,7 @@ SEVEN PAGES, SEVEN LINES, 71 WORDS, 28.7 S
 monitor  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **scroll lens + list drawer ? tv dark chair**  
 
@@ -254,7 +254,7 @@ If a push starts while he is still talking, the line before it gets a longer pau
 
 The picture never cuts a word.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TYPE  
 
@@ -300,7 +300,7 @@ Put the narration on the card word by word: small lines in a grotesk rising out 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  GRAPHICS  
 
@@ -358,7 +358,7 @@ Give every page one small drawn move in the accent colour: comment bubbles risin
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -400,7 +400,7 @@ RETURN after the last word the same move runs backwards: the monitor part again
 
 TITLES “Comment CLAUDE” at the top from the first frame; the hook sits just above the monitor
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  MUSIC  
 
@@ -411,7 +411,7 @@ The note.“Really good sound effects, and on the monitor part some light, prett
 8. **BARS OF 3.14 S FROM THE LIFT TO THE RETURN = 76.5 BPM**
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 **soft groove under the voice no drums groove**  
 
@@ -438,7 +438,7 @@ TEMPO chosen so eight bars fit exactly from the lift to the return
 MONITOR
 2.5 dB louder while the card is in the monitor; under his voice it dips 7.5 dB
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -447,7 +447,7 @@ STEP 09 / 10  ·  SOUND
 THE SOUND: HIS VOICE, THE PIANO, 59 EFFECTS, 28.7 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **WHOOSH**  
 
@@ -485,7 +485,7 @@ Give every move on the picture its own sound, built for that move: whooshes on t
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -521,7 +521,7 @@ Compare every frame of the render with the next and list the biggest jumps, then
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

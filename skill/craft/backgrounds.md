@@ -1,5 +1,5 @@
-# الخلفيات
-- فاتحة هادئة + توهج شعاعي من الأسفل بلون التمييز (ألفا ≈0.25) يتنفس ويتحرك ببطء.
-- قلب إلى اللون الداكن أو لون العلامة = إعلان فكرة كبيرة (كشف الاسم، المشكلة).
-- صورة كاملة: مع تحريك بطيء، ثم يمكن أن تنكمش إلى بطاقة.
-- الخلفية لا تنافس النص: تباين النص أولًا، ولا نص أبيض صغير على لون متوسط.
+# Backgrounds
+- Calm light base with a radial accent glow from below (alpha ≈0.25) that breathes slowly.
+- A flip to the dark or brand color announces a big idea (reveal, problem).
+- Full image with slow movement; it can later shrink into a card.
+- The background never competes with text: contrast first, no small white text on mid tones.

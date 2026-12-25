@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ A woman in a grey studio gets a lime neon line, glass panels and a whole lounge 
 
 *AFTER: CLAUDE’S EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -66,7 +66,7 @@ Claude cut her out, kept the chair, swapped the studio for a pine lounge on the 
 
 04. **It all plays in a Claude window on a monitor in a Blender room: a 120 BPM score and 127 sounds, -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -124,7 +124,7 @@ again.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  CUT-OUT  
 
@@ -168,7 +168,7 @@ Interpolate my clip to 60 fps, cut the person out with RVM (one matte per frame,
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  CHAIR MASK  
 
@@ -212,7 +212,7 @@ The camera is locked off. Make one static mask for the chair she sits on: the le
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE SWAP  
 
@@ -256,7 +256,7 @@ Vertical photo of an empty moody lounge bar at night from a static camera about 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE NEON  
 
@@ -294,7 +294,7 @@ Draw a lime neon tube as one path that loops behind her shoulders and comes back
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  HOOK GRAPHICS  
 
@@ -328,7 +328,7 @@ Inside each panel the footage is blurred, shifted 9 px for refraction and lifted
 
 “The new” in a heavy sans, word by word with a lime glow; “EDIT STYLE” wide-tracked in lime, its letters dropping in 34 ms apart.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  HEAD LINE  
 
@@ -349,7 +349,7 @@ STEP 07 / 10  ·  HEAD LINE
 *STILL*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.webp)
+![Embedded image from page 9](assets/image-0023.webp)
 
 HAND?  
 
@@ -361,7 +361,7 @@ Her head top comes from the matte in every frame, then goes through the camera�
 
 Only “hand?” takes the lime. Just the first and last word get a sound; a tick on every word would be noise.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE MIDDLE  
 
@@ -421,7 +421,7 @@ The centre square grows into a card: Claude’s spark and “made with Claude”
 Back to her: “Skip” glitches in behind her head, “the timeline” types, corner
 brackets
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  HOOK + ROOM  
 
@@ -455,7 +455,7 @@ Its four corners travel to the player’s corners in perspective, round corners 
 
 The Blender room is lit by the screen every frame; the panel gets an angle falloff, a faint veil and the lamp’s reflection.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -464,7 +464,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 127 SOUNDS OVER A 120 BPM SCORE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -514,7 +514,7 @@ whip to the page
 
 ##### Her hands checked in every Veo frame we use; chair and matte checked in colour.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

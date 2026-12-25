@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A calm bar-stool clip, mint accents and one question on a dark teal page. Everyt
 *Old footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A calm bar-stool clip, mint accents and one question on a dark teal page. Everyt
 *FEELING BEHIND HER LAST FRAME*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Yuna's footage was generated for an older trial and reused here for free.**
 
@@ -50,7 +50,7 @@ A calm bar-stool clip, mint accents and one question on a dark teal page. Everyt
 
 03. **A bright digital kit at 122 BPM, the quickest of the set.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE CLIP  
 
@@ -65,11 +65,11 @@ She sits on a black bar stool, warm lamps on a stack of books beside her. Her ta
 *ARCHIVE FRAME REEL FRAME*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 Lips together, all eight seconds.She was chosen because her mouth stays closed, which is what a music-only reel needs.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE MATTE  
 
@@ -82,7 +82,7 @@ STEP 02 / 08  ·  THE MATTE
 *CLIP FRAME MASK*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 **01.60 instead of 24**  
 
@@ -102,7 +102,7 @@ Make this clip 60 fps at 1080 x 1920 with motion interpolation. Matte her out of
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE WORDS  
 
@@ -140,7 +140,7 @@ TYPE Saira Extra Condensed Black, Instrument Serif Italic
 
 COLOUR mint white #EAFFF8 on dark teal; mint #63F2CB for accents
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE WORDS  
 
@@ -153,7 +153,7 @@ STEP 04 / 08  ·  THE WORDS
 *HEAD LINE AND WORD BOX BRACKETS AND A MINT DOT*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 01. **Measured, then placed**
 
@@ -163,7 +163,7 @@ Her matte gives the head line; big words sit on it so her hair covers the bottom
 
 Warm bulbs next to her are softened inside the text band so they never look in front of the words.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE PAGE  
 
@@ -172,7 +172,7 @@ STEP 05 / 08  ·  THE PAGE
 Off to the left goes her shot, and a dark teal page arrives. you? is the single word set in mint italic.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 DOES YOUR EDIT FEEL LIKE YOU?  
 
@@ -186,7 +186,7 @@ DOES YOUR EDIT FEEL LIKE YOU?
 
 Keep it clean, calm and on the beat
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE PAGE  
 
@@ -206,7 +206,7 @@ The mint send button gives a little and a thin ring spreads out from it.
 
 Progress fills in mint as Editing counts up, then a check appears with a slight bounce.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE WORDS  
 
@@ -244,7 +244,7 @@ Each letter drops from above with a little blur; sparkles then turn beside the w
 
 *OUR PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -255,7 +255,7 @@ Sixteenth-note hats, bright keys and a punchy kick. The filter holds it back unt
 ALL 49 SOUNDS, BY KIND  ·  DIGITAL POP KIT, 122 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 push push  
 
@@ -289,7 +289,7 @@ Words stay off her face throughout.
 
 −14 LUFS, true peak under −1.5 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

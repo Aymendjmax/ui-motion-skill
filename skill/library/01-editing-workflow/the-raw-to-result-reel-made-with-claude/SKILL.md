@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 10-second clip: one AI host, her raw take on the left, the finished edit on the right, B-roll on every phrase and our own sounds. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 10-second clip: one AI host, her raw take on the left, the finished edit on th
 
 **04.299 frames, 12 sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. The slim woman talks to the host off camera 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -172,7 +172,7 @@ Write my new lines on [topic]: one phrase for each phrase of the edit, each abou
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  LAYOUT  
 
@@ -228,7 +228,7 @@ Make a 9:16 page on a latte silk background with soft diagonal light. Put the ra
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  B-ROLL  
 
@@ -284,7 +284,7 @@ A photorealistic 3D render of a single roasted coffee bean, three-quarter angle,
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  VOICE  
 
@@ -324,7 +324,7 @@ Place my takes with no time-stretch: every word at 1.0×, joins only where the v
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  LIPS  
 
@@ -368,7 +368,7 @@ Check the lips on the final video: measure the mouth opening per frame against t
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  MOTION  
 
@@ -379,7 +379,7 @@ STEP 07 / 10  ·  MOTION
 THE FLOATING OBJECT, HOW FAR IT MOVES EACH FRAME  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **before 4 back**  
 
@@ -392,7 +392,7 @@ before now a frame where it went back
 THE CAMERA ON HER CLOSE-UP, ZOOM STEP PER FRAME  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **before 2 back**  
 
@@ -412,7 +412,7 @@ Fit every move as a one-way curve: an isotonic fit, then a light smoother. Print
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  TYPE  
 
@@ -454,7 +454,7 @@ Put my new words into the caption slots of the edit and move every pop onto the 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -465,7 +465,7 @@ Our own sound design, not the sounds of the edit we learned from. A whoosh and a
 12 SOUNDS: 4 LIBRARY SOUNDS (AT MOST 3× EACH), HITS AND TAPS MADE IN CODE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **her bean type her wide first sip nutty**  
 
@@ -505,7 +505,7 @@ Add a whoosh and a low hit where a new scene slides in, a paper slide where each
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -559,7 +559,7 @@ No move goes back, not even for a frame.
 
 Stills of people: mouth closed, eyes open.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

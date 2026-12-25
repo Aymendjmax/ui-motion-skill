@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: a laptop filmed by a phone, a raw take d
 *THE SCREEN, DRAWN IN CODE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE WALL OF REELS](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: a laptop filmed by a phone, a raw take d
 
 *THE WALL OF REELS*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -67,7 +67,7 @@ How the reel you just watched was made: a laptop filmed by a phone, a raw take d
 
 03. **Two Blender rooms, the app UI drawn with skia, Python + ffmpeg for the rest. 120 BPM score, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 06  ·  THE ROOMS  
 
@@ -101,7 +101,7 @@ Six camera keys: it glides onto the dropped clip, the skill menu, the send butto
 
 Slow sine drift and a little roll, plus a soft bump on the drop, the send and “Done”. The far city fades to black up top, so the hook reads.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 06  ·  THE SCREEN  
 
@@ -110,7 +110,7 @@ STEP 02 / 06  ·  THE SCREEN
 The Claude desktop screen is drawn frame by frame with skia: menu bar, sidebar, “Evening, Etheron”, three recent artifacts (our own reels), the prompt box, the cursor.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0009.webp)
+![Embedded image from page 4](assets/image-0009.webp)
 
 2.5 S: “/TALK” OPENS OUR SKILLS, THE TOOLTIP EXPLAINS THE FIRST ONE  
 
@@ -120,14 +120,14 @@ The clip is dragged in with a blue drop outline, “/talk” is typed one key ev
 
 Lay the screen out for the lens.The phone only sees the right ~60 % of the screen. An expanded sidebar pushes the home screen right, so the menu stays in the shot.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 06  ·  THE SCREEN  
 
 #### The skill works, the reel plays.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.webp)
+![Embedded image from page 5](assets/image-0010.webp)
 
 
 ![5.5 S: DONE, THE REEL PLAYS](assets/image-0011.webp)
@@ -163,7 +163,7 @@ In the first cut the new chat sat empty for 2.3 s. Now a progress bar fills, fou
 
 The phone accelerates into the playing reel for 0.5 s, with motion blur, and the cut to the wall happens inside that push.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 06  ·  THE WALL  
 
@@ -172,7 +172,7 @@ STEP 04 / 06  ·  THE WALL
 16 clean edits, 2 rows x 8, each playing from a different moment: five looks of one promo, two launch films, five 10-second trials and four client-style reels. Never a reel with a monitor inside it.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0015.webp)
+![Embedded image from page 6](assets/image-0015.webp)
 
 6.25 S: THE WALL IS DEALT IN FROM THE CENTRE OUT, ONE TICK PER TILE  
 
@@ -184,7 +184,7 @@ The grid is warped straight into the final frame, never through the room render,
 
 Some edits have 1-3 frame invert flashes. Small on a wide wall, a strobe up close. A script finds the short flashes and invert sections and cross-fades over them.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 06  ·  THE CAMERA  
 
@@ -225,7 +225,7 @@ pulls back to the whole wall, a slow push to the end
 14.1 / 16.1
 a light wave runs across the wall; a small pump on every downbeat
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 06  ·  THE SOUND  
 
@@ -254,7 +254,7 @@ Drag, drop, keys, the menu, send, four step ticks, the reel’s chime, a tick pe
 
 The music runs straight through the cut. Only the drums change, so the reel feels like one shot, not two videos.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

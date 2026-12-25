@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,11 +25,11 @@ ETHERON STUDIO  ·  FREE GUIDE
 *ONE OF THE SCENES, AS RENDERED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 How the boredom essay was made: a narrated edit cut on every word, a real train, a trap score that drops on the cuts, played in our own editor. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -67,7 +67,7 @@ A calm voice says thirteen lines about boredom. Every few words the picture chan
 
 03.2627 frames at 60 fps, −14 LUFS, every word readable by speech to text, and a “Comment CLAUDE” pill from the first frame.
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -78,7 +78,7 @@ An essay edit lives or dies on its nouns. Each line was written so that every fe
 13. **LINES OF** NARRATION, 28 SCENES CUT ON THEIR WORDS
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 picture  
 
@@ -114,14 +114,14 @@ Write a 40-second video essay in 13 short lines about boredom and ideas. Open wi
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  VOICE  
 
 #### One calm voice, thirteen takes.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0007.webp)
+![Embedded image from page 4](assets/image-0007.webp)
 
 01. **A voice model, line by line**
 
@@ -145,17 +145,17 @@ Voice the 13 lines with Chatterbox from my reference clip, two takes each. Trans
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  PICTURES  
 
 #### Paintings, photos and cut-outs.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
 ![A STILL FROM FLOW](assets/image-0010.webp)
@@ -193,20 +193,20 @@ Chiaroscuro oil painting in the manner of a 17th-century Dutch master. A lone ma
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  28 SCENES  
 
 #### Cut on the word, not between.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.webp)
+![Embedded image from page 6](assets/image-0014.webp)
 
 FOUR SECONDS.  
 
@@ -219,10 +219,10 @@ CHECKOUT LINE.
 *ATTENTION…*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0015.webp)
+![Embedded image from page 6](assets/image-0015.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0016.webp)
+![Embedded image from page 6](assets/image-0016.webp)
 
 SO WE SOLVED IT.  
 
@@ -246,7 +246,7 @@ words, a serif for the quiet ones.
 
 Every shot drifts or pushes slowly, and its words build one by one.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  B-ROLL  
 
@@ -288,7 +288,7 @@ Find two free stock clips: a subway train coming out of a dark tunnel toward the
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  TRANSITIONS  
 
@@ -368,7 +368,7 @@ STEP 06 / 11  ·  TRANSITIONS
 
 “Smoother, calmer, but still alive.”The earlier cut flew every shot across the whole frame. Now most cuts slide only 14 % of the way while they dissolve, two melt out of focus, and the full-frame moves are kept for five key moments.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE NOTE  
 
@@ -377,7 +377,7 @@ STEP 07 / 11  ·  THE NOTE
 FIRST CUT: 34 SHOTS. FINAL: 28. NOTHING UNDER 0.7 S.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 before  
 
@@ -418,14 +418,14 @@ the shots that took their words
 
 A shot shorter than its own transition is never really seen.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE FRAME  
 
 #### Our editor, on a laptop at night.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.webp)
+![Embedded image from page 10](assets/image-0036.webp)
 
 01. **Drawn in code**
 
@@ -439,7 +439,7 @@ A 3D room with a candle-lit desk, the screen relit, a slow handheld drift, and t
 
 “Comment CLAUDE” pill above it from frame one.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  MUSIC  
 
@@ -448,7 +448,7 @@ STEP 09 / 11  ·  MUSIC
 EACH SECTION OF THE SCORE STARTS ON A CUT, THE BREAKS HAVE NO BEAT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 cuts  
 
@@ -474,7 +474,7 @@ a drop exactly on a cut
 
 ##### It ducks under the voice and sits about 7 LU below it.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  SOUND  
 
@@ -483,7 +483,7 @@ STEP 10 / 11  ·  SOUND
 14. **CUT SOUNDS IN FIVE** FAMILIES, 50 DESIGNED HITS
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-04.webp)
+![Vector figure from page 12](assets/diagram-page-012-04.webp)
 
 cuts  
 
@@ -514,7 +514,7 @@ One swish sat on “Boredom” and speech to text heard “Wardham”. A short, 
 
 one fixed it.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -536,7 +536,7 @@ No clicks in the effects, −14 LUFS, true peak under −1 dB.
 
 The CTA pill stays on screen from the first frame to the last.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

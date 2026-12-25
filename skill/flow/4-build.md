@@ -1,5 +1,5 @@
-# التنفيذ مشهدًا مشهدًا
-لكل مشهد: اقرأ صفه في storyboard ← افتح من `craft/` ما يلزم ← نفّذ داخل `render(frame)` ← افحص الإطارات المتتالية بـ`scripts/sheet.py` على تصدير قصير ← أرسل المشغل ← عدّل ← موافقة ← التالي.
-- ابدأ كل مشهد من نهاية الذي قبله، وافحص الحد بينهما.
-- في فيديو المستخدم (الحالة أ): ارسم إطارات الأصل تحت الغرافيكس ولا تغطِّ الوجه.
-- إن تغير قرار سابق فارجع للمرحلة المناسبة وحدّث الملفات.
+# Build scene by scene
+For each scene: read its storyboard entry → open the needed `craft/` files → implement inside `render(frame)` → export a short test and inspect consecutive frames with `scripts/sheet.py` → send the player → revise → approval → next.
+- Start each scene from the end of the previous one and check the boundary.
+- Case A (user footage): draw source frames under the graphics and never cover the face.
+- If an earlier decision changes, return to that stage and update the files.

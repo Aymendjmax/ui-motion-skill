@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A 14.4-second launch film for Halvo, an app we invented, in cobalt on a black mo
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ A 14.4-second launch film for Halvo, an app we invented, in cobalt on a black mo
 
 04. **Music and UI sound only: 112 BPM in G major, 150 effects, mixed to −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -113,7 +113,7 @@ Pick a simple app idea and turn its main flow into four verbs. For each verb wri
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE MOTION  
 
@@ -151,7 +151,7 @@ Render my UI cards in 3D: a perspective matrix, rotation on x and y, a soft two-
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENES 01 + 02  
 
@@ -187,7 +187,7 @@ The viewfinder slides in, corner brackets snap onto the receipt from 70 px out a
 
 Five lines light up one after another, each with its own tick, and a check badge lands over them with a ring.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 03 + 04  
 
@@ -236,7 +236,7 @@ Four equal shares of $46.05 become $52.10, $44.30, $46.40 and $41.40 when By ite
 
 Three payments fill the ring to $132.10: everything you were owed.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CUTS  
 
@@ -286,7 +286,7 @@ Go through every card change. If two cards are ever both half-visible, turn the 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE LOGO  
 
@@ -328,7 +328,7 @@ Before animating the logo, render the icon at home-screen size on a dark and a l
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -372,7 +372,7 @@ In Blender, light a desk at night: a deep navy wall, a brass globe lamp, a cobal
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  OPENING + EDITOR  
 
@@ -417,7 +417,7 @@ Frame one is the film at 1.4×. The camera creeps in a little, then pulls back t
 
 The picture is warped into the monitor’s corners, dimmed off-axis, veiled, and catches the lamp on its glass.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE VERSIONS  
 
@@ -479,7 +479,7 @@ Take this finished film and make it in four more looks. Same words, beats and au
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -488,7 +488,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 150 SOUNDS OVER A 112 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -528,7 +528,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 864 FRAMES
 
 ##### Shares, totals and the ring amount all add up to the cent.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

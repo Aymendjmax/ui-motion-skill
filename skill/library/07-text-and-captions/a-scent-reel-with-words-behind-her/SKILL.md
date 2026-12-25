@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ A woman on a stone pedestal in a sage gallery gets serif words that sit behind h
 
 *AFTER: CLAUDE’S EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -68,7 +68,7 @@ Claude cut her out at 60 fps and drew every word in the scene, behind her head, 
 
 04. **It plays in a Claude window on a monitor in an olive Blender room: a trap score and 53 sounds, -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -126,7 +126,7 @@ checked frame by frame for still hands and closed shoes.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CORE TRICK  
 
@@ -176,7 +176,7 @@ Cut me out of the clip at 60 fps (RVM). Draw the big word behind me: the same zo
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  OPENING  
 
@@ -240,7 +240,7 @@ Open with a punch-in from 120% to 152% out of blur. Decode the word behind me: e
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  PRODUCT BEAT  
 
@@ -304,7 +304,7 @@ Drop a sage gradient pill with a heart and “Our signature” above my head: 70
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TRANSITION 1  
 
@@ -313,7 +313,7 @@ STEP 05 / 10  ·  TRANSITION 1
 The shot slides out to the left and a cream card slides in from the right in 0.375 s, both blurred sideways by their speed. The card asks “what do people remember”, and a pointer walks down the answers on the beat.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0024.jpeg)
+![Embedded image from page 7](assets/image-0024.jpeg)
 
 
 ![›](assets/image-0025.jpeg)
@@ -395,7 +395,7 @@ the first and the last frame are sharp. The list words grow from 40 to 68 px as 
 
 pointer reaches them, and the pointer slides between rows, it never jumps.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TRANSITION 2  
 
@@ -461,7 +461,7 @@ Move from the card to my second clip with a vertical whip: the card scrolls up, 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  HEAD LINE  
 
@@ -525,7 +525,7 @@ Type a thin line above my head word by word on the beat (each word fades up 8 px
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  TRANSITION 3  
 
@@ -580,10 +580,10 @@ THE SAME THREE MOMENTS IN V1 AND V2: 6.58 / 6.62 / 6.66 S
 *V1: THE WORDMARK ON HER FACE*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0050.jpeg)
+![Embedded image from page 10](assets/image-0050.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0051.jpeg)
+![Embedded image from page 10](assets/image-0051.jpeg)
 
 
 ![V2: ONLY ON CREAM](assets/image-0052.jpeg)
@@ -592,16 +592,16 @@ THE SAME THREE MOMENTS IN V1 AND V2: 6.58 / 6.62 / 6.66 S
 *V2: ONLY ON CREAM*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0053.jpeg)
+![Embedded image from page 10](assets/image-0053.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0054.jpeg)
+![Embedded image from page 10](assets/image-0054.jpeg)
 
 01. **Why v1 looked wrong**
 
 The wordmark faded in with the whole card, so for a few frames “sauge” sat across her face. v2 starts the wordmark 0.12 s later and finishes it 0.10 s after the dissolve, when only cream is left under it.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  ROOM  
 
@@ -635,7 +635,7 @@ The window is drawn 1900 px wide, the same width as the room’s screen canvas, 
 
 Blender renders the room lit by the screen, so the desk and wall pick up its colour every frame. The panel gets an angle falloff and a faint veil, and “Comment CLAUDE” stays above it from the first frame.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -644,7 +644,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 53 SOUNDS OVER A TRAP SCORE IN F MINOR, 120 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -688,7 +688,7 @@ up end card
 
 ##### Hands still and pumps closed in every frame of both clips; the mouth closed in every still.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

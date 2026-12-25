@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Creator learning & habits / general guides
 
-### الصفحة 1
+### Page 1
 
 
 ![Pick your guitar back up, with Claude](assets/image-0001.webp)
@@ -21,18 +21,18 @@ vector_figure_crops: 0
 *Pick your guitar back up, with Claude*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 **Etheron Studio  ·  Claude guide**  
 
 **One easy chord, ten minutes a day, and three prompts that plan your first weeks.**  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.webp)
+![Embedded image from page 1](assets/image-0003.webp)
 
 **Get it ready  ·  Your first chord  ·  Week one  ·  3 prompts**
 
-### الصفحة 2
+### Page 2
 
 
 ![Out of the case, into shape](assets/image-0004.jpeg)
@@ -52,7 +52,7 @@ Wood A crack, or a bridge that lifts off the body? Take it to a shop before you 
 
 Air Keep it in the case, away from heaters. Dry air bends the wood and makes strings buzz. 40 to 50 % humidity is a good target.
 
-### الصفحة 3
+### Page 3
 
 #### Tune it every single time  
 
@@ -84,7 +84,7 @@ From thick to thin: E A D G B E. Remember it as “Eddie Ate Dynamite, Good Bye 
 
 Careful.If a string feels very tight and the letter is still wrong, stop and loosen it. You may be a whole octave too high, and it will snap.
 
-### الصفحة 4
+### Page 4
 
 
 ![Your first chord: E minor](assets/image-0006.webp)
@@ -120,10 +120,10 @@ means: let it sound.**
 
 Left-handed guitar? Mirror the picture.
 
-### الصفحة 5
+### Page 5
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.jpeg)
+![Embedded image from page 5](assets/image-0008.jpeg)
 
 #### It buzzes.Good, that’s a clue.  
 
@@ -151,10 +151,10 @@ Buzz with no finger on it That’s the guitar: old strings, dry wood, or strings
 
 That’s the guitar: old strings, dry wood, or strings that sit too low. A shop can adjust it. Ask for a “setup” and the price first.
 
-### الصفحة 6
+### Page 6
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.jpeg)
+![Embedded image from page 6](assets/image-0009.jpeg)
 
 #### The ten minutes  
 
@@ -172,7 +172,7 @@ Same order every day, so you never have to think about where to start. Most free
 
 1 min Just play No rules. Make noise and stop while it’s still fun.
 
-### الصفحة 7
+### Page 7
 
 #### Two shapes, four chords  
 
@@ -206,7 +206,7 @@ Slide the same two fingers one string over and you have a new chord. Add your in
 strum one string later. When you switch from Em to Asus2, both
 fingers move together, like one block.
 
-### الصفحة 8
+### Page 8
 
 #### Week one, day by day  
 
@@ -228,10 +228,10 @@ S Record 30 seconds on your phone. Sore fingers? Take the day off instead.
 
 Add your index finger: Em becomes E, Asus2 becomes Am. Keep the minute test. If Saturday’s number goes up, even by two, the plan works.
 
-### الصفحة 9
+### Page 9
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0010.jpeg)
+![Embedded image from page 9](assets/image-0010.jpeg)
 
 #### Three honest answers  
 
@@ -251,7 +251,7 @@ Buying used?Play every fret on every string. Each one should give a clear note. 
 
 Facts checked in December 2026 with articles by Fender, Taylor and Bedell, and US shop listings.
 
-### الصفحة 10
+### Page 10
 
 #### LetClaudeplan your ten minutes  
 
@@ -277,7 +277,7 @@ Use only chords I know, plus one new one at most. Write every chord as numbers t
 
 So tell it what you hear: which string buzzes, how many switches you got, where you get stuck. Your tuner app checks the notes, Claude helps you with the plan.
 
-### الصفحة 11
+### Page 11
 
 #### When you getstuck  
 

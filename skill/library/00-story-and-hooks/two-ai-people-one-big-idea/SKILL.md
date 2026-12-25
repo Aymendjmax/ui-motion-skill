@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a host and a guest from Google Flow, one
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a host and a guest from Google Flow, one
 
 **04.99 sounds and a warm pad, big hits only in the pauses, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -93,7 +93,7 @@ Picture 2is the same prompt with a man in his early 40s: greying temples, a trim
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -145,7 +145,7 @@ Flow can rewrite a prompt. Start with “Use this prompt exactly, do not rewrite
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -188,7 +188,7 @@ Build the voice track from the three clips: her question, then his two answers. 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE WORDS  
 
@@ -240,7 +240,7 @@ Cut out both speakers on every frame, soft edges. Put each keyword behind them i
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE B-ROLL  
 
@@ -284,7 +284,7 @@ The new shot slides in from the right in 0.42 s, the old one drifts at a third o
 
 Each B-roll is darkened 22–30 % and creeps in 5 %. “making” is struck on “things”, “choosing.” gets a check.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  PAGE 1  
 
@@ -321,7 +321,7 @@ counter 0 → 1,000, eased
 
 “in 60 seconds” lands on “minute”. Under the tiles, 26 quiet ticks.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  PAGE 2  
 
@@ -367,7 +367,7 @@ A and I are the same glyphs as on his shot. They slide onto two lines and shrink
 
 On “multiplies”, copies of “judgment” fan out above and below, fading with distance, and a “× 1,000” tag lands under him.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -378,7 +378,7 @@ Big moves only where nobody talks. Six pauses carry the whooshes and the subs; w
 **THE SOUND MAP: 99 SOUNDS AND A WARM PAD IN 22 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **WHOOSH**  
 
@@ -410,7 +410,7 @@ A whoosh and a sub on every push, a riser into “Taste.”, a chord after the l
 
 A glint on the keywords, ticks for the tiles, typing for the letters, a zip for each strike. While someone talks, the effects’ speech band ducks 10 dB.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE FRAME  
 
@@ -425,7 +425,7 @@ The reel you saw is a before-after page, built from zero in code with our fonts 
 *AT 9 S AT 21 S*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0027.webp)
+![Embedded image from page 11](assets/image-0027.webp)
 
 01. **The headline**
 
@@ -439,7 +439,7 @@ The edit large, the raw clip as a white-bordered print, a transcript where each 
 
 Everything sits above the bottom ~380 px that Instagram covers.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -481,7 +481,7 @@ Every keyword on its word, every push inside a pause.
 
 657 frames at 30 fps, -14 LUFS, true peak -0.9 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

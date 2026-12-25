@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,12 +21,12 @@ ETHERON STUDIO  ·  FREE GUIDE
 The three steps from the reel, with prompts you can copy, and how this 35-second reel with a 3D mascot was made in one chat.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -39,7 +39,7 @@ The three steps from the reel, with prompts you can copy, and how this 35-second
 *WHAT CLAUDE DID THREE STEPS, IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A script and an AI voice: one whole sentence per scene.**
 
@@ -51,7 +51,7 @@ The three steps from the reel, with prompts you can copy, and how this 35-second
 
 Steps 01–04: the method from the reel, for your own clip. Steps 05–09: how this reel was made.
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  YOUR EDIT  
 
@@ -60,7 +60,7 @@ STEP 01 / 09  ·  YOUR EDIT
 Claude needs two files: your footage, and one finished reel whose style you want.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 **Your raw, full quality**  
 
@@ -84,7 +84,7 @@ Here is my raw clip, raw.mp4, and an edit I love, reference.mp4. Edit my clip in
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  YOUR EDIT  
 
@@ -93,7 +93,7 @@ STEP 02 / 09  ·  YOUR EDIT
 Before it edits anything, Claude measures the reel you love and writes the numbers down.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0006.webp)
+![Embedded image from page 4](assets/image-0006.webp)
 
 **Fonts**  
 
@@ -117,7 +117,7 @@ Before you edit, study reference.mp4 frame by frame. Write down every cut time, 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  YOUR EDIT  
 
@@ -126,7 +126,7 @@ STEP 03 / 09  ·  YOUR EDIT
 No editing app. The edit is a script, and the video is made on your own computer.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 **Code, not clicks**  
 
@@ -150,7 +150,7 @@ Now write the edit in Python: draw every frame from the numbers you measured, th
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  YOUR EDIT  
 
@@ -159,7 +159,7 @@ STEP 04 / 09  ·  YOUR EDIT
 Plain words work. These are real notes on this reel, and what changed.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 **“The list is bad.”**  
 
@@ -183,7 +183,7 @@ Make the captions bigger. Keep everything else exactly as it is, re-render only 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THIS REEL  
 
@@ -194,7 +194,7 @@ The script is 9 lines. Each line is one take of an AI voice (edge-tts), with the
 9. **TAKES, 8 CAMERA GLIDES, 35.2 S**
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 **LINES**  
 
@@ -218,7 +218,7 @@ Here is my script, one line per scene. Generate each line as one take with edge-
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THIS REEL  
 
@@ -258,7 +258,7 @@ Build my mascot in Blender as a soft vinyl toy: [describe it]. Pose it from a Py
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THIS REEL  
 
@@ -292,7 +292,7 @@ Put every scene on one wall. Between scenes, one camera glide of 0.62 s with smo
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THIS REEL  
 
@@ -313,7 +313,7 @@ Quiet typing under the terminal, Enter on the beat.
 THE SOUND MAP: 64 EFFECTS + 20 KEY STROKES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 **AIR**  
 
@@ -335,7 +335,7 @@ Score the film from the word times: soft air on each camera glide, a low pulse u
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -354,10 +354,10 @@ STEP 09 / 09  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0014.webp)
+![Embedded image from page 11](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0015.webp)
+![Embedded image from page 11](assets/image-0015.webp)
 
 Speech-to-text on the final mix reads the script word for word.  
 
@@ -369,7 +369,7 @@ Exact frame count (2,115), audio in sync, −14 LUFS.
 
 Claude can measure sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes. Every fix in step 04 came from that.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

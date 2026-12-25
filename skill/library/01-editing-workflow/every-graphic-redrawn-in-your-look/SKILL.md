@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 *REFERENCE YOURS: YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A clean take, pulled out of the before/after itself.**
 
@@ -54,7 +54,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **A cleaned voice and 167 quiet sounds, the big ones in his breaths.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -102,7 +102,7 @@ Here are frames from an edit, every 3 frames, with timestamps. Find every scene.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SOURCE  
 
@@ -154,7 +154,7 @@ This before/after shows the raw and the edit in sync. Crop both cards, match the
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE SOURCE  
 
@@ -186,7 +186,7 @@ Check the clean take for these: a blur that should move with me, real sharp deta
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE NOTES  
 
@@ -201,7 +201,7 @@ The first note back on the edit: he’s too low.Their pages push him down half a
 *THEIR SPLIT YOURS: 200 PX UP*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.webp)
+![Embedded image from page 6](assets/image-0014.webp)
 
 01. **Push him less**
 
@@ -215,7 +215,7 @@ The rows that open up come from the raw, with the same blur, blended over 48 row
 
 Words that move with him move by the same amount.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE LOOK  
 
@@ -240,7 +240,7 @@ LESSON their colour swatches stay: harsh vs dull is the content
 *REFERENCE YOURS*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -252,7 +252,7 @@ Keep every scene, size, position and timing of this edit. Change only the look: 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE MOTION  
 
@@ -298,7 +298,7 @@ A diamond pops with a small overshoot, the word draws in outline, a ruler ticks 
 
 Tiles and pills rise in a row, a fifth of a second apart.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE SOUND  
 
@@ -315,7 +315,7 @@ So the big hits wait for his 11 breaths. Whooshes start 0.22 s before a cut, nev
 **THE SOUND MAP: 167 SOUNDS IN 50 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **LOWS**  
 
@@ -337,7 +337,7 @@ Split the voice from this audio and gate the pauses. Find every breath longer th
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE BEFORE / AFTER  
 
@@ -367,7 +367,7 @@ Mouth closed, every graphic in. A face tracker measures the lips.
 
 *FINAL EDIT*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -417,7 +417,7 @@ GRAPHITE starts 2× on the edit, then pulls out to both cards
 
 GREY the storyboard full screen, a tangerine line wipes it into the edit
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -436,10 +436,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 Yours over the reference: every word lands on the same frame.  
 
@@ -453,7 +453,7 @@ Exact frame count (1497), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

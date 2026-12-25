@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: four mini edits playing at once, every m
 *ONE OF THE FOUR, ALONE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ Four made-up stories: a conductor, a fashion lookbook, a bakery called MORNWELL 
 
 **04.456 frames at 60 fps, our own trap track, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE RHYTHM  
 
@@ -81,7 +81,7 @@ Four edits at once can look like noise. One shared clock fixes that: every scene
 ONE GRID FOR ALL FOUR: 136 BPM, A BEAT EVERY 0.44 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 drop · beat 8 · 3.53 s  
 
@@ -117,7 +117,7 @@ Build a 136 BPM beat grid for a 7.6-second reel with four panels. Beat 8 is the 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  FLOW  
 
@@ -217,7 +217,7 @@ Portrait 9:16. Full-body fashion photo of a slim model in a fitted sleeveless fo
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  PAPER  
 
@@ -261,7 +261,7 @@ Take my product photo on white. Fit the background colour with a smooth cubic su
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  DEPTH  
 
@@ -274,7 +274,7 @@ STEP 04 / 10  ·  DEPTH
 *PHOTO*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0023.webp)
+![Embedded image from page 6](assets/image-0023.webp)
 
 
 ![WORDS ON TOP](assets/image-0024.webp)
@@ -283,7 +283,7 @@ STEP 04 / 10  ·  DEPTH
 *WORDS ON TOP*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0025.webp)
+![Embedded image from page 6](assets/image-0025.webp)
 
 
 ![MATTE](assets/image-0026.webp)
@@ -309,45 +309,45 @@ The photo, then the words, then her cut-out on top again (an RVM matte of the st
 
 The baseline sits 105 px under the top of her head, so only the round top bites into the letters and the word still reads.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  PANEL 1  
 
 #### A marker on the keyword.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0028.webp)
+![Embedded image from page 7](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0029.webp)
+![Embedded image from page 7](assets/image-0029.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0030.webp)
+![Embedded image from page 7](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0031.webp)
+![Embedded image from page 7](assets/image-0031.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0032.webp)
+![Embedded image from page 7](assets/image-0032.webp)
 
 **Marker**  
 
 0.56–0.95 s  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0033.webp)
+![Embedded image from page 7](assets/image-0033.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0034.webp)
+![Embedded image from page 7](assets/image-0034.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0035.webp)
+![Embedded image from page 7](assets/image-0035.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0036.webp)
+![Embedded image from page 7](assets/image-0036.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0037.webp)
+![Embedded image from page 7](assets/image-0037.webp)
 
 **Baton**  
 
@@ -375,45 +375,45 @@ Draw the keyword SILENCE in a heavy grotesk. Wipe a cobalt band across it left t
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  PANEL 3  
 
 #### A card that flips on the drop.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0038.webp)
+![Embedded image from page 8](assets/image-0038.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0039.webp)
+![Embedded image from page 8](assets/image-0039.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0040.webp)
+![Embedded image from page 8](assets/image-0040.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0041.webp)
+![Embedded image from page 8](assets/image-0041.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0042.webp)
+![Embedded image from page 8](assets/image-0042.webp)
 
 **Counter**  
 
 2.55–3.35 s  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0043.webp)
+![Embedded image from page 8](assets/image-0043.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0044.webp)
+![Embedded image from page 8](assets/image-0044.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0045.webp)
+![Embedded image from page 8](assets/image-0045.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0046.webp)
+![Embedded image from page 8](assets/image-0046.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0047.webp)
+![Embedded image from page 8](assets/image-0047.webp)
 
 **Flip**  
 
@@ -431,14 +431,14 @@ The card is scaled sideways by |cos| of the flip, with a shadow at the narrowest
 
 “bread.” is crossed out with a thick wobbly line drawn in 0.24 s, not a straight bar.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  PANEL 4  
 
 #### Chips, a slot list and a new ending.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0048.webp)
+![Embedded image from page 9](assets/image-0048.webp)
 
 
 ![STRIKE](assets/image-0049.webp)
@@ -447,13 +447,13 @@ STEP 07 / 10  ·  PANEL 4
 *STRIKE*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0050.webp)
+![Embedded image from page 9](assets/image-0050.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0051.webp)
+![Embedded image from page 9](assets/image-0051.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0052.webp)
+![Embedded image from page 9](assets/image-0052.webp)
 
 
 ![CHIPS](assets/image-0053.webp)
@@ -493,7 +493,7 @@ BEFORE · END
 
 Four words on a wheel, 190 px apart. Each step eases in 0.24 s and the blur follows the speed, so the wheel smears when it moves and is sharp when it stops.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  LAYOUT  
 
@@ -521,7 +521,7 @@ STEP 08 / 10  ·  LAYOUT
 
 “ALL 4 EDITED BY CLAUDE” runs around the spark on the left end of the pill. The spark pulses on every beat.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -530,7 +530,7 @@ STEP 09 / 10  ·  SOUND
 71 SOUNDS, EACH ONE LOGGED BY THE MOVE THAT MAKES IT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 whoosh  
 
@@ -564,7 +564,7 @@ Every move writes its own time when it is drawn, so whooshes, pops and ticks lan
 
 Whooshes within 60 ms become one. The drop is four moves but one whoosh at −19 dB.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SPEED  
 
@@ -573,7 +573,7 @@ STEP 10 / 10  ·  PICTURE + SPEED
 CHANGE FROM EACH FRAME TO THE NEXT, PER PANEL, 456 FRAMES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 conductor  
 
@@ -605,7 +605,7 @@ Compare every frame of the render with the next, separately for each of the four
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

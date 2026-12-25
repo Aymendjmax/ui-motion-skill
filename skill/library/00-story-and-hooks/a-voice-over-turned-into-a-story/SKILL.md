@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: six lines of script, an AI voice (or you
 *Voice-over*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: six lines of script, an AI voice (or you
 *BEFORE: ONLY THE VOICE AFTER: THE STORY*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A 50-word script in six lines, read by an AI voice. Yours works too.**
 
@@ -54,7 +54,7 @@ How the reel you just watched was made: six lines of script, an AI voice (or you
 
 **05.41 sounds under the voice. The music stops when the light goes out.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SCRIPT  
 
@@ -101,7 +101,7 @@ Write a 20-second narration (about 50 words, 6 short lines) about [person]. 1: a
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE VOICE  
 
@@ -161,7 +161,7 @@ Read each line with Chatterbox from my reference clip, 2 takes (exaggeration 0.4
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE TIMING  
 
@@ -170,7 +170,7 @@ STEP 03 / 10  ·  THE TIMING
 50. **WORDS** ·  6 SCENES  ·  20.3 S
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **world 300 room 3327 pigeon like a man the dark**  
 
@@ -225,14 +225,14 @@ Transcribe my voice-over with word timestamps (faster-whisper, word_timestamps=T
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
 #### Paper, dots, one red.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0005.webp)
+![Embedded image from page 6](assets/image-0005.webp)
 
 
 ![DRAWN PRINTED PRINTED](assets/image-0006.webp)
@@ -247,7 +247,7 @@ STEP 04 / 10  ·  THE LOOK
 *DRAWN*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 **paper**  
 
@@ -287,7 +287,7 @@ Make every frame look printed: warm paper (236,234,229), near-black ink, one red
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE PICTURES  
 
@@ -306,7 +306,7 @@ STEP 05 / 10  ·  THE PICTURES
 *CUT OUT*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
 ![IN THE REEL](assets/image-0014.webp)
@@ -348,7 +348,7 @@ Find public-domain photos of [person] on Wikimedia Commons (pause between API ca
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE MOTION  
 
@@ -373,7 +373,7 @@ STEP 06 / 10  ·  THE MOTION
 *1.50 S*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 
 ![1.73 S](assets/image-0020.webp)
@@ -433,7 +433,7 @@ Build the text moves in Python (skia), 60 fps: each word appears pale as it is s
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -533,7 +533,7 @@ On the turn, cut with a glitch that peaks on the cut (zoom smear, RGB split, tor
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -560,7 +560,7 @@ pigeon
 the dark  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 world  
 
@@ -586,7 +586,7 @@ like a man
 
 **VOICE**
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  YOUR NOTE  
 
@@ -624,7 +624,7 @@ Make the before card from the voice only: black, a mic whose ring follows the le
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -643,10 +643,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0041.webp)
+![Embedded image from page 12](assets/image-0041.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0042.webp)
+![Embedded image from page 12](assets/image-0042.webp)
 
 Whisper reads back every word of the final voice.  
 
@@ -662,7 +662,7 @@ Every picture public domain or credited, licence saved.
 
 The same engine made three stories in one go, and one was kept. Make a few, watch them on your phone with the sound on, keep the one that lands.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

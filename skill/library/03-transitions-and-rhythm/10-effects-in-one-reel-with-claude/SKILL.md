@@ -12,14 +12,14 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
 #### 10 effects in one reel  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 One host, one card, one list. Ten effects, and no two look alike.  
 
@@ -31,7 +31,7 @@ prompts to paste
 
 Bring your own clips. Every prompt has its times and numbers in it, and the words in brackets are yours to change.
 
-### الصفحة 2
+### Page 2
 
 #### Ten small worlds, one frame around them  
 
@@ -119,7 +119,7 @@ beats a minute
 
 sounds
 
-### الصفحة 3
+### Page 3
 
 #### Beforeyou start  
 
@@ -147,7 +147,7 @@ The kick is your ruler. Only use music you’re allowed to post.
 
 Whooshes, pops, a camera, paper, a typewriter. And letters that don’t look related: that’s the point here.
 
-### الصفحة 4
+### Page 4
 
 
 ![The pagethat stays](assets/image-0012.jpeg)
@@ -183,7 +183,7 @@ I want to give you a time and get one still back. Start with frame 0.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Four beatseach  
 
@@ -218,7 +218,7 @@ The pictures and the sounds both read their times from this file. Tell me the te
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Old clips, made ready  
 
@@ -271,7 +271,7 @@ Then put the cut-out on[bright orange]and show me hair and sleeves at 200 %.
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### 01 3D Carousel  
 
@@ -323,7 +323,7 @@ Background: [bright lime studio]. Cards may cross the edge of the frame, but not
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### 02 Zoom Blur  
 
@@ -377,7 +377,7 @@ Show me every second frame of both zooms side by side before you render.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### 03 Photo Grid  
 
@@ -428,7 +428,7 @@ A real 3D flip with perspective, darker when a tile is edge-on, with motion blur
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### 04 Word Pop  
 
@@ -478,7 +478,7 @@ The word may stick out of the frame a little on both sides. My face stays free. 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### 05 Map Card  
 
@@ -527,7 +527,7 @@ I stand at the end of the route, full body, cut out, with a soft shadow on the g
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### 06 B&W Cards  
 
@@ -579,7 +579,7 @@ Use three different shots of me. Let the whole table creep closer all the time, 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### 07 Light Flash  
 
@@ -627,7 +627,7 @@ Add a little noise to the light so there are no stripes in the soft parts.
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### 08 Stacked Words  
 
@@ -678,7 +678,7 @@ Then the orange bar fills with black from left to right in exactly one second. C
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### 09 Photo Text  
 
@@ -728,7 +728,7 @@ The last frame has to be my full clip, sharp, because the next effect goes on fr
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### 10 Text Behind  
 
@@ -778,7 +778,7 @@ Layers from back to front: colour, word, shadow, me. The word must still be read
 
 ```
 
-### الصفحة 17
+### Page 17
 
 #### Pull back: the wall  
 
@@ -829,7 +829,7 @@ All ten effects have to be visible at least once, and no two of the same next to
 
 ```
 
-### الصفحة 18
+### Page 18
 
 #### Each onesounds different  
 
@@ -880,7 +880,7 @@ Show me a list: time, sound, what I see there, and how many milliseconds they’
 
 ```
 
-### الصفحة 19
+### Page 19
 
 #### What we gotwrong first  
 
@@ -935,7 +935,7 @@ Then show me 12 frames of the way in and out of each effect. Tell me what you’
 
 ```
 
-### الصفحة 20
+### Page 20
 
 #### Let Claudecheck it  
 

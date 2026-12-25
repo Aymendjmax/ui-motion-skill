@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: Agatha Christie in three lines, five AI 
 *THE FIRST PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: Agatha Christie in three lines, five AI 
 
 04. **Every move made in code, 104 sounds and a small D-minor score, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -97,7 +97,7 @@ DATES 1890 – 1976, set under her name on the page
 
 FORMULA C21H22N2O2, strychnine, the poison of her first novel, faint behind the bust
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE PICTURES  
 
@@ -141,7 +141,7 @@ Every prompt asks for two; the better one is used.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE CUT-OUTS  
 
@@ -185,7 +185,7 @@ Cut out these five pictures with BiRefNet, refine every edge with a guided filte
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE VOICE  
 
@@ -196,7 +196,7 @@ Chatterbox reads the three lines in one cloned narrator voice. A forced aligner 
 THREE LINES, FOUR CHAPTERS, 28 WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **I II III IV**  
 
@@ -223,7 +223,7 @@ BREATHS
 
 TIMES a wav2vec2 alignment: start and end of all 28 words
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE FRAME  
 
@@ -261,7 +261,7 @@ A double rule drawn in from the corners, a running head per chapter (I · 1916 t
 
 Comment “CLAUDE” in Gloock with a light sweep, above the page, never over it.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PAGE TURN  
 
@@ -305,7 +305,7 @@ The page turns on its spine toward the camera. At 81° it has no width left, so 
 
 Both turns sit in the pauses after “pharmacy.” and “murder.”, five sub-frames of motion blur each.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CHAPTERS I + II  
 
@@ -330,7 +330,7 @@ STEP 07 / 10  ·  CHAPTERS I + II
 *2 BILLION COPIES*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0022.webp)
+![Embedded image from page 9](assets/image-0022.webp)
 
 THE ODOMETER: 4, 9, THEN 2, EACH DIGIT BLURRED BY ITS OWN SPEED  
 
@@ -342,7 +342,7 @@ A faint C21H22N2O2 types itself behind the bust: strychnine, from her first nove
 
 Eleven torn scraps fly up across the page, seeded so every render is the same.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  CHAPTER III  
 
@@ -378,7 +378,7 @@ A thread runs from the page corner to a pin on the photo, then on to the box, dr
 
 Bodoni Bold on deep green, tilted −2.2°, wiped in on “murder” with a slap and a sub.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  CHAPTER IV  
 
@@ -414,7 +414,7 @@ Every letter of “twist.” flips in on its own, 0.05 s apart, then a swash und
 
 The score drops by half before “the twist.” and lands in D major right after it.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -423,7 +423,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 104 SOUNDS AND A SCORE IN 10.4 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **PAGE**  
 
@@ -479,7 +479,7 @@ triangles: the turns + the dissolve
 
 ##### 624 frames at 60 fps, no single-frame jumps, −14 LUFS, true peak −1.2 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

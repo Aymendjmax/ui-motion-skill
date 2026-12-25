@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a woman made in Google Flow, a studio dr
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a woman made in Google Flow, a studio dr
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A woman from Google Flow: one picture, one edit, one 8-second Veo clip.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a woman made in Google Flow, a studio dr
 
 04. **A Claude window on a monitor in a dark room; 81 sounds on the measured beats.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -82,7 +82,7 @@ Full-body editorial fashion photo of an elegant woman in her early 30s with shou
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  GOOGLE FLOW  
 
@@ -142,7 +142,7 @@ CAMERA Locked off. Every move is added in the edit.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE FOOTAGE  
 
@@ -188,14 +188,14 @@ Cut her out of this clip: RVM for the person, plus a dark key for the stool (onl
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE STUDIO  
 
 #### A studio wider than the clip.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.webp)
+![Embedded image from page 6](assets/image-0014.webp)
 
 **Edge of the Veo clip**  
 
@@ -217,7 +217,7 @@ Navy plaster from layered noise, a darker floor from the wall line with a faint 
 
 The measured camera pulls back to 0.60×. The clip alone would show its edges from the very first frame. The studio carries on where the clip stops, so no move ever hits an edge.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE MOTION  
 
@@ -226,7 +226,7 @@ STEP 05 / 10  ·  THE MOTION
 MEASURED (DOTS)  ·  PLAYED AT 60 FPS (LINE)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 SCENE 1 · ZOOM  
 
@@ -244,7 +244,7 @@ blur
 4.4 s  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 THE TILT · PX  
 
@@ -280,7 +280,7 @@ Measure the motion in this reference edit: SIFT + RANSAC similarity of every fra
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE DETAILS  
 
@@ -293,19 +293,19 @@ STEP 06 / 10  ·  THE DETAILS
 *“OTHER BRANDS”, EVERY 2ND FRAME FROM 1.72 S*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.webp)
+![Embedded image from page 8](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.webp)
+![Embedded image from page 8](assets/image-0020.webp)
 
 
 ![THE WORD WHEEL, FRAME BY FRAME FROM 3.03 S](assets/image-0021.webp)
@@ -314,19 +314,19 @@ STEP 06 / 10  ·  THE DETAILS
 *THE WORD WHEEL, FRAME BY FRAME FROM 3.03 S*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.webp)
+![Embedded image from page 8](assets/image-0022.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0023.webp)
+![Embedded image from page 8](assets/image-0023.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0024.webp)
+![Embedded image from page 8](assets/image-0024.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0025.webp)
+![Embedded image from page 8](assets/image-0025.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0026.webp)
+![Embedded image from page 8](assets/image-0026.webp)
 
 01. **“You can’t feel it come in”**
 
@@ -336,14 +336,14 @@ A real note from review. Now “Other brands” grows from 25 % behind the first
 
 The wheel now jumps in about two frames with a vertical blur, like a slot reel. The pan blurs only while it is fast, and text is sharp again as soon as it slows.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE SCREEN  
 
 #### The window, unstretched.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.webp)
+![Embedded image from page 9](assets/image-0027.webp)
 
 **THE TELL**  
 
@@ -365,7 +365,7 @@ Every x goes through X(x) = 1456 − (1456 − x) / 1.09: true proportions, and 
 
 “Sapphire look, clean motion” in the prompt, Claude’s serif reply, the 0:08 reel card, “New brand · Opus 5.5” over the player.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -409,7 +409,7 @@ The first reel’s Blender light passes, mixed with new numbers: chocolate slats
 
 The measured hand-held drift moves the room as one piece, pinned on the screen’s right edge. No corner pulls on its own, so the window never squeezes.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -443,7 +443,7 @@ pan peak
 tilt  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **TICKS**  
 
@@ -459,7 +459,7 @@ tilt
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -478,10 +478,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0035.webp)
+![Embedded image from page 12](assets/image-0035.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0036.webp)
+![Embedded image from page 12](assets/image-0036.webp)
 
 Each entrance compared crop by crop with the reference before the full render.  
 
@@ -493,7 +493,7 @@ Stills only with every word complete and her eyes open.
 
 Claude measures every frame, but it can’t feel a reel. Watch it on your phone, sound on, and say what feels off. That is how the two entrances got fixed.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -21,16 +21,16 @@ vector_figure_crops: 2
 ##### with Claude  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 Four short lines, one voice, and a tiny app that moves on its own. Nothing was filmed.  
 
 **12 prompts 2 reels, 1 method 3 mistakes**
 
-### الصفحة 2
+### Page 2
 
 #### Four lines, one little app  
 
@@ -76,15 +76,15 @@ A voice says four short lines. Between them, a small app on screen does what the
 
 For the rest of the time the app moves, so the reel never stands still and nobody has to talk.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0009.jpeg)
+![Embedded image from page 3](assets/image-0009.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0010.webp)
+![Embedded image from page 3](assets/image-0010.webp)
 
 1. **Four short lines**
 
@@ -110,7 +110,7 @@ Clicks, keys, whooshes and paper that you have the rights to.
 
 It writes the Python that draws every frame, and puts everything together.
 
-### الصفحة 4
+### Page 4
 
 #### Four lines, four jobs  
 
@@ -146,14 +146,14 @@ Write four short lines for a[14]-second ad about[what I offer]. Line 1: a questi
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Record first, animate after  
 
 Finish the voice before anything moves. Every word gets a time, and every move on screen waits for it.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **the app the app**  
 
@@ -185,7 +185,7 @@ each pause is.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Anatomy ofa scene  
 
@@ -241,7 +241,7 @@ Background: [deep violet at the top, warm pink at the bottom]with two soft spots
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Words land on the voice  
 
@@ -280,10 +280,10 @@ videos? Letter by letter, each one rolls up. The ? is orange.
 *In our first reel the words are small and glow:*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0017.jpeg)
+![Embedded image from page 7](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0018.jpeg)
+![Embedded image from page 7](assets/image-0018.jpeg)
 
 
 #### PROMPT 4: THE WORDS
@@ -303,7 +303,7 @@ second. Nothing may touch another word.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Draw a tinyapp  
 
@@ -373,7 +373,7 @@ Then animate it: the chip flies out of the + button into its place, “[Make a r
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A cursor with a plan  
 
@@ -443,7 +443,7 @@ Add a mouse cursor to my scene: black arrow, white edge, soft shadow. At[2.4]s i
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Each scenebecomes the next one  
 
@@ -456,10 +456,10 @@ No hard cuts. Something from the old scene turns into the new one.
 *The clapperboard becomes the chat box*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.jpeg)
+![Embedded image from page 10](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0037.jpeg)
+![Embedded image from page 10](assets/image-0037.jpeg)
 
 
 ![The chat box grows into the reel card](assets/image-0038.jpeg)
@@ -468,13 +468,13 @@ No hard cuts. Something from the old scene turns into the new one.
 *The chat box grows into the reel card*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0041.jpeg)
+![Embedded image from page 10](assets/image-0041.jpeg)
 
 
 ![Play opens into a ring that brings the next colour](assets/image-0042.jpeg)
@@ -483,7 +483,7 @@ No hard cuts. Something from the old scene turns into the new one.
 *Play opens into a ring that brings the next colour*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0043.jpeg)
+![Embedded image from page 10](assets/image-0043.jpeg)
 
 Softer works too.In our first reel the words blur away and the next scene rises out of the light.  
 
@@ -504,7 +504,7 @@ change.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Smooth, 60 times a second  
 
@@ -553,7 +553,7 @@ jumps, no stops.
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### One master, two shapes  
 
@@ -589,7 +589,7 @@ My ad is 1080 x 1920. Keep every word, card and cursor between y [420]and[1500];
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### No song, 129 little sounds  
 
@@ -598,7 +598,7 @@ There is no music in this reel. Every sound belongs to something that moves, and
 **voice**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **Keys & clicks**  
 
@@ -628,7 +628,7 @@ Make the sound for my ad. Voice: [voice.wav]. Sounds: the folder [sounds]. No mu
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Now all of it  
 
@@ -656,26 +656,26 @@ Render a small version first and check it frame by frame before you show it to m
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Page 16 shows what we had to fix.
 
-### الصفحة 15
+### Page 15
 
 #### Same edit, new topic  
 
 We made it twice. The four jobs and the steps are the same, the look isn’t.  
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0049.jpeg)
+![Embedded image from page 15](assets/image-0049.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0050.jpeg)
+![Embedded image from page 15](assets/image-0050.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0051.jpeg)
+![Embedded image from page 15](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0052.jpeg)
+![Embedded image from page 15](assets/image-0052.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0053.jpeg)
+![Embedded image from page 15](assets/image-0053.jpeg)
 
 
 ![First reel Second reel](assets/image-0054.jpeg)
@@ -684,10 +684,10 @@ We made it twice. The four jobs and the steps are the same, the look isn’t.
 *First reel Second reel*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0055.jpeg)
+![Embedded image from page 15](assets/image-0055.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0056.jpeg)
+![Embedded image from page 15](assets/image-0056.jpeg)
 
 **Colours black, then ice blue violet, peach, orange**  
 
@@ -709,7 +709,7 @@ Topic: [what my new ad is about]. Voice: [new voice.wav]. Colours: [violet, peac
 
 Change the app, the fonts, how the words arrive, how the scenes turn into each other and where the sounds are. Calculate all times again from the new voice. Then put both ads side by side and tell me where they still look too much alike.
 
-### الصفحة 16
+### Page 16
 
 #### Three things we gotwrong  
 
@@ -722,15 +722,15 @@ Change the app, the fonts, how the words arrive, how the scenes turn into each o
 *before after*
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0058.jpeg)
+![Embedded image from page 16](assets/image-0058.jpeg)
 
 **line 1**  
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0059.jpeg)
+![Embedded image from page 16](assets/image-0059.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0060.jpeg)
+![Embedded image from page 16](assets/image-0060.jpeg)
 
 **line 2**  
 
@@ -750,7 +750,7 @@ We laid a soft held chord under the whole first try. Nobody had asked for it, an
 
 The time, what’s wrong, what it should be.You don’t need more than that.
 
-### الصفحة 17
+### Page 17
 
 
 ![Before youpost it](assets/image-0061.jpeg)
@@ -759,7 +759,7 @@ The time, what’s wrong, what it should be.You don’t need more than that.
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0062.webp)
+![Embedded image from page 17](assets/image-0062.webp)
 
 Read along.Does every word appear exactly when you hear it?  
 

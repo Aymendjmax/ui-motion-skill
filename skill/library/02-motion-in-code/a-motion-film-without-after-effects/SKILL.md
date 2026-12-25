@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,12 +21,12 @@ ETHERON STUDIO  ·  FREE GUIDE
 How this 52-second video was made in Claude Code: the script, the 3D room, every graphic and every sound, with the prompts to run it yourself.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -39,7 +39,7 @@ How this 52-second video was made in Claude Code: the script, the 3D room, every
 *THE ROOM, SCREEN OFF THE FINISHED FRAME*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A script and an AI voice, timed to the word.**
 
@@ -51,7 +51,7 @@ How this 52-second video was made in Claude Code: the script, the 3D room, every
 
 The prompt typed on screen in the video is the short version. This guide is the full one.
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE PLAN  
 
@@ -81,7 +81,7 @@ Here is a reel I like. Measure it: size, frame rate, length, how often the scree
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE PLAN  
 
@@ -105,7 +105,7 @@ LOGO
 ONE TIMELINE: THE VOICE + 40 NAMED BEATS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **BEATS**  
 
@@ -123,7 +123,7 @@ Here is my script. Generate the voice with edge-tts, a pause and a speed per lin
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE ROOM  
 
@@ -167,7 +167,7 @@ In Blender, build a 9:16 desk at night: slatted wall, monitor, keyboard, one har
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE SCREEN  
 
@@ -203,7 +203,7 @@ Write the screen with Skia at 1600 x 900: draw(t) for any moment. Text as glyph 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE ROOM  
 
@@ -216,7 +216,7 @@ STEP 05 / 09  ·  THE ROOM
 *DARK PAGE*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 
 ![BRIGHT PAGE](assets/image-0011.webp)
@@ -244,7 +244,7 @@ Composite every frame: screen warped to its corners, each half's colour x its li
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE MOTION  
 
@@ -288,7 +288,7 @@ Give every scene change a designed move. The old scene must be gone before the n
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE SOUND  
 
@@ -309,7 +309,7 @@ Levels per frequency band against the reel you measured, one master at −14 LUF
 THE SOUND MAP: 264 EFFECTS + 176 KEY STROKES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **HITS**  
 
@@ -333,7 +333,7 @@ Score the film from the timeline: one sound per visual event, under the voice. L
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE SOUND  
 
@@ -356,7 +356,7 @@ Its own track, 24–30 dB under the voice. Everything you already like stays as 
 EFFECTS PER 100 MS: LOW BARS = FREE ROOM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-03.webp)
+![Vector figure from page 10](assets/diagram-page-010-03.webp)
 
 **KEYS**  
 
@@ -372,7 +372,7 @@ Find where the effects leave room, per 100 ms. Add quiet typing there and wherev
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -398,7 +398,7 @@ Your cover frame: title finished, nothing half-typed.
 
 Claude can measure sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes. The keyboard layer came from exactly that.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

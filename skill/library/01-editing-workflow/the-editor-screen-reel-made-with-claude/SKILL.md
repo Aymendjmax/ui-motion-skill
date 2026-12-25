@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,17 +32,17 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 51-second talk that plays inside an editing app drawn in code, turned on its side, with every clip on the timeline. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 51 seconds. One screen, one story.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.jpeg)
+![Embedded image from page 2](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 
 ![0:06 MONTHS ON A PORTFOLIO](assets/image-0005.jpeg)
@@ -68,7 +68,7 @@ A 51-second talk that plays inside an editing app drawn in code, turned on its s
 
 **04.1529 frames, 46 sounds on 46 visual moments and a royalty-free music bed.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  FLOW + VEO  
 
@@ -108,7 +108,7 @@ Use the picture as the first frame. She talks straight into the camera with her 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  LAYOUT  
 
@@ -119,7 +119,7 @@ The whole frame is an editing app: media pool, viewer, inspector, timeline and m
 51 SECONDS: NINE TAKES, FOURTEEN GRAPHICS, ONE SCREEN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **VOICE**  
 
@@ -157,7 +157,7 @@ Draw an editing app in landscape: media pool, viewer, inspector, timeline, meter
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  SCRIPT  
 
@@ -223,7 +223,7 @@ Rewrite my script on a new topic with the same sentence shapes and about the sam
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  VOICE  
 
@@ -234,7 +234,7 @@ Veo talks at its own pace, so each take is fitted into the time of the line it r
 HOW FAST EVERY SQUEEZED BIT OF VOICE PLAYS (VOICED PARTS)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 **d1 d2 d3 d4 d5 d6 d7 d8 d9**  
 
@@ -268,7 +268,7 @@ Fit each take into its slot. Spread every fast part over the pauses next to it, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  LIP SYNC  
 
@@ -279,7 +279,7 @@ Face trackers guess. Sound does not: under every frame we know which take is sho
 VOICE VS LIPS, PER TAKE (OFFSET, AND HOW WELL THE TWO MATCH)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-03.webp)
+![Vector figure from page 7](assets/diagram-page-007-03.webp)
 
 d1
 0 ms
@@ -348,7 +348,7 @@ Check lip sync without a face tracker: for every frame take the original take’
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  GRAPHICS  
 
@@ -361,7 +361,7 @@ STEP 06 / 09  ·  GRAPHICS
 *HIRED A DESIGNER*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0010.jpeg)
+![Embedded image from page 8](assets/image-0010.jpeg)
 
 
 ![MY RATES, BEHIND HER](assets/image-0012.jpeg)
@@ -399,14 +399,14 @@ Give every key idea one graphic in a single azure palette: a calendar for months
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  TIMELINE  
 
 #### A timeline that is true.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0013.jpeg)
+![Embedded image from page 9](assets/image-0013.jpeg)
 
 THE SCREEN TURNED BACK TO LANDSCAPE, AT THE SAME MOMENT AS THE COVER  
 
@@ -436,7 +436,7 @@ Fill the timeline with the real edit: one clip per take, titles with the actual 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  SOUND  
 
@@ -445,7 +445,7 @@ STEP 08 / 09  ·  SOUND
 46 SOUNDS, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-04.webp)
+![Vector figure from page 10](assets/diagram-page-010-04.webp)
 
 **d1 d2 d3 d4 d5 d6 d7 d8 d9**  
 
@@ -493,7 +493,7 @@ Give every visual event a role (impact, whoosh, swish, pop, tick) and pick from 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  MUSIC + QA  
 
@@ -539,7 +539,7 @@ peak −1.3 dB
 
 ##### Every still in this guide is a closed-mouth frame.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

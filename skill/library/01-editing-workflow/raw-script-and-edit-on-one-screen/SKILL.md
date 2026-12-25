@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: a creator who was never filmed, four tal
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE 16:9 EDIT](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: a creator who was never filmed, four tal
 
 *THE 16:9 EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -69,7 +69,7 @@ The edit: a cart B-roll that slides over her, neon words behind her head, a ring
 
 04. **Every panel reads real data from the edit. 125 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CAST  
 
@@ -101,7 +101,7 @@ Place the hands in the picture.Every clip starts from this frame, so the mic han
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE TAKES  
 
@@ -143,7 +143,7 @@ The slim Scandinavian woman with the straight honey-blonde lob and light freckle
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE TAKES  
 
@@ -180,7 +180,7 @@ THE RETAKE PROMPT — THE PART THAT CHANGED
 
 "Grabbing whatever looks good." She says only this one short sentence, every word clearly articulated with full lip movement until the very last word, then she closes her mouth and holds her gaze with a warm smile, silent.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE BOARD  
 
@@ -224,7 +224,7 @@ Build a 1080 x 1920 board around my 16:9 edit: the raw take and a live script on
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE EDIT  
 
@@ -237,7 +237,7 @@ STEP 05 / 11  ·  THE EDIT
 *THE HOOK + MARKER*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
 ![THE B-ROLL SLIDES OVER HER](assets/image-0015.webp)
@@ -265,7 +265,7 @@ On “people” the B-roll slides in over 0.30 s while she drifts left under a s
 
 Back on her, thin guide lines draw out behind her cut-out and frame a box for “is that / they shop”.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE EDIT  
 
@@ -301,14 +301,14 @@ Three flickers 0.09 s apart, then a soft mains hum. HUNGRY gets a slash through 
 
 *NEVER SHOP HUNGRY*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE EDIT  
 
 #### Graphics that count on the words.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.webp)
+![Embedded image from page 9](assets/image-0019.webp)
 
 
 ![THE SIGN COUNTS 1 → 12](assets/image-0020.webp)
@@ -342,7 +342,7 @@ A sign drops in on a string, swings and flips from 1 to 12 across the three word
 
 The caption is selected like text, a cursor clicks it, and a snack pops on each of the four words.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE EDIT  
 
@@ -355,7 +355,7 @@ STEP 08 / 11  ·  THE EDIT
 *A QUICK STOP FOR MILK*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0024.webp)
+![Embedded image from page 10](assets/image-0024.webp)
 
 
 ![HER VIDEO BECOMES A CARD](assets/image-0025.webp)
@@ -377,7 +377,7 @@ The paper unrolls row by row until “receipt”, then the total counts up to $1
 
 The zoom swell peaks just before “turns”, so it never covers her voice.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE EDIT  
 
@@ -390,7 +390,7 @@ STEP 09 / 11  ·  THE EDIT
 *3 LINES, WRITTEN + TICKED*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0027.webp)
+![Embedded image from page 11](assets/image-0027.webp)
 
 
 ![THE END PILL](assets/image-0028.webp)
@@ -413,7 +413,7 @@ On “write a three-line list” a paper card slides in and milk, eggs and bread
 0.35 s later the Claude Code header swaps its timecode for a “Comment
 CLAUDE” pill. No extra card, the reel just ends on it.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -424,7 +424,7 @@ A warm bed in D major sits low under her voice and fills out on the B-roll, the 
 THE SOUND MAP: 125 SOUNDS ON A 104 BPM BED, 24.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -460,7 +460,7 @@ Neon crackles and hums, a ratchet for the cart total, a clank and ticks for the 
 
 Every word stays at least 12 dB above the effects and the music, and loudness is measured after the limiter, until −14 LUFS.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -498,7 +498,7 @@ Cut her mouth out of the final render on every word with p, b or m and show me a
 
 ```
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

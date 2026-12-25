@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE YOURS — WITH YOUR MARK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The same 10 scenes — every letter on the same frame.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 **04.56 sound effects, one for every move.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -94,7 +94,7 @@ Here is a video. Compare every frame with the one before and list the frames tha
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -144,7 +144,7 @@ Here are frames from a reel, every 3 frames, with timestamps. Find every cut. Fo
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -184,7 +184,7 @@ An AI upscale, blended with a plain resize, so skin stays skin.
 
 *CLEAN TAKE*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -212,7 +212,7 @@ SHAPES a diagonal split, glass labels, gradient hexagons
 
 *YOURS*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -246,7 +246,7 @@ Cut the people out, so the halos sit behind their heads.
 
 *HALOS BEHIND THEM*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -267,7 +267,7 @@ Main hits ~10 dB under the voice, details 15–20. One master at −14 LUFS.
 THE SOUND MAP — 56 EFFECTS + 47 KEY CLICKS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 **WHOOSH**  
 
@@ -281,7 +281,7 @@ THE SOUND MAP — 56 EFFECTS + 47 KEY CLICKS
 
 **VOICE**
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -315,7 +315,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 07 — INSPECTOR*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -335,7 +335,7 @@ Voice in sync with the lips, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Podcasts & talking-heads / podcast edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture of a podcast guest, three
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: one AI picture of a podcast guest, three
 
 **04.142 sounds over our own 92 BPM bed, −14 LUFS. Posted as raw footage next to the edit.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CHARACTER  
 
@@ -97,7 +97,7 @@ Photorealistic vertical 9:16 frame from a moody, premium podcast interview shot 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE CLIPS  
 
@@ -134,7 +134,7 @@ Lip gap against voice for each clip, then the closures on p and b by eye: “pup
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE CLOCK  
 
@@ -174,7 +174,7 @@ Time every word of my three clips. One time map per take for picture and voice: 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE SCENES  
 
@@ -185,7 +185,7 @@ Her black-and-white footage, a deep indigo card with the words, or a white flash
 17. **SCENES IN** 19.1 S: FOOTAGE, INDIGO CARDS, WHITE FLASH CARDS
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **SCENES**  
 
@@ -227,7 +227,7 @@ Plan the edit on my words: footage, indigo cards, white flash cards on the stres
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE FOOTAGE  
 
@@ -263,7 +263,7 @@ Each time she comes back, the frame pushes out from 1.62x to 1.28x in 0.48 s out
 
 The letters drop in 0.045 s apart while a violet-to-blue bar sweeps in behind the word in 0.42 s.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE CARDS  
 
@@ -300,7 +300,7 @@ The same layout on white for one beat, the big word in the Etheron violet-to-blu
 
 Satoshi Black for the word that matters, Instrument Serif Italic in lilac for the rest of the line.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE WORDS  
 
@@ -346,7 +346,7 @@ Make the key words act: letters of PUPPET hanging on strings that swing, an orbi
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE ICONS  
 
@@ -378,7 +378,7 @@ White strokes on flat black cut out perfectly: the brightness is the alpha. The 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE PROPS  
 
@@ -414,7 +414,7 @@ On “clickbait” a red circle draws round her face in 0.30 s and a red arrow p
 
 Nine hearts float up on “likes”; on “views” people pop up one, two, three. The play badge turns into a camera badge on “Instagram”.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -423,7 +423,7 @@ STEP 10 / 11  ·  THE SOUND
 THE SOUND MAP: 142 SOUNDS OVER A 92 BPM BED IN C MINOR  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **WHOOSH**  
 
@@ -457,7 +457,7 @@ A camera-flash pop on every flash card, a plucked string per PUPPET letter, synt
 
 An effect that peaks on a word loses 3 dB and its low end; music and effects dip in the voice band. The quietest word still sits 6.9 dB over them.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  BEFORE/AFTER + QA  
 
@@ -476,7 +476,7 @@ STEP 11 / 11  ·  BEFORE/AFTER + QA
 *POSTED: RAW | EDIT*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0019.webp)
+![Embedded image from page 13](assets/image-0019.webp)
 
 11.3 S: CHASING VIEWS.  
 
@@ -494,7 +494,7 @@ Speech-to-text on the final mix reads every word, “clickbait” included.
 
 Closed lips in every still of this guide.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

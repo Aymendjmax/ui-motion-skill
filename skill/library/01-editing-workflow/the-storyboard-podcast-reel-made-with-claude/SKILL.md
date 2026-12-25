@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 23-second podcast clip: two AI hosts, a storyboard card beside every shot, B-roll on every line and our own sounds. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 23-second podcast clip: two AI hosts, a storyboard card beside every shot, B-r
 
 **04.683 frames, 46 sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. The slim woman in fitted clothes talks to th
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -187,7 +187,7 @@ Write my new lines on [topic]: one per line of the edit, each one short enough t
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  LAYOUT  
 
@@ -243,7 +243,7 @@ Lay every shot out as a rounded Final Output card on a pale-sage page, with a sm
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  B-ROLL  
 
@@ -299,7 +299,7 @@ For every B-roll moment, show what the words say: a cook with fresh groceries fo
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  VOICE  
 
@@ -341,7 +341,7 @@ Place my takes with no time-stretch: every phrase at 1.0×, cuts only where the 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  PAUSES  
 
@@ -390,7 +390,7 @@ Measure the silence between my sentences on the voice energy. Cut every pause do
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CUT  
 
@@ -434,7 +434,7 @@ Cut my reel to about half its length. End on the last sentence that closes a tho
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  TAIL  
 
@@ -486,7 +486,7 @@ After the cut, render the last shots again so every caption comes in on or just 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -497,7 +497,7 @@ STEP 09 / 10  ·  SOUND
 46 SOUNDS, 19 LIBRARY SOUNDS USED AT MOST 3× EACH  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **host guest B-roll B-roll guest guest B-roll**  
 
@@ -543,7 +543,7 @@ Add a camera shutter where each B-roll photo lands and a short click on a few ca
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -593,7 +593,7 @@ true peak −1.2 dB
 
 ##### Stills of people: mouth closed, eyes open.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

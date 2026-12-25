@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -58,7 +58,7 @@ pages 2 and 3, ranked, with a 7-day checklist
 
 **water**
 
-### الصفحة 2
+### Page 2
 
 THE FIVE HABITS  ·  1 OF 2  
 
@@ -67,7 +67,7 @@ THE FIVE HABITS  ·  1 OF 2
 No app needed. Start with #1 this week and add one habit each week.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 2](assets/diagram-page-002-01.webp)
+![Vector figure from page 2](assets/diagram-page-002-01.webp)
 
 RANKED LIKE IN THE REEL: LEAST TO MOST UNCOMFORTABLE  
 
@@ -101,7 +101,7 @@ Start this week: Eggs, Greek yogurt, fish, chicken, beans or tofu: one palm at b
 
 Why this order: the easy ones carry the hard ones. Daily walks and a steady bedtime make you less hungry and better rested, and that makes eating and lifting much easier to keep.
 
-### الصفحة 3
+### Page 3
 
 THE FIVE HABITS  ·  2 OF 2  
 
@@ -126,7 +126,7 @@ Start this week: Water with every meal. Keep soda, juice and alcohol to the week
 **YOUR FIRST 7 DAYS: TICK A BOX EACH DAY**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-02.webp)
+![Vector figure from page 3](assets/diagram-page-003-02.webp)
 
 Mon Tue Wed Thu Fri Sat Sun  
 
@@ -142,20 +142,20 @@ Mon Tue Wed Thu Fri Sat Sun
 
 General habits for healthy adults, not medical advice. If you have a health condition, are pregnant or take medication, ask your doctor before you change how you train or eat.
 
-### الصفحة 4
+### Page 4
 
 00 — THE RESULT  
 
 #### 30 seconds, one host.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0003.jpeg)
+![Embedded image from page 4](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0004.jpeg)
+![Embedded image from page 4](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0005.jpeg)
+![Embedded image from page 4](assets/image-0005.jpeg)
 
 
 ![0:02 THE DOCK](assets/image-0006.jpeg)
@@ -187,7 +187,7 @@ General habits for healthy adults, not medical advice. If you have a health cond
 
 **03.902 frames at 30 fps, Comment “CLAUDE” for the full guide on every frame.**
 
-### الصفحة 5
+### Page 5
 
 STEP 01 / 09  ·  NANO BANANA  
 
@@ -237,7 +237,7 @@ Edit the uploaded photo: keep the same photo, framing and lens, the same man, hi
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 02 / 09  ·  VEO  
 
@@ -248,7 +248,7 @@ Four Veo 3.1 Lite takes from the dusk picture, 10 credits each, each with one pa
 12. **PIECES FROM** 4 TAKES, IN REEL ORDER
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-03.webp)
+![Vector figure from page 6](assets/diagram-page-006-03.webp)
 
 TAKE A · 24 WORDS  
 
@@ -278,7 +278,7 @@ Use the picture as the first frame, 16:9, 8 seconds, with sound. He sits at the 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 03 / 09  ·  VOICE  
 
@@ -323,7 +323,7 @@ frames of each word.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 04 / 09  ·  TIMING  
 
@@ -399,7 +399,7 @@ Find where each of my words starts in the final voice. Start every caption, labe
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 05 / 09  ·  MOTION  
 
@@ -434,7 +434,7 @@ Push 17 % + pan on the host, 6.5 % + drift on the B-roll, the coral loop keeps t
 
 the last frame.
 
-### الصفحة 10
+### Page 10
 
 STEP 06 / 09  ·  GRAPHICS  
 
@@ -449,7 +449,7 @@ The first version still had a laptop and icons that were hard to read. Every slo
 *RINGS · HEART · DUMBBELL*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0017.jpeg)
+![Embedded image from page 10](assets/image-0017.jpeg)
 
 
 ![THE STOPWATCH CARD](assets/image-0018.jpeg)
@@ -499,7 +499,7 @@ Photorealistic 16:9 photo, early morning in a park: a fit young man in a grey t-
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 07 / 09  ·  LOOK  
 
@@ -545,7 +545,7 @@ Put the edit in a 9:16 page: my purple-to-blue gradient, the title on top, the F
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 08 / 09  ·  SOUND  
 
@@ -556,7 +556,7 @@ STEP 08 / 09  ·  SOUND
 31 SOUNDS, NONE MORE THAN 3×, ALL UNDER HIS VOICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-04.webp)
+![Vector figure from page 12](assets/diagram-page-012-04.webp)
 
 **WHOOSH**  
 
@@ -596,7 +596,7 @@ Put a sound on every visual event, none more than 3 times, none within 10 dB of 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 09 / 09  ·  QA  
 
@@ -657,7 +657,7 @@ true peak −1.3 dB
 
 *THE CTA, ON ALL 902 FRAMES*
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / business and commercials
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Golden lamplight on an oak desk, a listing reel running on the screen, three ste
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ Golden lamplight on an oak desk, a listing reel running on the screen, three ste
 *REAL ESTATE TOURS, THE HOOK THE DROP*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Only one edit plays on this laptop: the Julian Reyes home tour, shown in five different rooms.**
 
@@ -50,7 +50,7 @@ Golden lamplight on an oak desk, a listing reel running on the screen, three ste
 
 03. **A soft major-key pluck with no claps keeps it calm, like a listing should feel.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE ROOM  
 
@@ -71,11 +71,11 @@ Oak, a mug, a notebook, a plant and a night skyline: the set was built in Blende
 *SCREEN OFF, COLOURS MIXED IN WITH THE SCREEN ON*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 Golden hour, indoors.For this version the lamp pass got its warmest tint of the five and the rim a faint copper, so the desk matches the sunset grade of the tour on screen.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SCREEN  
 
@@ -105,7 +105,7 @@ Export the laptop screen corners from my Blender scene for each camera. Warp my 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE HOOK  
 
@@ -143,7 +143,7 @@ TYPE DM Serif Display Italic for the topic, Satoshi for the rest
 
 COLOUR white on warm wood; gold #E9B96E for the accent
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE EDITS  
 
@@ -166,7 +166,7 @@ a still frame.
 
 A 9:16 tour on a 16:10 laptop gets a blurred, darkened copy of itself behind it, like a real video player.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  STEP 1  
 
@@ -184,7 +184,7 @@ On the guide page, nine lines describe the listing reel: price first, best angle
 
 Edit walkthrough.mp4 into a 60-second listing reel. Open on the price and the address in the first second. Cut to the best angle of every room, never a dead step. One bold word per room on the beat: entry, kitchen... Smooth speed ramps between rooms, no hard jumps. Golden-hour grade, warm whites, deep blacks. Agent's voice clean, soft piano under it. End card with the logo and 'message me'. Render final.mp4 at 1080x1920, -14 LUFS.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  STEP 2  
 
@@ -211,9 +211,9 @@ Walkthrough read, best angles found, titles placed, speed ramps, grade and piano
 *STEP 1 IN THE REEL STEP 2 IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -245,7 +245,7 @@ Each shot drifts and zooms a few percent with a slight shake, never enough to di
 
 The Copy prompt shot uses a 70 mm lens and a focus override, so the button stays sharp while the rest falls off.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -256,7 +256,7 @@ A gentle pluck in F at 100 BPM, rim clicks instead of claps, wooden pops on the 
 ALL 52 SOUNDS, BY KIND  ·  MUSIC AT 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 filtered breakdown (steps 1-2)  
 
@@ -288,7 +288,7 @@ Jumps inside the tour are the tour's own cuts, nothing else.
 
 Loudness −14 LUFS, peak −2.4 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

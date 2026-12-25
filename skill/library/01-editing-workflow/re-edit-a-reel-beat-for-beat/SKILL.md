@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — THE ORIGINAL AFTER — THE RE-EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Every title, caption and logo lifted off — a clean A-roll.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Two graphic scenes and a new sound design.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 06**  
 
@@ -84,7 +84,7 @@ Here are frames from my reel every 0.1 s. List every on-screen text: the words, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 06**  
 
@@ -101,13 +101,13 @@ Usevideo inpainting, shot by shot, so the background is filled from real pixels 
 *ORIGINAL CLEAN A-ROLL*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0006.webp)
+![Embedded image from page 4](assets/image-0006.webp)
 
 TERMINAL — INPAINTING + PERSON MATTE  
 
 git clone https://github.com/sczhou/ProPainter git clone https://github.com/PeterL1n/RobustVideoMatting
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 06**  
 
@@ -124,7 +124,7 @@ Keep every timing and position from the map — change only the skin: new fonts,
 *BEFORE AFTER*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 **WHAT CHANGED**  
 
@@ -134,7 +134,7 @@ COLOUR terracotta, caramel gold, espresso
 
 SOUND a click per word, whoosh + low hit on titles
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 06**  
 
@@ -162,7 +162,7 @@ Here's my transcript with word timestamps. Cut it to 25-30 s: keep the hook, the
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 06**  
 
@@ -173,10 +173,10 @@ Here's my transcript with word timestamps. Cut it to 25-30 s: keep the hook, the
 A talking head needs a break. Take a scene from another reference and give it this video's words: her clip becomes the photo in a newspaper, then a card above a week that fills in, day by day.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0009.webp)
+![Embedded image from page 7](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 “the top 1% of agents” → front page “every single day” → a streak that fills  
 
@@ -190,7 +190,7 @@ From my script, pick 2 lines that deserve a graphic. For each, suggest a scene f
 
 ```
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 06**  
 
@@ -212,7 +212,7 @@ Every text pop has a sound.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

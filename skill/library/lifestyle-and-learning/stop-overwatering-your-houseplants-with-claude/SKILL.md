@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Creator learning & habits / habits and wellbeing
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -21,11 +21,11 @@ vector_figure_crops: 0
 One habit, bottom watering, and three prompts that help you find out what your plant needs.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 **The signs   ·   The steps   ·   8 common plants   ·   3 prompts**
 
-### الصفحة 2
+### Page 2
 
 
 ![Same droop, oppositeproblem](assets/image-0003.jpeg)
@@ -61,7 +61,7 @@ Roots are brown and mushy
 
 Both plants droop.Wet roots can’t take up water, so a drowning plant looks thirsty and gets even more. That is why you ask the soil first, not the leaves.
 
-### الصفحة 3
+### Page 3
 
 
 ![Askthe soil](assets/image-0004.jpeg)
@@ -93,7 +93,7 @@ Wet, and the plant droops Don’t water. Look at the roots first (page 5).
 
 Some plants like it drier or wetter than 2 inches. Page 7 has the test for eight of them.
 
-### الصفحة 4
+### Page 4
 
 #### Bottom watering, step by step  
 
@@ -135,10 +135,10 @@ Look after 20 minutes.Small pots are often done. Bigger ones can take an hour, v
 
 Start with one small pot and time it. Next time you’ll know how long that pot needs.
 
-### الصفحة 5
+### Page 5
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.jpeg)
+![Embedded image from page 5](assets/image-0008.jpeg)
 
 #### When it works, when it doesn’t  
 
@@ -174,12 +174,12 @@ No hole in the pot?Use it as a cover. Keep the plant in a plain pot with holes a
 
 **White crust? Do it now.**
 
-### الصفحة 6
+### Page 6
 
 #### Do roots really growdeeper?  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.jpeg)
+![Embedded image from page 6](assets/image-0009.jpeg)
 
 
 ![Always wet Soaked, then dry](assets/image-0010.jpeg)
@@ -195,7 +195,7 @@ It’s no magic trick.How deep they go depends on the plant, the pot and the lig
 
 Fix the watering first. A new pot makes sense when roots grow out of the holes, when they have rotted, or when the soil stays wet long after a soak. Go one size up at most: a big pot holds more water than small roots can drink.
 
-### الصفحة 7
+### Page 7
 
 
 ![Water when the soil is…](assets/image-0011.jpeg)
@@ -231,7 +231,7 @@ In the photo: snake plant, rubber plant, pothos. “Toxic” means chewing it ca
 
 Not on the list?Page 10 has a prompt for all your plants.
 
-### الصفحة 8
+### Page 8
 
 #### Now letClaude take a look  
 
@@ -271,7 +271,7 @@ Don’t skip the soil line.A photo can’t show what’s going on 2 inches down,
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### What an answer looks like  
 
@@ -299,7 +299,7 @@ Good, then the roots are fine and the schedule is the problem. Swap “every Sun
 
 Claude can get a photo wrong.Pests, cold air and too much sun can look just like a watering problem. Check the soil and the roots before you act on an answer.
 
-### الصفحة 10
+### Page 10
 
 
 ![All your plants, one plan](assets/image-0013.jpeg)
@@ -335,7 +335,7 @@ Stay in the same chatfor prompt 3, so Claude still has the first photos. Watch t
 
 ```
 
-### الصفحة 11
+### Page 11
 
 ##### The short version  
 

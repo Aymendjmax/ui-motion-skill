@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A dark desk, a glowing screen and three of our podcast edits playing on it. This
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A dark desk, a glowing screen and three of our podcast edits playing on it. This
 *THE HOOK ON THE LAPTOP THE PAYOFF*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The laptop, the desk and the city behind the glass are a Blender scene, rendered once.**
 
@@ -50,7 +50,7 @@ A dark desk, a glowing screen and three of our podcast edits playing on it. This
 
 03. **Navy and amber light, a serif italic hook and plucked chords in G minor.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE ROOM  
 
@@ -71,11 +71,11 @@ No camera was involved. A space-black laptop sits on smoked oak in front of a wi
 *SCREEN OFF, COLOURS MIXED IN WITH THE SCREEN ON*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 White lights, colour later.Each light was rendered as its own white pass. For this version the lamp was tinted amber and the rim a cold navy afterwards, in Python, without rendering again.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SCREEN  
 
@@ -105,7 +105,7 @@ Render my Blender room once per camera angle as separate light passes. Export th
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE HOOK  
 
@@ -143,7 +143,7 @@ TYPE Instrument Serif Italic for the topic, Satoshi for the small lines
 
 COLOUR white on the dark room; amber #F2A03D for the accent
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE EDITS  
 
@@ -166,7 +166,7 @@ Pricing at 12.9 and 20.1 s, Rooftop at 15.2 s, After Hours at 16.6 and
 
 Rooftop fades out at 23.5 s, so the last shot moved to After Hours instead of running into black.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  STEP 1  
 
@@ -184,7 +184,7 @@ The guide page lists the prompt behind the clip. The cursor glides in, clicks Co
 
 Edit episode_12.mp4 into a 30-second podcast clip. Find the strongest 30 seconds: one clear idea, a hook in the first line, a punchline at the end. Cut every pause and filler word, keep it natural. Big serif keyword on the key phrase, small captions under it, word by word on the voice. Two motion-graphic cards: a list and a photo card. Warm grade, subtle grain, soft music under the voice. Whoosh on every card, -14 LUFS, render final.mp4.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  STEP 2  
 
@@ -211,9 +211,9 @@ Reading the episode, transcribing, picking 30 seconds, titles and cards, then so
 *STEP 1 IN THE REEL STEP 2 IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -245,7 +245,7 @@ Hero, close, front and macro, plus mirrored copies of two of them, so eight shot
 
 The three steps arrive on whip pans at 7.2, 9.6 and 12.0 s with real horizontal motion blur; the other cuts land straight on the beat.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -256,7 +256,7 @@ Plucked chords in G minor, claps and wooden pops at 100 BPM. The music is filter
 ALL 52 SOUNDS, BY KIND  ·  MUSIC AT 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 filtered breakdown (steps 1-2)  
 
@@ -288,7 +288,7 @@ Every jump outside our cuts is a cut inside the podcast edit itself.
 
 −14 LUFS, true peak under −1.4 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

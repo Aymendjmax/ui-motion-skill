@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A meal-planning app ad, narrated and animated in tomato red and lime, then filme
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A meal-planning app ad, narrated and animated in tomato red and lime, then filme
 *FIRST FRAME SEVEN DINNERS, READY*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The story runs from groceries that end up in the bin to a week of seven planned dinners.**
 
@@ -50,7 +50,7 @@ A meal-planning app ad, narrated and animated in tomato red and lime, then filme
 
 03. **The studio is warmer here: brown walls, a pale pine desk and an orange glow behind the screen.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE SCRIPT  
 
@@ -88,7 +88,7 @@ Write a voice-over for a meal-planning app in nine short lines: a question about
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE VOICE  
 
@@ -116,7 +116,7 @@ The final voice track is transcribed once more and every word gets a start and a
 
 Faster than the reference.Chatterbox narrates a touch slower than a voice actor, so every take plays 8 % faster through ffmpeg's atempo filter, which keeps the pitch.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SCENES  
 
@@ -178,7 +178,7 @@ JOINS Flash, push, dark cut, blur morph, whip, cover: the join changes with the 
 
 TYPE Fraunces Black for the key words, Outfit for labels and narration
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE CARD  
 
@@ -212,14 +212,14 @@ The cursor clicks Plan just after the narrator finishes, and the button turns gr
 
 Drawn, not downloaded.The apples, lemons and plums on the tiles are shapes drawn in code in five fruit colours, so nothing on the card is stock art.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE ROOM  
 
 #### A warmer room.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL  
 
@@ -237,7 +237,7 @@ RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL
 
 Pine and orange.Wall, desk and the glow behind the monitor were set warmer through the spec, which suits a kitchen topic. The camera keeps the same close, angled view as the other trials.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE MONITOR  
 
@@ -263,7 +263,7 @@ The laptop shows the scene code being written in colour, about eight lines a sec
 
 *THE LAPTOP: CLAUDE CODE WRITING THE AD'S SCENES*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -315,7 +315,7 @@ The camera pulls back only once, during the card, so you can watch the timeline 
 
 When the camera is close, everything off the screen softens, like a real lens at a wide aperture.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -326,7 +326,7 @@ Two semitones under trial one and a little slower. The bass pulse joins on the s
 ALL 100 SOUND EFFECTS, BY KIND  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 music drops out end card  
 
@@ -356,7 +356,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1556 FRAMES (0-255)
 
 ##### The music dips about 11 dB whenever the narrator speaks.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

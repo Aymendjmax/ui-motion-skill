@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,12 +21,12 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the reel you just watched was made: a pencil sketch on the left, the real app on the right. No footage, no design tools. With the prompts to run it with Claude.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a pencil sketch on the left, the real ap
 
 04. **On a monitor in a 3D room, with 104 sounds and an original song.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE PLAN  
 
@@ -63,7 +63,7 @@ First, the film as a list of moments with times. Each sketch is drawn just befor
 EIGHT SKETCHES, EIGHT SCREENS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **SKETCH**  
 
@@ -84,7 +84,7 @@ Plan a 15-second film for [app] as beats with times. For each screen, a pencil s
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SKETCH  
 
@@ -126,7 +126,7 @@ Draw [screen] as a pencil sketch in code: strokes with a slight hand wobble and 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SKETCH  
 
@@ -148,7 +148,7 @@ Search bar, results, play button: every box on the paper becomes a real element,
 
 The whole monitor picture (1600 × 900) is one Python function of time, drawn with Skia. Any frame renders on its own, so a fix takes seconds.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE SCREENS  
 
@@ -188,7 +188,7 @@ Build the [screen] of [app] as real UI: real fonts, rounded cards, a search that
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE MOTION  
 
@@ -218,7 +218,7 @@ On eight fast moves, each frame averages up to 7 moments spread over half a fram
 
 *TILES GO SOFT BEHIND THE WORDS*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  YOUR NOTE  
 
@@ -248,7 +248,7 @@ PLAYLIST “Golden Hour” in orange, a new cover, new songs.
 
 SOUND Slow waves instead of rain. A brighter song, D major, 96 BPM.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE DESK  
 
@@ -278,7 +278,7 @@ Each letter of the search lights its key the moment it appears. The light under 
 
 *“MOOD!” TURNS THE DESK GREEN*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  SOUND + QA  
 
@@ -287,7 +287,7 @@ STEP 08 / 08  ·  SOUND + QA
 THE SOUND MAP: 104 SOUNDS IN 17.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 **PENCIL**  
 
@@ -313,7 +313,7 @@ Every frame checked for jumps. 1056 frames, 60 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

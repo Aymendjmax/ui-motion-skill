@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE — SILENT YOURS — 4K, WITH SOUND*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The same 11 scenes, frame for frame.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 **04.46 sound effects on an edit that had none.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -78,7 +78,7 @@ Here is the transcript of a podcast clip and the link to the full episode. Find 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -128,7 +128,7 @@ Here are frames from a reel, every 4 frames, with timestamps. Find every cut and
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -162,7 +162,7 @@ A touch warmer, and a dark fade at the bottom so the white type reads.
 
 *YOURS, FROM 4K*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -190,7 +190,7 @@ PAGES pink → apricot, blue → indigo
 
 *YOURS*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -224,7 +224,7 @@ Your stock clips and open-licence 3D emoji, not theirs.
 
 *REBUILT*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -245,7 +245,7 @@ Main hits ~10 dB under the voice, details 15–20. One master at −14 LUFS.
 THE SOUND MAP — 46 EFFECTS + 97 KEY CLICKS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 **WHOOSH**  
 
@@ -259,7 +259,7 @@ THE SOUND MAP — 46 EFFECTS + 97 KEY CLICKS
 
 **VOICE**
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -293,7 +293,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 06 — CHAT*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -313,7 +313,7 @@ Voice in sync with the lips, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

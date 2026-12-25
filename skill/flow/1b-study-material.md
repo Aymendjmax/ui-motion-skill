@@ -1,6 +1,6 @@
-# مادة مساعدة بلا فيديو
-- **صوت:** `scripts/transcribe.py` (أو `web/transcribe.html`). الكلمات تصير خط الزمن.
-- **سكربت:** قدّر المدة (0.4 ث/كلمة) وانصح بتسجيل الصوت قبل التحريك.
-- **صور وشعار وتسجيلات شاشة:** صنّفها: بطل، دليل، خلفية. افحص دقتها.
+# Helping material, no video
+- **Voice:** `scripts/transcribe.py` (or `web/transcribe.html`). The words become the timeline.
+- **Script:** estimate length (0.4 s per word) and advise recording the voice before animating.
+- **Images, logo, screen recordings:** sort into hero, proof, background. Check resolution.
 
-اكتب النتيجة في `project/understanding.md`، ثم المرحلة 2.
+Write the result in `project/understanding.md`, then go to stage 2.

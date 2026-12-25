@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Creator learning & habits / creator practice
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 12-second before/after: one AI host, captions that slide up word by word, a TikTok logo drawn in code, one calm voice and every sound heard. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 12-second before/after: one AI host, captions that slide up word by word, a Ti
 
 **04.363 frames at 29.97 fps and 25 sounds, every one of them heard over the voice and the music.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. He keeps his hands clasped on the desk the w
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  LAYOUT  
 
@@ -162,7 +162,7 @@ Build a 9:16 page: light grey, a small Before card left and a big After card rig
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  CAPTIONS  
 
@@ -230,14 +230,14 @@ A line stays until the next sentence, then the whole group leaves at once. The i
 
 lands with the last word.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  ACCENT  
 
 #### One word gets the colour.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0015.jpeg)
+![Embedded image from page 6](assets/image-0015.jpeg)
 
 
 ![›](assets/image-0016.jpeg)
@@ -331,7 +331,7 @@ In each caption line keep the small words white and give one key word the colour
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  ICONS  
 
@@ -373,7 +373,7 @@ wheel to match the cyan and lime.
 
 Each icon fades, rises and tilts into place on the same curves as the captions.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SCRIPT  
 
@@ -413,7 +413,7 @@ Rewrite my script on a new topic with the same sentence shapes: same number of w
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  VOICE  
 
@@ -457,7 +457,7 @@ Fit my new voice into the old timing without spurts: one tempo per sentence, sho
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  SOUND  
 
@@ -466,7 +466,7 @@ STEP 08 / 10  ·  SOUND
 25 SOUNDS, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **take 1 take 2 take 3**  
 
@@ -514,7 +514,7 @@ Put my own sounds on what happens on screen: a low hit on each zoom, a whoosh on
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  MIX  
 
@@ -523,7 +523,7 @@ STEP 09 / 10  ·  MIX
 HOW FAR EACH SOUND POKES OUT OF VOICE + MUSIC (DB)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 +10  
 
@@ -561,7 +561,7 @@ Check every sound effect in my mix: is it heard over the voice and the music? Un
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -589,7 +589,7 @@ captions sound closes  f321 lips close  f320 1 frame
 
 ##### Every still in this guide holds a closed-mouth frame of the same take.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was rebuilt scene by scene — from the so
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the before/after you just watched was rebuilt scene by scene — from the so
 *BEFORE — THE STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The real source found — his face under every line.**
 
@@ -52,7 +52,7 @@ How the before/after you just watched was rebuilt scene by scene — from the so
 
 04. **His voice without the show’s music. No music added.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -76,7 +76,7 @@ Here is the reel's transcript and two candidate source videos. Match the words, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -116,7 +116,7 @@ Mouth vs audio on the source: take picture and sound from the same clock.
 
 *PULL-BACK*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -150,7 +150,7 @@ Everything comes from the source — their reel is only the map.
 
 *PLATE*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -182,7 +182,7 @@ him (4) desk collage (3)
 
 *ANIMATED*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -214,7 +214,7 @@ THEIR SFX our own, quieter
 
 *BULB*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -240,7 +240,7 @@ Every effect band-passed (110 Hz – 9 kHz): nothing fizzes, nothing booms.
 
 Cuts about 12 dB under him, details 15–21 dB. One master at −14 LUFS; music goes on in the app.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -274,7 +274,7 @@ Storyboard left, edit right, on a monitor in a sunlit room.
 
 *THE EDIT*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -296,7 +296,7 @@ No word clipped at a cut — transcribe the edit again.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

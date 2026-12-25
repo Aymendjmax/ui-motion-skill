@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one silent AI clip of a woman in a sage-
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one silent AI clip of a woman in a sage-
 *THE EDIT ON THE AFTER CARD THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One silent AI clip: a woman in a sage-green linen suit, sideways in a boucle armchair, legs over the armrest.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one silent AI clip of a woman in a sage-
 
 04. **Real push transitions, smooth zooms, 57 sounds over a warm pad, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CLIP  
 
@@ -100,7 +100,7 @@ Static camera. She stays in her pose, looks into the camera and smiles warmly, s
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE WORDS  
 
@@ -163,7 +163,7 @@ My clip has no voice. Put this line on screen word by word at a natural reading 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE CLIP  
 
@@ -205,7 +205,7 @@ Upscale my clip (AI upscale blended 60/40 with Lanczos), cut a matte of me in ev
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE FRAME  
 
@@ -241,7 +241,7 @@ Build a 1080x1920 frame: fluted wall with a drifting light, a comment pill “Wh
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE WORDS  
 
@@ -279,7 +279,7 @@ TYPE DM Serif Display Italic for keywords, Inter Tight for lead words, Bebas Neu
 
 CHROME a vertical silver gradient, a dark edge, a soft shadow
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE WORDS  
 
@@ -319,7 +319,7 @@ A dark card with three rows; each gets its check exactly on its word.
 
 A blue line rises behind her, a Rendered · 8 s pill gets its check, confetti falls at the end.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE CUTS  
 
@@ -372,7 +372,7 @@ On the word Claude, cut to the chip picture with a push: the new shot comes up f
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE CAMERA  
 
@@ -412,7 +412,7 @@ Give the edit four framings (zoom and head height), switch between them with a s
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE ROOM  
 
@@ -455,7 +455,7 @@ small, so nobody sees the turn.
 
 0 s 2 s 4 s 6 s 8 s
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -478,7 +478,7 @@ THE SOUND MAP: 57 SOUNDS AND A WARM PAD IN 8.5 S, NO VOICE
 Editing Over Claude Cut Whole  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **MOVES**  
 
@@ -496,7 +496,7 @@ Editing Over Claude Cut Whole
 
 **MIX**
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -515,10 +515,10 @@ STEP 11 / 11  ·  PICTURE + SOUND
 *EVERY GRAPHIC AND BOTH PUSHES, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0028.webp)
+![Embedded image from page 13](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0029.webp)
+![Embedded image from page 13](assets/image-0029.webp)
 
 No word over her eyes; every keyword stays behind her head.  
 
@@ -532,7 +532,7 @@ The turn of the footage (forward to back) is invisible.
 
 Test stills come first: a word over the chin, a pill under the terminal, a wall too bright. Fix them on stills, then render all four rooms at once.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

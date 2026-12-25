@@ -1,8 +1,8 @@
-# منحنيات السرعة وتمويه الحركة
-السرعة = مشتقة الموضع. ارسمها وتحقق:
-- **قمة واحدة** لكل حركة. قمتان تعنيان «تلعثمًا».
-- الدخول: قمة في البداية وذيل طويل. الخروج: قمة في النهاية. الانزلاق: قمة في الوسط.
-- بعد الاستقرار يبقى انجراف صغير (مقياس 1.00→1.03 أو طفو بضعة بكسلات).
+# Speed curves and motion blur
+Speed is the derivative of position. Plot it and check:
+- **One peak** per move. Two peaks read as a stutter.
+- Entrance: early peak, long tail. Exit: late peak. Slide: middle peak.
+- After settling keep a tiny drift (scale 1.00→1.03 or a few pixels of float).
 
-## التمويه
-عدد اللقطات الفرعية = إزاحة البكسل في الإطار × الغالق ÷ 0.8. لقطتان فقط تعطيان أشباحًا. الساكن لا يُموَّه. انظر `primitives/blur.js`.
+## Blur
+Subframes = pixel travel per frame × shutter ÷ 0.8. Two subframes only give ghosts. Never blur a still. See `primitives/blur.js`.

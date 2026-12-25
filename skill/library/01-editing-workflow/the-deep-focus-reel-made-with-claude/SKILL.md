@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 16-second reel with no one on screen: brass objects on night blue, cobalt words landing on a narrator’s voice, stone pages. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 16-second reel with no one on screen: brass objects on night blue, cobalt word
 
 **04.966 frames at 60 fps, 23 sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  MEASURE  
 
@@ -116,7 +116,7 @@ Measure every word of this layout: the frame it first shows (8 % of its final in
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -184,7 +184,7 @@ Write my new lines on [topic], one per line of the edit, each about as long when
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  VOICE  
 
@@ -208,7 +208,7 @@ Veo 3.1 Lite, 9:16, 8 s, with sound, from my image of the man at the desk: he lo
 **WHERE THE TAKES ARE CUT: DB UNDER THE WORDS**
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 A  start of take A −35
 
@@ -245,7 +245,7 @@ Cut my lines out of the takes only between words, at the quietest 10 ms of each 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  TIMING  
 
@@ -305,7 +305,7 @@ Map my reel’s frames onto the layout’s frames, one straight line per scene, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  SYNC  
 
@@ -379,7 +379,7 @@ Force-align my script to the voice. Start every word graphic from its own word, 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  FLOW  
 
@@ -435,7 +435,7 @@ Studio product photograph: a tall antique hourglass with a polished brass frame 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  LOOK  
 
@@ -507,7 +507,7 @@ Recolour the layout: the accent becomes cobalt, the dark scenes night blue, the 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  CTA  
 
@@ -563,7 +563,7 @@ Move the Comment “CLAUDE” pill up so its top sits at y 1592 of 1920. Then ch
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -574,7 +574,7 @@ STEP 09 / 10  ·  SOUND
 23 HITS, 19 SOUNDS, NONE MORE THAN TWICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **hourglass watch doors notebook planner quote page**  
 
@@ -630,7 +630,7 @@ Give every visual event its own sound: a shutter on the flash, a pen on the hand
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -682,7 +682,7 @@ true peak −1.2 dB
 
 ##### No sound sits on a spoken word alone.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

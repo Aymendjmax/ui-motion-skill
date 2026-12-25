@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One clean 9:16 clip, cut from the 4K episode.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Composites that make it feel shot for this story.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -78,7 +78,7 @@ Write a Python script: cut [start]–[end] of this 4K episode to 1080×1920. Det
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -106,7 +106,7 @@ BLURT IT OUT a guy on a cloud turns his laptop: “I’m starting a podcast!”
 
 VALIDATION black & white applause, the words spaced across
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -117,13 +117,13 @@ VALIDATION black & white applause, the words spaced across
 Trace each scene in pencil: arrows for every move, a marker on the keyword, two notes for what happens. Thenplay the sketches at the real timingswith the voice — an animatic. If the story reads as a sketch, it will read as an edit.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -135,7 +135,7 @@ Turn this scene list into storyboard panels. For each scene: what’s on screen,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -158,15 +158,15 @@ Back on the face: a hard cut that settles from 105 %, a slow push while he talks
 Small sans, word by word. The keyword big, alone, in a gold script.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -189,18 +189,18 @@ Key the backdrop, clean the edges, and put a separate cloud bank in front.
 The flame leans and dies into the wick, the room goes dark, smoke rises.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0015.webp)
+![Embedded image from page 7](assets/image-0015.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -226,7 +226,7 @@ Tails under 0.3 s, no beds under the voice — they read as noise.
 
 Add a licensed track in the app. Export 1080×1920, 25 fps, −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -248,7 +248,7 @@ Under 35 s, ends on the strongest word.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Title, captions and the picture-in-picture clip removed.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A whoosh and a boom on every scene.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 06**  
 
@@ -82,7 +82,7 @@ Here are screenshots and the transcript of a reel I want to match. Write a style
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 06**  
 
@@ -106,7 +106,7 @@ My video has [a title / captions / a picture-in-picture clip] burned in. For eac
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 06**  
 
@@ -115,13 +115,13 @@ My video has [a title / captions / a picture-in-picture clip] burned in. For eac
 Each word appears the moment it’s spoken. Small words stay small and light; thekey wordlands big right under them. Put the caption on her chest, under the chin — never over the mouth — and give a few lines an accent colour taken from the shot (here: the gold of her hair).  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0005.webp)
+![Embedded image from page 5](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -133,7 +133,7 @@ Here's my transcript with word timestamps. Split it into caption groups of 2-6 w
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 06**  
 
@@ -175,7 +175,7 @@ Read my script and mark the lines that should leave my face (about half). For ea
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 06**  
 
@@ -203,7 +203,7 @@ A pop when a word lands, a glitch on the screen, a ding on the payoff.
 
 1080×1920, 30 fps, about −14 LUFS.
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 06**  
 
@@ -225,7 +225,7 @@ Every scene has a sound.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 *ONE LINE, TYPED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE SKILL AT WORK](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 
 *THE SKILL AT WORK*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -69,7 +69,7 @@ Six different ways to animate: an AI video clip, flat 2D, Blender 3D, a dot glob
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 07  ·  THE PHONE  
 
@@ -100,7 +100,7 @@ ONE SKILL = 2 BARS = 4.0 S AT 120 BPM
 1 2 3 4 1 2 3 4  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **SCREEN**  
 
@@ -124,7 +124,7 @@ gap
 
 The question is the hook.Each command carries a real question (“What’s inside a keyboard key?”), so the viewer wants the answer before the panel has even loaded.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 07  ·  /WHAT-IF-3D  
 
@@ -176,7 +176,7 @@ VEO PROMPT — IN GOOGLE FLOW
 
 Vertical 9:16, 8 s, the image as the start frame. A polished 3D science explainer: lightning strikes an old oak, the bark glows orange as the sap boils, then the trunk bursts toward the camera in slow motion.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 07  ·  /DOT-MATH, /STICK-STORY  
 
@@ -212,7 +212,7 @@ Land the answer early.In the first cut every answer arrived barely 0.2 s
 before the push to the next skill, too late to read. Now each one is complete
 1.15 s into full screen, with 0.6 s left to read it.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 07  ·  /EXPLODED-VIEW  
 
@@ -246,7 +246,7 @@ Each part’s 3D point is projected onto the frame for all 204 frames and saved 
 
 Check the press.Pressed 3.6 units deep, the keycap went straight through the housing. At half that it clicks cleanly; the 13 frames of the press were rendered again.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 07  ·  /FLIGHT-PATH, /CHART-BUILD  
 
@@ -280,7 +280,7 @@ Seven bars rise one after another, an average line drops in at 8.9k, Saturday’
 
 Real numbers only.The distance is computed from the two cities’ coordinates, and the chart’s total, average and percentage come from the seven daily values, so the sums add up.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 07  ·  THE ENDING  
 
@@ -323,7 +323,7 @@ the title swaps to Comment “CLAUDE” / and get all 6 skills
 
 A small pill, Comment “CLAUDE” for all 6 skills, sits at the top for the whole reel and catches a glint three times.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 07  ·  THE SOUND  
 
@@ -354,7 +354,7 @@ Hits, interface and animation sounds are mixed as separate groups. Mixed togethe
 
 The beat never restarts between skills. Every animation is the next turn of the same loop, so 29 seconds feel like one take.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

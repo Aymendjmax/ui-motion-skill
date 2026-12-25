@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a room in Blender, a Claude window rebui
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a room in Blender, a Claude window rebui
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A real handheld camera, measured frame by frame.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a room in Blender, a Claude window rebui
 
 04. **The screen lights the room; 94 sounds follow every move.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE CAMERA  
 
@@ -63,7 +63,7 @@ A camera locked on a tripod makes a monitor look pasted on. So the move was meas
 THE MEASURED CAMERA: 243 FRAMES, 8.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 SIDEWAYS 29 px  
 
@@ -98,7 +98,7 @@ Track the screen in this handheld clip: SIFT features only on parts that never c
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE ROOM  
 
@@ -153,7 +153,7 @@ In Blender from Python: a night room with [wall], [desk], a monitor and a plant.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE FOOTAGE  
 
@@ -191,7 +191,7 @@ Her colour is unmixed against a smooth estimate of the grey wall behind her, so 
 
 The studio’s own light and her shadow on the floor carry over onto the new wall.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE EDIT  
 
@@ -200,7 +200,7 @@ STEP 04 / 09  ·  THE EDIT
 Eight seconds in emerald and champagne gold, drawn in code at full 1080 × 1920. Every move is a formula of time, so the picture and the sound share the same numbers.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 **her counter sphere her**  
 
@@ -263,7 +263,7 @@ COLOUR emerald RGB 13, 64, 47 and champagne gold 237, 199, 133
 
 WORDS each one fades, un-blurs and rises after the one before
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE EDIT  
 
@@ -309,14 +309,14 @@ Draw an 8-second edit in [colours] as code at 1080x1920, scene by scene: [scenes
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE SCREEN  
 
 #### The Claude window, rebuilt flat.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 01. **Drawn once**
 
@@ -326,7 +326,7 @@ STEP 06 / 09  ·  THE SCREEN
 
 The prompt asks for an emerald edit, Claude’s serif reply describes it, the card says 0:08. The window explains the reel at a glance.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE COMP  
 
@@ -366,7 +366,7 @@ Every frame, the screen’s average colour multiplies the screen-light pass: the
 
 The window goes onto the screen through its homography, under the mask. ACES tone map, the top falls to black, glow, glass sheen, grain, then the measured drift on the frame.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE SOUND  
 
@@ -387,7 +387,7 @@ A warm pad with a soft pulse steps back on the counter. Our own synth plus a lib
 THE SOUND MAP: 94 SOUNDS IN 8.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-03.webp)
+![Vector figure from page 10](assets/diagram-page-010-03.webp)
 
 **TICKS**  
 
@@ -401,7 +401,7 @@ THE SOUND MAP: 94 SOUNDS IN 8.1 S
 
 **MIX**
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -420,10 +420,10 @@ STEP 09 / 09  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0025.webp)
+![Embedded image from page 11](assets/image-0025.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0026.webp)
+![Embedded image from page 11](assets/image-0026.webp)
 
 Brightness checked against the reference reel: just as moody, a touch warmer on purpose.  
 
@@ -435,7 +435,7 @@ Exact frame count (486), 60 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

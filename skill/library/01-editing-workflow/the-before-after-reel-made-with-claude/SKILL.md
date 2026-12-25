@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 23-second story on our own Before/After page: the raw take on the left, the full edit on the right. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 23-second story on our own Before/After page: the raw take on the left, the fu
 
 **04.694 frames, 61 sounds on visual moments, a royalty-free bed, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. He tells his story into the camera with smal
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  SCRIPT  
 
@@ -142,7 +142,7 @@ simple editing guides to my audience.”
 25 PHRASES: HOW LONG THE SLOT IS VS HOW LONG VEO SAID IT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 3 s  
 
@@ -178,7 +178,7 @@ Write my new lines so every phrase is about as long as the phrase it replaces: s
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  VOICE  
 
@@ -189,7 +189,7 @@ STEP 03 / 09  ·  VOICE
 25 PHRASES, 14 PIECES OF VOICE, 11 CUTS, ALL IN PAUSES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-02.webp)
+![Vector figure from page 5](assets/diagram-page-005-02.webp)
 
 **SLOT**  
 
@@ -226,7 +226,7 @@ read it back with speech-to-text.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  LIP SYNC  
 
@@ -272,7 +272,7 @@ Map the picture to the voice: on every word the face plays at 1.0×; in the paus
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  PAGE  
 
@@ -318,7 +318,7 @@ Build a Before/After page in our brand: purple gradient, a faint Claude mark beh
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  COLOUR  
 
@@ -364,7 +364,7 @@ Recolour every graphic by hue band: green accents to Claude orange, yellow capti
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  PRODUCT  
 
@@ -406,7 +406,7 @@ Swap the product: draw a tablet with our course on the screen (title, a 9:16 vid
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  SOUND  
 
@@ -417,7 +417,7 @@ STEP 08 / 09  ·  SOUND
 61 SOUNDS, 48 DIFFERENT, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-03.webp)
+![Vector figure from page 10](assets/diagram-page-010-03.webp)
 
 **take a take b take c**  
 
@@ -463,7 +463,7 @@ Give every visual event its own sound that means the same thing: paper for bills
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  QA  
 
@@ -508,7 +508,7 @@ true peak −0.9 dB
 
 ##### Every still in this guide is a closed-mouth frame.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

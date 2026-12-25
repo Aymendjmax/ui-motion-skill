@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a story from 1859 in eleven lines, paint
 *THE FIRST PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a story from 1859 in eleven lines, paint
 
 04. **All of it on a monitor in a 3D room. 179 sounds and a score that thunders, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -93,7 +93,7 @@ STUNTS blindfolded, on stilts, a wheelbarrow, his manager on his back, an omelet
 
 ENDING he died in 1897, at 72, in his own bed
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE PICTURES  
 
@@ -137,7 +137,7 @@ Mouth closed and closed slippers in every prompt: no open mouths, no bare feet.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -148,7 +148,7 @@ Chatterbox reads the eleven lines in one cloned narrator voice. A forced aligner
 ELEVEN LINES, 22 SHOTS, ONE CLOCK  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 shots  
 
@@ -173,7 +173,7 @@ TRAP the omelette line came out too fast and words went missing; the slower take
 
 TIMES a wav2vec2 alignment: start and end of all 108 words
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE SHOTS  
 
@@ -182,7 +182,7 @@ STEP 04 / 10  ·  THE SHOTS
 EACH SHOT, COLOURED BY HOW IT COMES IN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 shots  
 
@@ -216,7 +216,7 @@ Each new picture lands about 0.1 s before its word, so the eye is there when the
 
 A slow push, a pan up the rope, a tilt down to the river. One per picture, eased, never two at once.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CAPTIONS  
 
@@ -252,7 +252,7 @@ Every word appears on its own spoken time, never before it is said.
 
 The first font drew its l like an f: Blondin read as “Bfondin”. A clearer font fixed it.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE GRAPHICS  
 
@@ -284,7 +284,7 @@ The rope’s length is measured along the rope, the height as a line down to the
 
 A counter, two measure lines, a USA-to-Canada halfway tracker, a ring, steam off the pan, two crossing tags. Each lasts one sentence.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE GRADE  
 
@@ -320,7 +320,7 @@ The crowd drains to black and white on “die.” and again on “funeral.”; t
 
 A thin layer of drifting mist on every shot keeps the falls in the air.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -352,7 +352,7 @@ A Blender room as three light passes: a slate limewash wall, a teal glow behind 
 
 Each frame, the screen’s average colour lights the room through the second pass, so every lightning cut flashes the wall too.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE EDITOR  
 
@@ -365,7 +365,7 @@ STEP 09 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0026.webp)
+![Embedded image from page 11](assets/image-0026.webp)
 
 01. **Built, not captured**
 
@@ -375,7 +375,7 @@ A Claude chat with the brief, the scene grid made of the real pictures, the voic
 
 “Opus 5.5 cooked this” first floated high above the screen. Moved down to about 40 px above the monitor’s top edge, it belongs to the scene.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -384,7 +384,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 179 SOUNDS AND A SCORE IN 38.4 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **MOVES**  
 
@@ -438,7 +438,7 @@ Hits land just after the word: on “die.” only the sub, the brass when the wo
 
 ##### 2304 frames at 60 fps, −14 LUFS, true peak −1.2 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

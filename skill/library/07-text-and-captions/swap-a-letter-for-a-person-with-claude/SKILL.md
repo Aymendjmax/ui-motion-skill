@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -23,13 +23,13 @@ Etheron Studio  ·  Claude guide
 *Swap a letter for a person with Claude*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 One voice and a stack of paper cut-outs. A word loses a letter, somebody drops into the gap, and nine more scenes grow out of it.  
 
 13 prompts 2 reels, 1 method 10 scenes
 
-### الصفحة 2
+### Page 2
 
 #### One voice, ten scenes  
 
@@ -125,10 +125,10 @@ One material.Everything looks cut out of paper, with a white rim.
 
 Something stays.Most changes keep one thing from the scene before.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.webp)
+![Embedded image from page 3](assets/image-0013.webp)
 
 #### What you need  
 
@@ -148,7 +148,7 @@ Everything on screen is a still picture, a word or a shape. Claude does the movi
 
 7. **Claude Code It writes the Python that cuts out the pictures, draws every frame and mixes the sound.**
 
-### الصفحة 4
+### Page 4
 
 #### Draw itword by word  
 
@@ -194,14 +194,14 @@ Then cut it into[10]scenes. For each one give me: the words we hear, the most li
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The voice is the clock  
 
 Every word on screen comes in when you hear it, and every scene change waits for a word. So the voice is finished before anything moves.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 1 2 3 4 5 6 7 8 9 10  
 
@@ -245,7 +245,7 @@ Shorten long pauses to about[0.3]seconds, but cut only in silence and keep the w
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### People onplain grey  
 
@@ -270,10 +270,10 @@ A cut-out is only as clean as its background. So order the pictures ready to be 
 *in the reel*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0017.jpeg)
+![Embedded image from page 6](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0018.jpeg)
+![Embedded image from page 6](assets/image-0018.jpeg)
 
 Things on white, stickers on pink.Pick a background color that isn’t in the object. Nine stones in one picture match each other, nine separate pictures don’t.  
 
@@ -289,7 +289,7 @@ Then one picture with[nine flat stones]in three rows on pure white, nothing touc
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Make it look likepaper  
 
@@ -347,7 +347,7 @@ on.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 **SCENE 1**  
 
@@ -437,7 +437,7 @@ The word must still be readable with her in it. Show me six stills of the swap.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 **SCENES 2 AND 3**  
 
@@ -525,7 +525,7 @@ Scene 3, on the word “[across]”: a second pile grows on the other side. She 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 **SCENES 4 AND 5**  
 
@@ -613,7 +613,7 @@ Scene 5: [lake.jpg]drops in from above like a big print and stops behind the fir
 
 ```
 
-### الصفحة 11
+### Page 11
 
 **SCENE 6**  
 
@@ -652,7 +652,7 @@ In 0.4 seconds you fly into the photo, it dissolves, and the same man stands on 
 *6.50 s*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0056.jpeg)
+![Embedded image from page 11](assets/image-0056.jpeg)
 
 Same cut-out, same pose.Only its size and place change, so your eye never lets go of him.  
 
@@ -676,7 +676,7 @@ Next to him show what the line says: “[front up]” with[a stone on a slope of
 
 ```
 
-### الصفحة 12
+### Page 12
 
 **SCENES 7 TO 10**  
 
@@ -760,7 +760,7 @@ Scene 7: everything leaves upward in one fast move and only “[then]” stands 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Fast in, soft landing  
 
@@ -803,7 +803,7 @@ middle or stands frozen.
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### 49 sounds, none too loud  
 
@@ -812,7 +812,7 @@ Paper has no sound of its own, so you give it one. Everything that flies gets a 
 voice  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 14](assets/diagram-page-014-02.webp)
+![Vector figure from page 14](assets/diagram-page-014-02.webp)
 
 Whooshes 16  
 
@@ -848,7 +848,7 @@ Effects at least[5]dB below the voice, music about[12]dB below it. Finish at −
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### Or all of itat once  
 
@@ -884,32 +884,32 @@ The first try won’t be perfect.Ours wasn’t either, as you’ll see on page 1
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### Same edit, new topic  
 
 We made it twice. The order of the scenes and the rhythm are the same. Everything you look at is different.  
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0067.jpeg)
+![Embedded image from page 16](assets/image-0067.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0039.jpeg)
+![Embedded image from page 16](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0051.jpeg)
+![Embedded image from page 16](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0068.jpeg)
+![Embedded image from page 16](assets/image-0068.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0064.jpeg)
+![Embedded image from page 16](assets/image-0064.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0069.jpeg)
+![Embedded image from page 16](assets/image-0069.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0034.jpeg)
+![Embedded image from page 16](assets/image-0034.jpeg)
 
 
 ![First reel Second reel](assets/image-0070.jpeg)
@@ -918,10 +918,10 @@ We made it twice. The order of the scenes and the rhythm are the same. Everythin
 *First reel Second reel*
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0071.jpeg)
+![Embedded image from page 16](assets/image-0071.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0072.jpeg)
+![Embedded image from page 16](assets/image-0072.jpeg)
 
 Colors cream, green, blue pale blue, coral, navy  
 
@@ -949,7 +949,7 @@ Give me a table first: what knocks out the letter, what piles up, what the strip
 
 Take all times from the new voice. Then put both reels side by side and tell me where they still look too much alike.
 
-### الصفحة 17
+### Page 17
 
 #### What we gotwrong  
 
@@ -989,7 +989,7 @@ A water ring was painted after “one good” and cut through it. Rings, drops a
 
 “At 1.4 s a white ring runs through the words ‘one good’. Draw all rings behind the words. Then check every frame for anything that covers a word, and list what you find.”
 
-### الصفحة 18
+### Page 18
 
 
 ![Before youpost it](assets/image-0077.jpeg)
@@ -998,7 +998,7 @@ A water ring was painted after “one good” and cut through it. Rings, drops a
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0078.webp)
+![Embedded image from page 18](assets/image-0078.webp)
 
 Turn the sound off.Do you still get what it’s about?  
 

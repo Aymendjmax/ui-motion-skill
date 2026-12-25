@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Podcasts & talking-heads / voiceover and founder stories
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -23,7 +23,7 @@ Etheron Studio  ·  Claude guide
 Twelve seconds of talking, nine moving pictures. Nobody on camera.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
 ![2 real mistakes](assets/image-0002.webp)
@@ -35,7 +35,7 @@ Twelve seconds of talking, nine moving pictures. Nobody on camera.
 
 1 final check
 
-### الصفحة 2
+### Page 2
 
 #### New thought, new poster  
 
@@ -97,15 +97,15 @@ This is the whole reel. A voice says 39 words, and the picture changes nine time
 
 The shortest poster lasts 0.8 seconds, the longest 2.3.That’s just enough time to read, and then something new comes.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0012.jpeg)
+![Embedded image from page 3](assets/image-0012.jpeg)
 
 #### Before you start  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.webp)
+![Embedded image from page 3](assets/image-0013.webp)
 
 1. **A short script**
 
@@ -131,7 +131,7 @@ Whooshes, taps, leaves, drops. Only ones you’re allowed to use.
 
 It works in a folder on your computer, draws the posters and puts everything together.
 
-### الصفحة 4
+### Page 4
 
 #### Write lines you cansee  
 
@@ -175,7 +175,7 @@ Four sentences, 35 to 45 words in total. 1: take the belief away. 2: say what co
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The voice is theboss  
 
@@ -212,7 +212,7 @@ Show me the list of words and tell me every place where you changed a pause.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Five things on a poster  
 
@@ -256,17 +256,17 @@ Four of our nine posters are black. They let the eyes rest.
 
 We broke our own rule once.The tortoise on poster 6 is in full color, so it feels like a small surprise.
 
-### الصفحة 7
+### Page 7
 
 #### Pictures you cancut out  
 
 Ask for a plain green background. Claude removes it, and you get a clean shape to place anywhere.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0015.jpeg)
+![Embedded image from page 7](assets/image-0015.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 
 ![made cut out on the poster](assets/image-0017.jpeg)
@@ -275,7 +275,7 @@ Ask for a plain green background. Claude removes it, and you get a clean shape t
 *made cut out on the poster*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0018.jpeg)
+![Embedded image from page 7](assets/image-0018.jpeg)
 
 Is there green in your picture? Then use blue.Our tortoise carries moss on his back. In front of a green wall, that moss would have turned into holes.  
 
@@ -293,7 +293,7 @@ Vertical 9:16. The background is perfectly flat, evenly lit pure green (#00FF00)
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Nothing just appears  
 
@@ -350,16 +350,16 @@ Labels slide in from the side
 *Words come out of a blur*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0025.jpeg)
+![Embedded image from page 8](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0027.jpeg)
+![Embedded image from page 8](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.jpeg)
+![Embedded image from page 8](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0029.jpeg)
+![Embedded image from page 8](assets/image-0029.jpeg)
 
 Half a second.That’s how long an entrance takes. Fast in the middle, soft at the end.  
 
@@ -379,73 +379,73 @@ Every element enters in about 0.5 seconds with a soft landing, one after the oth
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Never a hard cut  
 
 One poster takes you to the next. These are our three favorites:  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.jpeg)
+![Embedded image from page 9](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.jpeg)
+![Embedded image from page 9](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0034.jpeg)
+![Embedded image from page 9](assets/image-0034.jpeg)
 
 The whole poster leaves Everything slides out to one side, and the new poster follows right behind. Good when the sentence simply goes on.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0035.jpeg)
+![Embedded image from page 9](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0036.jpeg)
+![Embedded image from page 9](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0037.jpeg)
+![Embedded image from page 9](assets/image-0037.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0038.jpeg)
+![Embedded image from page 9](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0039.jpeg)
+![Embedded image from page 9](assets/image-0039.jpeg)
 
 Fly through the words The camera pushes into the white letters until white fills the screen. That white becomes the next paper.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0040.jpeg)
+![Embedded image from page 9](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0041.jpeg)
+![Embedded image from page 9](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0042.jpeg)
+![Embedded image from page 9](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0043.jpeg)
+![Embedded image from page 9](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0044.jpeg)
+![Embedded image from page 9](assets/image-0044.jpeg)
 
 The sun swallows everything The circle grows over the poster and turns black. Save this one for the big turn in your text.  
 
 When does the change start?Just before the new sentence. The old poster is still leaving while the first new word is spoken. So there’s never an empty moment.
 
-### الصفحة 10
+### Page 10
 
 #### No song, 24 sounds  
 
 There’s no music in this reel. You hear the voice, and the things on the posters.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 Changes  
 
@@ -485,7 +485,7 @@ List everything that visibly moves: what it is, at which second, what it’s mad
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Now the whole reel  
 
@@ -520,7 +520,7 @@ Say no to the plan if it’s boring.Changing one sentence is quick. Changing nin
 
 ```
 
-### الصفحة 12
+### Page 12
 
 
 ![Play it on ascreen](assets/image-0045.jpeg)
@@ -529,7 +529,7 @@ Say no to the plan if it’s boring.Changing one sentence is quick. Changing nin
 *Play it on ascreen*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0046.webp)
+![Embedded image from page 12](assets/image-0046.webp)
 
 Optional, but it looks great. Our monitor and the room are 3D, built in Blender. A photo of your own desk does the same job.  
 
@@ -547,26 +547,26 @@ Above the screen, from the first to the last frame: “[your text]”. Show me o
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Same edit, next topic  
 
 We made five of these together. New words, new pictures, new color. The idea stayed.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0047.jpeg)
+![Embedded image from page 13](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0048.jpeg)
+![Embedded image from page 13](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0049.jpeg)
+![Embedded image from page 13](assets/image-0049.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0050.jpeg)
+![Embedded image from page 13](assets/image-0050.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0051.jpeg)
+![Embedded image from page 13](assets/image-0051.jpeg)
 
 Plants a leafy bush for a head  
 
@@ -596,7 +596,7 @@ Topic: [chess]. Color: [#6A2FED]. Voice: [chess.wav]. Pictures: [folder].
 
 Calculate all times again from the new voice. Mirror at least three layouts, move the small print and use sounds that fit the topic. Put both reels side by side and show me where they still look too much alike.
 
-### الصفحة 14
+### Page 14
 
 #### Our first version waswrong  
 
@@ -617,13 +617,13 @@ We had cut the voice to fit the pictures, and it paused seven times. Now the pic
 *Things popped up*
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0053.jpeg)
+![Embedded image from page 14](assets/image-0053.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0054.jpeg)
+![Embedded image from page 14](assets/image-0054.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0055.jpeg)
+![Embedded image from page 14](assets/image-0055.jpeg)
 
 On the left, poster 2 was suddenly there, from one frame to the next. On the right, the old one takes the new one with it.  
 
@@ -631,7 +631,7 @@ How to tell Claude
 
 “0:01. The second poster just appears. Let the first one slide out and pull it in. Change only that.”
 
-### الصفحة 15
+### Page 15
 
 
 ![Before youpost it](assets/image-0056.jpeg)
@@ -640,7 +640,7 @@ How to tell Claude
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0057.webp)
+![Embedded image from page 15](assets/image-0057.webp)
 
 Watch it without sound.Do you still understand all of it?  
 

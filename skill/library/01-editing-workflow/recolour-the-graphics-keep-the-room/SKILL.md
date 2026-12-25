@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE — RED ACCENT YOURS — AZURE ACCENT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A finished reel, broken into 15 scenes.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **New sound on every move, a storyboard as the before.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -78,7 +78,7 @@ Here are frames from my reel, every 4 frames, with timestamps. Find every cut an
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -108,7 +108,7 @@ BURST FLASH red → blue
 
 *YOURS*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -142,7 +142,7 @@ Feather the mask so fading letters turn with the rest — no red fringe.
 
 *RECOLOURED*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -176,7 +176,7 @@ He builds out of coloured squares: align the frames first, so the new colour doe
 
 *PIXEL BUILD*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -210,7 +210,7 @@ Fonts and positions stay exactly where they were.
 
 *CLIENT LOGO*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -244,7 +244,7 @@ Voice + effects to −14 LUFS with a limiter. Music goes on in the app.
 
 *TITLE SLAM*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -278,7 +278,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 09 — ORBIT*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -298,7 +298,7 @@ Every move has a sound; the voice is clean, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

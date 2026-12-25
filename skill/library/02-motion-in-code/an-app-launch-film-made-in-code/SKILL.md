@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Halvo doesn’t exist. Its 14-second launch film does: four scenes of UI cards o
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ Halvo doesn’t exist. Its 14-second launch film does: four scenes of UI cards o
 
 04. **No voice: a G-major groove at 112 BPM plus 150 UI sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -113,7 +113,7 @@ Invent a small app and write a 14-second launch film for it. Four scenes, each o
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE MOTION  
 
@@ -151,7 +151,7 @@ Draw each UI card as a flat panel in 3D: a 4x4 perspective matrix with tilt on x
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENES 01 + 02  
 
@@ -187,7 +187,7 @@ The reading bar fills in 24 steps, one soft tick each, and ends on a check: tota
 
 Each line gets a solid sweep that fades to a tint, plus a tick, 0.15 s apart. A check badge pops over the list to close the scene.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 03 + 04  
 
@@ -236,7 +236,7 @@ One tap on By item and the four even shares re-flow into what each person ordere
 
 A ring fills as three friends pay, $132.10 back to you, and the label flips to Settled.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CUTS  
 
@@ -286,7 +286,7 @@ Replace every crossfade between cards with a push (the next card 800 px behind t
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE LOGO  
 
@@ -328,7 +328,7 @@ Draw an app icon for [your app] and show it to me at 48 px and at 512 px. Tell m
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -372,7 +372,7 @@ Build a desk scene in Blender: sage wall, morning sun from the left through a wi
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  OPENING + EDITOR  
 
@@ -417,7 +417,7 @@ The reel opens at 1.4× inside the player, so the first frame is the app, not a 
 
 Viewing-angle falloff, a faint veil, the lamp on the glass and 0.25 % moire. At 1 % the moire showed up as stripes on the light film.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE VERSIONS  
 
@@ -479,7 +479,7 @@ Make 4 more versions of this film. Keep the text, timing and sound. Per version 
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -488,7 +488,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 150 SOUNDS OVER A 112 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -528,7 +528,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 864 FRAMES
 
 ##### Every number on screen checked by hand: 184.20, 132.10 and the four shares.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

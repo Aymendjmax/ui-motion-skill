@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Brand & commercial content / product and brand films
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI clip of a woman, a perfume bottle
 *The ad inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one AI clip of a woman, a perfume bottle
 *THE AD IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One AI clip of a woman on a stool. No shoot, no model.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one AI clip of a woman, a perfume bottle
 
 04. **A golden-hour room with a white PC. A score and 56 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CLIP  
 
@@ -73,7 +73,7 @@ The clip is the one from the founder intro: made in Google Flow, she sits and sm
 *SCENE 1 OF THE AD*
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **NOIR Bottle Notes Night Launch**  
 
@@ -114,7 +114,7 @@ Turn this clip into a 10-second perfume launch ad. Brand NOIR, black glass and c
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE BOTTLE  
 
@@ -160,7 +160,7 @@ In Blender from Python, build a perfume bottle: a bevelled glass block, a dark j
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE LABEL  
 
@@ -202,7 +202,7 @@ Make the bottle's label a picture, not 3D text: draw it with PIL as a white mask
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE BOTTLE  
 
@@ -251,7 +251,7 @@ The close-up: on the floor, 120 frames, a slow push in. The floating one: transp
 
 Past ~25° the foil faces away and goes dark. The turn slows as the end card arrives, so the name stays lit to the last frame.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -287,7 +287,7 @@ Scene 1: the brand name in Bodoni Moda behind her head. Letters rise one by one 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -300,13 +300,13 @@ STEP 06 / 10  ·  THE EDIT
 *THREE NOTES, ONE THREAD EACH*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.webp)
+![Embedded image from page 8](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 01. **Glass cards**
 
@@ -330,7 +330,7 @@ Scene 3: three glass cards on the left (top / heart / base note), each with a go
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE EDIT  
 
@@ -343,7 +343,7 @@ STEP 07 / 10  ·  THE EDIT
 *BEFORE THE MIST*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.webp)
+![Embedded image from page 9](assets/image-0020.webp)
 
 
 ![THE END CARD](assets/image-0021.webp)
@@ -373,7 +373,7 @@ COLOUR black, champagne gold 219, 173, 102, ivory
 
 ENTER out of a blur on a quint ease, exits on smootherstep
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -427,7 +427,7 @@ Blender room from Python: a lime-plaster wall, a light oak desk, my monitor and 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -450,7 +450,7 @@ THE SOUND MAP: 56 SOUNDS AND A SCORE IN 10.2 S
 NOIR Bottle Notes Night Launch  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -468,7 +468,7 @@ NOIR Bottle Notes Night Launch
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -487,10 +487,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0029.webp)
+![Embedded image from page 12](assets/image-0029.webp)
 
 The name on the bottle is clean and lit in every frame.  
 
@@ -504,7 +504,7 @@ The sun stripes stay out of the caption’s way.
 
 The contact sheets caught two things: the R with holes, and the name going dark as the bottle turned. Both were fixed before anyone saw it.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ One smiling clip, two statements, a prompt that finishes the job. This guide wal
 *Reused take*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ One smiling clip, two statements, a prompt that finishes the job. This guide wal
 *DIRECTING BEHIND HER WHERE IT ENDS*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Tessa's take was made for a hiring reel; this edit reuses it as it is.**
 
@@ -50,7 +50,7 @@ One smiling clip, two statements, a prompt that finishes the job. This guide wal
 
 03. **Warm wooden plucks at 92 BPM carry it, with no voice at all.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE CLIP  
 
@@ -65,11 +65,11 @@ Reusing footage costs nothing. This shot of her in an ochre armchair was already
 *STRAIGHT FROM THE OLD PROJECT HER FRAME IN THIS REEL*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 Check the lips before anything else.Silent reels need silent faces. A quick strip of mouth crops across the clip shows whether she speaks.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE MATTE  
 
@@ -82,7 +82,7 @@ STEP 02 / 08  ·  THE MATTE
 *HER CLIP HER MATTE*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 01. **Interpolated frames**
 
@@ -102,7 +102,7 @@ Upscale my clip to 1080 x 1920 at 60 fps with motion interpolation, then make a 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE WORDS  
 
@@ -140,17 +140,17 @@ TYPE Fraunces Black for the big words, Playfair Display Italic above
 
 COLOUR cream #FBF0DA on walnut; honey #E9A93A for accents
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE WORDS  
 
 #### Small details, big difference.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 HER HEAD LINE AND THE WORD BOX MARKS AND A FULL STOP  
 
@@ -162,7 +162,7 @@ Four thin brackets draw open around her, and a small dot runs along the top edge
 
 The underline swoosh is painted on the background layer, so it passes behind her shoulders instead of over them.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE PAGE  
 
@@ -171,7 +171,7 @@ STEP 05 / 08  ·  THE PAGE
 Her shot slides away to the left. In its place: a deep brown page, a two-line answer and a card labelled Claude.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 ONE PROMPT. ONE FINISHED REEL.  
 
@@ -185,7 +185,7 @@ ONE PROMPT. ONE FINISHED REEL.
 
 Cut my raw clip into a clean 10 second reel
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE PAGE  
 
@@ -205,7 +205,7 @@ Once typing ends, the send button dips and a honey-coloured ripple spreads.
 
 Editing ticks up to 100 percent, then a round check pops in next to Done.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE WORDS  
 
@@ -243,7 +243,7 @@ Sparkles drift by the last word while the pill eases up from below.
 
 *OUR PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -254,7 +254,7 @@ Rim clicks, warm plucks and a steady kick, with no claps. Until the page, a filt
 ALL 49 SOUNDS, BY KIND  ·  WARM WOOD KIT, 92 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 push push  
 
@@ -288,7 +288,7 @@ Her face stays clear of every word.
 
 Loudness at −14 LUFS, true peak below −1.5 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

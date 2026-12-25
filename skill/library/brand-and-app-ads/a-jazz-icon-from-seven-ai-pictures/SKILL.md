@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a singer who never existed, an AI voice,
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a singer who never existed, an AI voice,
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Seven pictures of one woman, Vera Solenne, from an AI image model. She never existed.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a singer who never existed, an AI voice,
 
 04. **Our editor on a monitor in a green room built in Blender; a jazz trio written in code.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -61,16 +61,16 @@ STEP 01 / 10  ·  THE CAST
 Every picture comes from one AI image model (Nano Banana in Google Flow). The first is the base; the other six use it as the reference, so it’s the same face in every scene.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0008.webp)
+![Embedded image from page 3](assets/image-0008.webp)
 
 
 ![THE SEVEN PICTURES, AS GENERATED](assets/image-0009.webp)
@@ -79,10 +79,10 @@ Every picture comes from one AI image model (Nano Banana in Google Flow). The fi
 *THE SEVEN PICTURES, AS GENERATED*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0010.webp)
+![Embedded image from page 3](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0011.webp)
+![Embedded image from page 3](assets/image-0011.webp)
 
 
 #### PROMPT — THE BASE PICTURE
@@ -96,7 +96,7 @@ Every other prompt starts the same: use the first image in this project as the c
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CAST  
 
@@ -142,7 +142,7 @@ Cut her out of each picture: upscale first, then a matting model plus a key agai
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -153,7 +153,7 @@ The narration is our own AI voice, not the reference’s. Five lines, three take
 THE WORD CLOCK: 37 WORDS, EACH START MEASURED TO 10 MS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **Portrait Shoulder Band Gown Frame Cover**  
 
@@ -197,7 +197,7 @@ Voice these five lines with Chatterbox, 3 takes each. Score every take with Whis
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -254,29 +254,29 @@ TYPE Playfair Display for the lead-in, Satoshi Black for key words, Fraunces ita
 
 PHOTOS warm black and white; only the green gown keeps its colour
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
 #### Words when they’re spoken.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0019.webp)
+![Embedded image from page 7](assets/image-0019.webp)
 
 +0.03 s  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0020.webp)
+![Embedded image from page 7](assets/image-0020.webp)
 
 +0.09 s  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0021.webp)
+![Embedded image from page 7](assets/image-0021.webp)
 
 +0.16 s  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0022.webp)
+![Embedded image from page 7](assets/image-0022.webp)
 
 +0.40 s  
 
@@ -287,7 +287,7 @@ STEP 05 / 10  ·  THE EDIT
 *“STATEMENT” FROM ITS FIRST FRAME*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0024.webp)
+![Embedded image from page 7](assets/image-0024.webp)
 
 
 ![“CHARTS”, TYPED IN A SELECTION BOX](assets/image-0025.webp)
@@ -296,7 +296,7 @@ STEP 05 / 10  ·  THE EDIT
 *“CHARTS”, TYPED IN A SELECTION BOX*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0026.webp)
+![Embedded image from page 7](assets/image-0026.webp)
 
 01. **On the word, not before**
 
@@ -306,7 +306,7 @@ Each word starts 0.04 s before it is heard and takes 0.34 s: it grows from 82 % 
 
 “charts” arrives letter by letter, 42 ms apart, in an emerald box with handles and a caret, like a title being edited.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -358,7 +358,7 @@ Both scenes are drawn once and slid. The blur length is how far the picture trav
 
 The first whips averaged sharp copies. On letters that reads as a stutter of ghosts. One directional blur fixed it.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -412,7 +412,7 @@ In Blender from Python: [wall, desk, monitor, a practical lamp]. A phone-height 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
@@ -442,7 +442,7 @@ Claude’s chat with the prompt, a grid of the real scene thumbnails, the voice 
 
 Dimmer toward the edge, a lifted black, the lamp’s warm glow on the left edge, faint moiré, a glass sheen, then a slow push-in on top.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -463,7 +463,7 @@ Whooshes on each move, keys for “charts”, a shutter, paper for the prints. T
 THE SOUND MAP: A TRIO + 23 EFFECTS IN 14.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 band stops trio  
 
@@ -491,7 +491,7 @@ effects
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -510,10 +510,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0042.webp)
+![Embedded image from page 12](assets/image-0042.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0043.webp)
+![Embedded image from page 12](assets/image-0043.webp)
 
 Every transition looked at frame by frame: streaks, never ghosts.  
 
@@ -526,7 +526,7 @@ Whisper on the final mix gives back the script; only the made-up name comes out 
 THE WORD CHECK: 37 WORDS, THE CLOSEST “SHE” AT +7.7 DB  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 +40  
 
@@ -540,7 +540,7 @@ She Solenne
 
 The first render had a blank page under the falling cover and an empty first frame. Both fixed: the cover now drops over the last scene.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

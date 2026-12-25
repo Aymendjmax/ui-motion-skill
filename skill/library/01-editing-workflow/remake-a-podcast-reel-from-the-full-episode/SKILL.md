@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The full 4K episode, found by searching its captions.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Our colours, fonts, B-roll and sound.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -78,7 +78,7 @@ Write a Python script: for every YouTube ID in ids.txt, download the auto-captio
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -109,7 +109,7 @@ B-roll — bedtime 10 PM, final meal 6 PM
 23.6–31.3 S
 Bryan, one slow push-in to the end
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -120,13 +120,13 @@ Bryan, one slow push-in to the end
 Trace each scene’s frame in pencil, add arrows for what moves, a marker on the keyword and two notes for camera and sound. Thenplay the sketches at the real timings— an animatic. If it works as a sketch, it will work as an edit.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -138,7 +138,7 @@ Turn this scene list into storyboard panels. For each scene: what’s on screen,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -163,9 +163,9 @@ B-ROLL new stock — sleep, a candlelit dinner, a phone in the dark
 *THEIRS OURS*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -184,18 +184,18 @@ Every face shot uses the reel’s crop of the 4K frame, measured shot by shot.
 On “timing of food” and “be with yourself” the shot freezes into a polaroid.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -221,7 +221,7 @@ Add a licensed track in the app when you post.
 
 1080×1920, the episode’s 25 fps, about −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -243,7 +243,7 @@ Every word readable on a phone.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -21,7 +21,7 @@ Etheron Studio  ·  Claude guide
 A 12-second voiceover about cooking. Every line gets one picture that shows it, in marigold, cream and black.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
 ![8 prompts](assets/image-0002.webp)
@@ -33,7 +33,7 @@ A 12-second voiceover about cooking. Every line gets one picture that shows it, 
 
 1 final check
 
-### الصفحة 2
+### Page 2
 
 #### Nine lines, nine pictures  
 
@@ -95,15 +95,15 @@ The voice says 39 words in 12.6 seconds. Each new line brings its own poster, an
 
 The shortest poster lasts 0.85 seconds, the last one 2.7.Most stay about 1.2 seconds: long enough to read the line, short enough to want the next.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0012.jpeg)
+![Embedded image from page 3](assets/image-0012.jpeg)
 
 #### What goes in the pot  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.webp)
+![Embedded image from page 3](assets/image-0013.webp)
 
 1. **A short script**
 
@@ -129,7 +129,7 @@ Things from the topic: for cooking, a stove, a pot, a knife.
 
 It works in a folder on your computer, draws the posters and puts it all together.
 
-### الصفحة 4
+### Page 4
 
 #### Write lines you canshow  
 
@@ -173,7 +173,7 @@ Four parts, 35 to 45 words in total. 1: take the belief away. 2: say what counts
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The voice sets thetiming  
 
@@ -208,42 +208,42 @@ Show me the list of words and every place where you changed a pause.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Show the line, not the topic  
 
 A plate of food on every poster would be boring. Each picture shows what its line says. Five of ours:  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.jpeg)
+![Embedded image from page 6](assets/image-0014.jpeg)
 
 “cooking well at home”  
 
 A cook at a small home table, with agarlic bulb for a head. Home cooking, said in one picture.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0015.jpeg)
+![Embedded image from page 6](assets/image-0015.jpeg)
 
 “isn’t about the recipe”  
 
 An open recipe book, and the wordRECIPEhuge at the bottom. The thing the line says no to is the biggest thing.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0016.jpeg)
+![Embedded image from page 6](assets/image-0016.jpeg)
 
 “at every single step”  
 
 A tiny chef tasting from a spoon, standing ona tall block. A step you can see.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0017.jpeg)
+![Embedded image from page 6](assets/image-0017.jpeg)
 
 “or in grandma’s kitchen”  
 
 Agrandma bearin a knitted shawl, stirring a pot. Warm, a bit funny, hard to forget.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0018.jpeg)
+![Embedded image from page 6](assets/image-0018.jpeg)
 
 “of great cooks”  
 
@@ -261,14 +261,14 @@ For each line, suggest one picture that shows what the line says, not just the t
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Pictures you cancut out  
 
 Ask for a flat green background. Claude removes it, and you get a clean shape to put on any poster.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0019.jpeg)
+![Embedded image from page 7](assets/image-0019.jpeg)
 
 
 ![made cut out on the poster](assets/image-0020.webp)
@@ -277,7 +277,7 @@ Ask for a flat green background. Claude removes it, and you get a clean shape to
 *made cut out on the poster*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0021.jpeg)
+![Embedded image from page 7](assets/image-0021.jpeg)
 
 Make most photos black and white.Then the warm color only lives in the shapes, and every poster matches.  
 
@@ -295,7 +295,7 @@ Vertical 9:16. The background is perfectly flat, evenly lit pure green (#00FF00)
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Marigold, creamand black  
 
@@ -314,7 +314,7 @@ Light and dark, poster by poster
 1 2 3 4 5 6 7 8 9  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.jpeg)
+![Embedded image from page 8](assets/image-0022.jpeg)
 
 The sun  
 
@@ -344,29 +344,29 @@ Four colors only: paper, ink, one warm loud color and a deep version of it. Give
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Nothing just appears  
 
 Each thing has its own way in, one shortly after the other. This is the first second:  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.jpeg)
+![Embedded image from page 9](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.jpeg)
+![Embedded image from page 9](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.jpeg)
+![Embedded image from page 9](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 0.0 s
 0.1 s
@@ -403,73 +403,73 @@ Start close on the picture and pull back. Every other element enters in about 0.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Never a hard cut  
 
 One poster hands over to the next. Three of the changes in this reel:  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0029.jpeg)
+![Embedded image from page 10](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.jpeg)
+![Embedded image from page 10](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0031.jpeg)
+![Embedded image from page 10](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0032.jpeg)
+![Embedded image from page 10](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0033.jpeg)
+![Embedded image from page 10](assets/image-0033.jpeg)
 
 The big word carries you RECIPE rises from the bottom of poster 2, fills the frame and leaves a black page behind. The next line is already waiting.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0034.jpeg)
+![Embedded image from page 10](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0035.jpeg)
+![Embedded image from page 10](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.jpeg)
+![Embedded image from page 10](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0037.jpeg)
+![Embedded image from page 10](assets/image-0037.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.jpeg)
+![Embedded image from page 10](assets/image-0038.jpeg)
 
 The sun comes first A marigold circle slides in over the chef. The market man rises into it a moment later.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0041.jpeg)
+![Embedded image from page 10](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0042.jpeg)
+![Embedded image from page 10](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0043.jpeg)
+![Embedded image from page 10](assets/image-0043.jpeg)
 
 The color floods The sun grows until the whole frame is marigold, then it fades to black and the flames come in.  
 
 When does a change start?Just before the new line. The old poster is still leaving while the first new word is spoken, so there’s never an empty moment.
 
-### الصفحة 11
+### Page 11
 
 #### Sounds fromthe kitchen  
 
 No song. You hear the voice, 24 short sounds, and most of them come from a kitchen.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 Changes  
 
@@ -509,7 +509,7 @@ List everything that visibly moves: what it is, at which second, what it’s mad
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Now the whole reel  
 
@@ -544,7 +544,7 @@ Say no to the plan if it’s boring.Changing one line is quick. Changing nine fi
 
 ```
 
-### الصفحة 13
+### Page 13
 
 
 ![A room as warm asthe reel](assets/image-0044.jpeg)
@@ -553,7 +553,7 @@ Say no to the plan if it’s boring.Changing one line is quick. Changing nine fi
 *A room as warm asthe reel*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0045.webp)
+![Embedded image from page 13](assets/image-0045.webp)
 
 The finished reel plays on a monitor in a small 3D room: an orange brick wall, low warm light, a wooden pepper mill and a bowl of citrus next to the screen. The room takes its colors from the posters, so it never fights them.  
 
@@ -565,7 +565,7 @@ Build a small 3D room around a monitor for my finished reel [reel.mp4]. Theme: [
 
 Camera straight on, level with the middle of the screen, so the video is not stretched. Put my reel on the screen and render it at 60 frames per second. Show me three stills first.
 
-### الصفحة 14
+### Page 14
 
 
 ![Before youserve it](assets/image-0046.jpeg)
@@ -574,7 +574,7 @@ Camera straight on, level with the middle of the screen, so the video is not str
 *Before youserve it*
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0013.webp)
+![Embedded image from page 14](assets/image-0013.webp)
 
 Watch it without sound.Does every picture still say its line?  
 

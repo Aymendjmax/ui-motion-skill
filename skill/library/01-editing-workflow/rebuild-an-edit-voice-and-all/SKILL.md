@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE YOURS — YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The same 9 scenes — every word on the same frame.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A clean voice and 25 quiet sound effects.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 09**  
 
@@ -94,7 +94,7 @@ Here is a video. Compare every frame with the one before and list the frames tha
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 09**  
 
@@ -144,7 +144,7 @@ Here are frames from a reel, every 3 frames, with timestamps. Find every cut. Fo
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 09**  
 
@@ -190,7 +190,7 @@ Upscale the raw with AI and fill under the mask. Where the raw is cut off, take 
 
 *CLEAN TAKE*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 09**  
 
@@ -220,7 +220,7 @@ PHOTOS real stock portraits and before/after photos, not cartoons
 
 *YOURS*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 09**  
 
@@ -254,7 +254,7 @@ Violet, blue and pink light sweeps through, with one arc — it carries the cut.
 
 *FIVE ICONS*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 09**  
 
@@ -288,7 +288,7 @@ Here is a voice split from a video. Make spectrograms above 1 kHz, one second ea
 
 ```
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 09**  
 
@@ -305,7 +305,7 @@ Whooshes about 15 dB under the voice, details 20–27. No music. One master at �
 THE SOUND MAP — 25 EFFECTS IN 21 SECONDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **WHOOSH**  
 
@@ -329,7 +329,7 @@ Here is my edit's cut list with timestamps. Suggest one sound for each big visua
 
 ```
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 09**  
 
@@ -363,7 +363,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 08 — YOUR NICHE*
 
-### الصفحة 11
+### Page 11
 
 **STEP 09 / 09**  
 
@@ -383,7 +383,7 @@ Effects in the background, none on a word. −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

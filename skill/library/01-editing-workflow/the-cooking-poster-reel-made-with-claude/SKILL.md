@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 13-second reel in a Claude window: nine posters, one narrator, paprika and cream, and a kitchen sound on every move. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 13-second reel in a Claude window: nine posters, one narrator, paprika and cre
 
 **04.782 frames at 60 fps, 15 kitchen sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW  
 
@@ -122,7 +122,7 @@ Pick the one whose edges key cleanly; hair, steam and spoons are the hard part.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -190,7 +190,7 @@ Write my new lines on [topic], one per line of the edit, each about as long when
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  LOOK  
 
@@ -260,7 +260,7 @@ Recolour the room to a cool slate blue: keep each pixel’s brightness, swap its
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  POSTERS  
 
@@ -318,7 +318,7 @@ Put each photo where the layout needs its subject, cut out on green. Rewrite eve
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  VOICE  
 
@@ -362,7 +362,7 @@ Cut my takes only between words, at the quietest 20 ms of each pause. Keep every
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SYNC  
 
@@ -418,7 +418,7 @@ Convert both takes onto the first take’s voice, keeping every word’s timing.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  REVIEW  
 
@@ -427,10 +427,10 @@ STEP 07 / 10  ·  REVIEW
 The first version’s review: the plate scene still read like a night sky. The plate was food, but a moon, a sun badge and a white disc came with the layout. In the second version each one became something from a kitchen.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0018.jpeg)
+![Embedded image from page 9](assets/image-0018.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.jpeg)
+![Embedded image from page 9](assets/image-0019.jpeg)
 
 
 ![FIRST VERSION: MOON, SUN, WHITE DISC](assets/image-0020.jpeg)
@@ -470,7 +470,7 @@ disc’s.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  MATTE  
 
@@ -516,7 +516,7 @@ Give the portrait a person matte (run the matting model on the still a few times
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -527,7 +527,7 @@ STEP 09 / 10  ·  SOUND
 15. **KITCHEN** SOUNDS, ONLY THE ORDER BELL TWICE
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **cook recipe plate chef the pass street cart flame taster**  
 
@@ -579,7 +579,7 @@ Give every move its own sound from one kitchen family: a pan set down on the coo
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -630,7 +630,7 @@ true peak −1.7 dB
 
 ##### No photo edges in the black, no hidden layers.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

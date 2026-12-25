@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -21,7 +21,7 @@ Etheron Studio  ·  Claude guide
 A 12-second voiceover, nine moving posters in violet, played on a screen in a room of the same violet.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
 ![7 prompts](assets/image-0002.webp)
@@ -33,7 +33,7 @@ A 12-second voiceover, nine moving posters in violet, played on a screen in a ro
 
 1 final check
 
-### الصفحة 2
+### Page 2
 
 #### One voice, nine posters  
 
@@ -77,15 +77,15 @@ A voice says 39 words in 12 seconds. With every new thought the picture becomes 
 
 The shortest poster lasts 0.8 seconds, the longest 2.5.Each one stays just long enough to read its line, then the next thought takes over.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0009.jpeg)
+![Embedded image from page 3](assets/image-0009.jpeg)
 
 #### Before you start  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0010.webp)
+![Embedded image from page 3](assets/image-0010.webp)
 
 1. **A short script**
 
@@ -111,7 +111,7 @@ Taps, knocks, whooshes, wood. Only ones you’re allowed to use.
 
 It works in a folder on your computer, draws the posters and puts it all together.
 
-### الصفحة 4
+### Page 4
 
 #### Write lines you cansee  
 
@@ -155,7 +155,7 @@ Four sentences, 35 to 45 words in total. 1: take the belief away. 2: say what co
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The voice sets thetiming  
 
@@ -190,7 +190,7 @@ Show me the list of words and every place where you changed a pause.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### One violeteverywhere  
 
@@ -236,17 +236,17 @@ Four colors only: paper, ink, one loud color and a deep version of it. Give me h
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Pictures you cancut out  
 
 Ask for a flat green background. Claude removes it, and you get a clean shape to put on any poster.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.jpeg)
+![Embedded image from page 7](assets/image-0012.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
 ![made cut out on the poster](assets/image-0014.jpeg)
@@ -270,29 +270,29 @@ Vertical 9:16. The background is perfectly flat, evenly lit pure green (#00FF00)
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Nothing just appears  
 
 Each thing has its own way in, one shortly after the other. This is the first second:  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.jpeg)
+![Embedded image from page 8](assets/image-0015.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.jpeg)
+![Embedded image from page 8](assets/image-0016.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.jpeg)
+![Embedded image from page 8](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.jpeg)
+![Embedded image from page 8](assets/image-0018.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.jpeg)
+![Embedded image from page 8](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.jpeg)
+![Embedded image from page 8](assets/image-0020.jpeg)
 
 0.0 s
 0.1 s
@@ -329,73 +329,73 @@ Every element enters in about 0.5 seconds with a soft landing, one after the oth
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Never a hard cut  
 
 One poster hands over to the next. Three of the changes in this reel:  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0021.jpeg)
+![Embedded image from page 9](assets/image-0021.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0022.jpeg)
+![Embedded image from page 9](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.jpeg)
+![Embedded image from page 9](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.jpeg)
+![Embedded image from page 9](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.jpeg)
+![Embedded image from page 9](assets/image-0025.jpeg)
 
 The next word arrives first The big word of poster 2 sweeps across poster 1 before its picture is there. You read ahead, like the voice.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 The page lifts The whole poster slides up and away, and a black page comes in from below. Good when the sentence turns.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.jpeg)
+![Embedded image from page 9](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.jpeg)
+![Embedded image from page 9](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0034.jpeg)
+![Embedded image from page 9](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0035.jpeg)
+![Embedded image from page 9](assets/image-0035.jpeg)
 
 The sun stays The violet circle stays where it is while the picture under it changes. The eye has a place to hold on to.  
 
 When does a change start?Just before the new sentence. The old poster is still leaving while the first new word is spoken, so there’s never an empty moment.
 
-### الصفحة 10
+### Page 10
 
 #### No song, 25 sounds  
 
 There’s no music. You hear the voice, and the things on the posters.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 Changes  
 
@@ -435,7 +435,7 @@ List everything that visibly moves: what it is, at which second, what it’s mad
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Now the whole reel  
 
@@ -470,7 +470,7 @@ Say no to the plan if it’s boring.Changing one sentence is quick. Changing nin
 
 ```
 
-### الصفحة 12
+### Page 12
 
 
 ![A room in thesame violet](assets/image-0036.jpeg)
@@ -479,7 +479,7 @@ Say no to the plan if it’s boring.Changing one sentence is quick. Changing nin
 *A room in thesame violet*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0037.webp)
+![Embedded image from page 12](assets/image-0037.webp)
 
 The finished reel plays on a monitor in a small 3D room built in Blender: plum curtains, a dark desk and one lavender chess piece next to the screen. The room takes its colors from the posters, so it never fights them.  
 
@@ -491,7 +491,7 @@ In my room scene[room.py], replace the[chess piece]on the desk with[a queen: a c
 
 Then compare old and new frame by frame. Only the piece may change. Show me both side by side.
 
-### الصفحة 13
+### Page 13
 
 
 ![Before youpost it](assets/image-0038.jpeg)
@@ -500,7 +500,7 @@ Then compare old and new frame by frame. Only the piece may change. Show me both
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0010.webp)
+![Embedded image from page 13](assets/image-0010.webp)
 
 Watch it without sound.Do you still understand all of it?  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a new host from one picture, two talking
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a new host from one picture, two talking
 
 04. **The raw clip plays in the Source panel the whole time. 77 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE LOOK  
 
@@ -91,7 +91,7 @@ Photorealistic vertical 9:16 frame from a cinematic studio talk video, late afte
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE CLIPS  
 
@@ -102,7 +102,7 @@ Flow credits ran low, so only two 8-second clips: the opening and the close. Bef
 THE LIP CHECK (CLIP 1): LIPS OPEN WHERE THE VOICE IS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 lip gap (MediaPipe)
 voice energy
@@ -128,7 +128,7 @@ Create one video with Veo 3.1 Lite, 9:16, 8 seconds, with sound, using the uploa
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE HOOK  
 
@@ -173,7 +173,7 @@ pull-out, motion blur
 
 No cut during the pull-out: her framing eases out with the camera, so the first second reads as one shot.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE CUT-OUT  
 
@@ -209,7 +209,7 @@ The person matte drops the green armchair, so the word would cross the chair. SA
 
 Big words sit at y 290–330 of 1280, above her head; captions sit higher, at 172.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE RAW LOOK  
 
@@ -251,7 +251,7 @@ The same function makes the homemade frame, the raw walkthrough in the phone, th
 
 Six home photos from three Nano Banana prompts (villa, living room, kitchen). The cinematic look is a touch warmer, +7 % contrast and a slow push.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  VOICE-OVER 1  
 
@@ -287,7 +287,7 @@ On “turns” a diagonal brass light crosses the phone and leaves the cinematic
 
 “cinematic” closes letterbox bars with the words in the top bar, “tours” whips to the villa, and on “stop” a fast feed brakes dead on it. Captions move into the bottom bar.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  VOICE-OVER 2  
 
@@ -320,7 +320,7 @@ STEP 07 / 11  ·  VOICE-OVER 2
 THE FOUR BEATS (7.2 S): EACH LABEL LANDS ON ITS WORD  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 01 slide 02 waveform 03 pin + card 04 chapters  
 
@@ -334,7 +334,7 @@ smooth transitions real design motion and every
 
 No subtitles here: a number and two words in the lower third, timed to the word.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  TRANSITIONS  
 
@@ -367,7 +367,7 @@ STEP 08 / 11  ·  TRANSITIONS
 **WHERE THE TRANSITIONS SIT**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-03.webp)
+![Vector figure from page 10](assets/diagram-page-010-03.webp)
 
 c1 v1 v2 c2  
 
@@ -399,7 +399,7 @@ Glitch out of the phone clip, a warm light leak into the beats, a film burn back
 
 Talking runs 4–5 % faster; 0.14 s between the lines.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE CLOSE  
 
@@ -435,7 +435,7 @@ CLAUDE appears letter by letter, the send button bounces on “send”, a DM bub
 
 Before the first letter the text is empty, and the shaping library crashed on it at 82 % of the render. Empty text now draws nothing.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE EDITOR  
 
@@ -448,7 +448,7 @@ STEP 10 / 11  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0032.webp)
+![Embedded image from page 12](assets/image-0032.webp)
 
 01. **Raw vs edit, one screen**
 
@@ -462,7 +462,7 @@ Just above the monitor: “Comment CLAUDE for the full guide”, white with two 
 
 A Blender room: limestone wall, low golden sun through the window panes, light oak. A model house on the desk read as a dark wedge at the edge of the frame, so it went.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -471,7 +471,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 77 SOUNDS AND A 96 BPM BED IN G MAJOR, 24.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-04.webp)
+![Vector figure from page 13](assets/diagram-page-013-04.webp)
 
 **GLITCH**  
 
@@ -507,7 +507,7 @@ Every word stays at least 8 dB above the music and effects; no bubble pops.
 
 1468 frames at 60 fps, −14 LUFS, true peak −1.2 dBTP; frame jumps only on the planned transitions; every face here has closed lips.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

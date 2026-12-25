@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a podcast guest who was never filmed, a 
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a podcast guest who was never filmed, a 
 
 04. **A daylight room, a camera that drifts and then pushes into the player. 44 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CAST  
 
@@ -93,7 +93,7 @@ One face, two framings.The wide shot is made with the close-up as its only refer
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE TAKES  
 
@@ -126,7 +126,7 @@ The slim French-Moroccan woman with the sleek low dark bun and small gold hoop e
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE TAKES  
 
@@ -180,7 +180,7 @@ Vertical slow-motion close-up of cold, clear still water being poured from a gla
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE EDIT  
 
@@ -216,7 +216,7 @@ Every word has a time from speech-to-text, so each caption appears 0.1 s before 
 
 “Leila Haddad, habit coach” slides in on the right, because the mic fills the lower left.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE EDIT  
 
@@ -243,7 +243,7 @@ STEP 05 / 11  ·  THE EDIT
 THE EDIT CLAUDE MAKES: 4 SCENES, 14.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 **her: MISTAKE · MORNINGS phone · PHONE clock / wide · 10 MINUTES light · water · phone / close**  
 
@@ -263,14 +263,14 @@ From “those first ten minutes” on, the page splits into two rounded cards on
 
 On “light”, “water” and “messages” the top card pushes to the next clip and a numbered pill pops in. Every push is 0.5 s with motion blur.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE SCREEN  
 
 #### The editor, drawn in code.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 01. **Chat on the left**
 
@@ -294,7 +294,7 @@ Draw an editor at 3440 x 1440 around my edit: Claude chat with steps, a preview 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE SCREEN  
 
@@ -341,7 +341,7 @@ The player always shows only what exists so far. Here is the same moment of the 
 THE REEL'S CLOCK: 24.8 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 prompt  
 
@@ -364,7 +364,7 @@ The edit is one function with a stage number: 1 is the raw take, flat and grey; 
 
 While Claude works, the playhead jumps to the part each step just changed, then flies home before play.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE ROOM  
 
@@ -400,7 +400,7 @@ A warm spot light shines through a board of thin slats outside the window, so so
 
 The camera only turns left and right. Tilting it would have made the screen narrower at the top.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE CAMERA  
 
@@ -447,7 +447,7 @@ The camera drifts from the chat to the inspector while the steps run, then pulls
 
 The push into the player takes 1.4 s with motion blur. Play starts at 9.4 s, after the camera has stopped, so nothing moves under her first words.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -458,7 +458,7 @@ Soft keys in D major at 100 BPM. The music starts muffled while the prompt types
 THE SOUND MAP: 44 SOUNDS ON A 100 BPM BED, 24.8 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **MIX**  
 
@@ -490,7 +490,7 @@ A soft keyboard roll for the prompt, a click on send, a tick when a step starts 
 
 The music drops by 70 % while she talks and the edit’s own whooshes stay quiet. Loudness is measured after the limiter, until −14 LUFS.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -528,7 +528,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

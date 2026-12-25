@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -21,16 +21,16 @@ vector_figure_crops: 2
 ##### with Claude  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 Every sentence gets its own page: a small line, one big word, one picture. Nothing was filmed.  
 
 **11 prompts 2 reels, 1 method 2 mistakes**
 
-### الصفحة 2
+### Page 2
 
 #### One sentence, one page  
 
@@ -94,15 +94,15 @@ A voice tells a short true story. Every sentence gets its own page, and the page
 
 But only one part of each sentence is big, so the eye knows where to go first.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0012.jpeg)
+![Embedded image from page 3](assets/image-0012.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.webp)
+![Embedded image from page 3](assets/image-0013.webp)
 
 1. **A true story**
 
@@ -128,7 +128,7 @@ Only ones you have the rights to.
 
 It writes the Python that draws every page, and puts everything together.
 
-### الصفحة 4
+### Page 4
 
 #### A story that fits onone page  
 
@@ -160,14 +160,14 @@ For the one I choose, write seven sentences: who and what happened, one surprisi
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The voice sets the time  
 
 Finish the voice first. Every word gets a time, and every page follows those times.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **1 2 3 4 5 6 7 8 9**  
 
@@ -197,7 +197,7 @@ Then split the story into pages, one per sentence or half sentence. For each pag
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Anatomy ofa page  
 
@@ -259,7 +259,7 @@ Background: [pale aqua with soft water light]. On it a[cream]sheet with round co
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Words arrive as they’re spoken  
 
@@ -323,29 +323,29 @@ Small line: every word fades in and rises 10 px in 0.5 seconds, starting exactly
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### One picture per sentence  
 
 Make them all on the same plain background, with the same light. Then they cut out cleanly and fit together.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.jpeg)
+![Embedded image from page 8](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0023.jpeg)
+![Embedded image from page 8](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0024.jpeg)
+![Embedded image from page 8](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0025.jpeg)
+![Embedded image from page 8](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0026.jpeg)
+![Embedded image from page 8](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0027.jpeg)
+![Embedded image from page 8](assets/image-0027.jpeg)
 
 Plain background, one colour.Everything we wanted to cut out got the same pale grey-blue behind it.  
 
@@ -363,7 +363,7 @@ Sharp product photograph of[one old drainpipe with a 90 degree bend, worn deep-t
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Let itbreak out  
 
@@ -409,48 +409,48 @@ On page 1 he sits low on the sheet. At[1.9]s, exactly on “[broke]”, his arms
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Turn thepage  
 
 Every new page arrives in its own way, and something from the old page leads into the new one.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0032.jpeg)
+![Embedded image from page 10](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0033.jpeg)
+![Embedded image from page 10](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0034.jpeg)
+![Embedded image from page 10](assets/image-0034.jpeg)
 
 Into the pipe We fly into the black mouth of the pipe. It turns into a round window, and behind it is the building at night.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0035.jpeg)
+![Embedded image from page 10](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.jpeg)
+![Embedded image from page 10](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0037.jpeg)
+![Embedded image from page 10](assets/image-0037.jpeg)
 
 Through the glass From the glowing tank we fall into the water, and the water becomes the tank with the loose lid.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.jpeg)
+![Embedded image from page 10](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 A burst In the Wall Street reel the page explodes into streaks of light, and a new page with flickering pictures lands.  
 
 Smooth or in steps?The octopus moves at 60 pictures a second. The Wall Street reel shows only 18 new pictures a second inside a 30 fps video, so it feels like paper moved by hand. Pick one and keep it.
 
-### الصفحة 11
+### Page 11
 
 #### Close andwide, at once  
 
@@ -463,7 +463,7 @@ For one strong sentence, split the page into two strips: on top a close-up, belo
 *“the devourer of dreams” “the master of escape”*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0042.jpeg)
+![Embedded image from page 11](assets/image-0042.jpeg)
 
 Top: the detail.Eyes, very close, cut wide and flat.  
 
@@ -483,17 +483,17 @@ The strips slide in from the sides, 0.15 seconds apart. At[14.4]s they slide apa
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### End onone word  
 
 The page empties, and only the last word stays. It needs no picture.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0043.jpeg)
+![Embedded image from page 12](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0044.jpeg)
+![Embedded image from page 12](assets/image-0044.jpeg)
 
 Stop the music there.In our song the beat stops by itself. We placed the song so that this moment falls exactly on “Gone.”  
 
@@ -513,7 +513,7 @@ Show me four stills: page leaving, word arriving, word sharp, last frame.
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### One song, 30 sounds  
 
@@ -522,7 +522,7 @@ Under the voice runs one calm song. Every other sound belongs to something you s
 **the beat stops bigger dot, louder sound**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **Little things**  
 
@@ -552,7 +552,7 @@ Find the spot where the beat of the song stops, and place the song so that it fa
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Now all of it  
 
@@ -580,26 +580,26 @@ Render a small version first and check it frame by frame before you show it to m
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Page 16 shows what we had to fix.
 
-### الصفحة 15
+### Page 15
 
 #### Same edit, new world  
 
 We made it twice. The steps are the same, the look isn’t.  
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0045.jpeg)
+![Embedded image from page 15](assets/image-0045.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0046.jpeg)
+![Embedded image from page 15](assets/image-0046.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0047.jpeg)
+![Embedded image from page 15](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0048.jpeg)
+![Embedded image from page 15](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0049.jpeg)
+![Embedded image from page 15](assets/image-0049.jpeg)
 
 
 ![Wall Street Octopus](assets/image-0050.jpeg)
@@ -608,10 +608,10 @@ We made it twice. The steps are the same, the look isn’t.
 *Wall Street Octopus*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0051.jpeg)
+![Embedded image from page 15](assets/image-0051.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0052.jpeg)
+![Embedded image from page 15](assets/image-0052.jpeg)
 
 **Paper grey, printed dots cream, water light**  
 
@@ -633,7 +633,7 @@ Topic: [Inky, the octopus who escaped]. Voice: [new voice.wav]. Colours: [cream,
 
 Change the paper, the fonts, how the big word arrives, how the pages turn and where the sounds are. Calculate all times again from the new voice. Then put both reels side by side and tell me where they still look too much alike.
 
-### الصفحة 16
+### Page 16
 
 #### Two things we gotwrong  
 
@@ -652,12 +652,12 @@ Change the paper, the fonts, how the big word arrives, how the pages turn and wh
 *after*
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0055.jpeg)
+![Embedded image from page 16](assets/image-0055.jpeg)
 
 **before**  
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0056.jpeg)
+![Embedded image from page 16](assets/image-0056.jpeg)
 
 **after**  
 
@@ -679,7 +679,7 @@ That’s how far the voice stood above music and effects on “evening”. We di
 
 The time, what’s wrong, what it should be.You don’t need more than that.
 
-### الصفحة 17
+### Page 17
 
 
 ![Before youpost it](assets/image-0057.jpeg)
@@ -688,7 +688,7 @@ The time, what’s wrong, what it should be.You don’t need more than that.
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0058.webp)
+![Embedded image from page 17](assets/image-0058.webp)
 
 Read along.Does every word appear exactly when you hear it?  
 

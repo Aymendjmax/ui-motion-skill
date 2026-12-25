@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Her talking head, pulled out of the posted reel.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A picture or a graphic on every line.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -69,7 +69,7 @@ No raw file? If the camera never moves, the reelisthe raw. Find the frames where
 *POSTED REEL CAPTION REMOVED*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -81,7 +81,7 @@ Write a Python script: this reel is one locked-off camera with captions on the w
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -109,7 +109,7 @@ DELETED a Recently Deleted page, counter to 347
 
 STAGE a speaker on stage, a gold line behind her
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -120,13 +120,13 @@ STAGE a speaker on stage, a gold line behind her
 Trace each scene in pencil: arrows for every move, a marker on the keyword, two notes for what happens. Thenplay the sketches at the real timingswith her voice — an animatic. If the story reads as a sketch, it will read as an edit.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -138,7 +138,7 @@ Turn this scene list into storyboard panels. For each scene: what’s on screen,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -161,15 +161,15 @@ Lilac, then hot pink — three frames — and a deep boom louder than her voice.
 A monitor on a pink desk: the note types itself in sync with her words.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -192,18 +192,18 @@ On “copying”, two copies slide in beside her, a beat behind.
 Matte the whole body; the gold line passes behind it, never over it.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0015.webp)
+![Embedded image from page 7](assets/image-0015.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -229,7 +229,7 @@ Tails under 0.3 s, no beds under the voice — they read as noise.
 
 Add a licensed track in the app. Export 1080×1920, 30 fps, −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -251,7 +251,7 @@ Under 30 s, ends on the strongest word.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

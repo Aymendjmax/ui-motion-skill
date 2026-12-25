@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built: a talking head with motion grap
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the before/after you just watched was built: a talking head with motion grap
 *BEFORE: THE STORYBOARD AFTER: THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The original talk, found by one sentence, sharpened from 1080p.**
 
@@ -52,7 +52,7 @@ How the before/after you just watched was built: a talking head with motion grap
 
 **04.146 sounds, the bright ones only in his short pauses.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -80,7 +80,7 @@ Transcribe this reel. Find the full talk it comes from: search the speaker’s c
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE SOURCE  
 
@@ -112,7 +112,7 @@ Fine grain in the render keeps skin from reading as painted.
 
 Match the colour with one tone curve and a gain per channel. A curve per channel tinted his white trousers pink.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE MOTION  
 
@@ -152,14 +152,14 @@ Match every frame of the edit to the source. Write the camera per frame: flip, s
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
 #### Read the type.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 THREE STYLES, ONE COLOUR  
 
@@ -181,7 +181,7 @@ Identify every font in this edit: name, weight, size, letter spacing, and any ho
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE LOOK  
 
@@ -190,16 +190,16 @@ STEP 05 / 10  ·  THE LOOK
 Every graphic in the reel comes from one Python file of parts. The next video can reuse them with new words.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0009.webp)
+![Embedded image from page 7](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 **IN THE KIT**  
 
@@ -221,14 +221,14 @@ Write a motion kit in Python with skia: text as glyph paths with a reveal, wipe 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE MOTION  
 
 #### Animate like After Effects.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
 **Letters in random order**  
 
@@ -256,7 +256,7 @@ Reveal each title letter by letter in random order, each letter fading in from a
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE LOOK  
 
@@ -292,7 +292,7 @@ A matte (RVM) per frame, only for the scenes where something goes behind him. Fr
 
 A B&W; shot where only she keeps her colour: her own mask, frame by frame.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -305,7 +305,7 @@ So bright sounds go into the gaps between his words, found by measuring the voic
 THE SOUND MAP: 146 SOUNDS IN 40.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **LOWS**  
 
@@ -335,7 +335,7 @@ Find every pause in my voice longer than 50 ms. Put bright effects only there, l
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -369,7 +369,7 @@ Storyboard behind, edit in front, the edit’s sound.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -388,10 +388,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0021.webp)
+![Embedded image from page 12](assets/image-0021.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0022.webp)
+![Embedded image from page 12](assets/image-0022.webp)
 
 Every move plays smooth: no steps, no direction changes.  
 
@@ -405,7 +405,7 @@ Exact frame count (1,214), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

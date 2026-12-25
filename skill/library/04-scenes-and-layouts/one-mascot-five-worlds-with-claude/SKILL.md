@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -23,19 +23,19 @@ vector_figure_crops: 2
 A ten-second reel with a moving wall of your own videos. Build it once, post it in five looks.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.jpeg)
+![Embedded image from page 1](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0004.jpeg)
+![Embedded image from page 1](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0005.jpeg)
+![Embedded image from page 1](assets/image-0005.jpeg)
 
 
 ![Four layers, one perfect loop](assets/image-0006.webp)
@@ -45,7 +45,7 @@ A ten-second reel with a moving wall of your own videos. Build it once, post it 
 
 **6 prompts  ·  3 mistakes we made  ·  A final check**
 
-### الصفحة 2
+### Page 2
 
 #### It’s only four layers  
 
@@ -58,7 +58,7 @@ We filmed nothing for this reel. Four pictures lie on top of each other, like st
 *1*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0008.webp)
+![Embedded image from page 2](assets/image-0008.webp)
 
 
 ![3](assets/image-0009.webp)
@@ -85,7 +85,7 @@ We filmed nothing for this reel. Four pictures lie on top of each other, like st
 1. **The place A calm stock clip, a little blurred. It only has to move and have a nice color.**
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0011.jpeg)
+![Embedded image from page 2](assets/image-0011.jpeg)
 
 2. **The wall Your finished reels, playing side by side and sliding past.**
 
@@ -95,10 +95,10 @@ We filmed nothing for this reel. Four pictures lie on top of each other, like st
 
 The trick: swap layer 1 and the light. The other layers stay, and you have a second reel.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0012.webp)
+![Embedded image from page 3](assets/image-0012.webp)
 
 #### What you need  
 
@@ -128,7 +128,7 @@ Check the license. It has to allow ads if you promote something.
 
 You don’t need to know 3D.Say what he should look like, look at a still, say what to change.
 
-### الصفحة 4
+### Page 4
 
 #### Four lines, 26 words  
 
@@ -169,7 +169,7 @@ Four lines, 24 to 28 words in total. 1: point at the wall. 2: the surprise. 3: t
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### One pose per line  
 
@@ -214,16 +214,16 @@ The mouth follows the voice.Louder means wider. Quiet means a closed smile.
 *New expression? He blinks.The eyes close, then open as something else:*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0018.jpeg)
+![Embedded image from page 5](assets/image-0018.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0019.jpeg)
+![Embedded image from page 5](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0021.jpeg)
+![Embedded image from page 5](assets/image-0021.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0022.jpeg)
+![Embedded image from page 5](assets/image-0022.jpeg)
 
 
 #### PROMPT 2: THE MASCOT
@@ -241,7 +241,7 @@ Then five poses: shows with both hands, points behind himself, cheers with both 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### The wall never stops  
 
@@ -274,7 +274,7 @@ One full turn takes exactly[10.5]seconds and ends where it began. Slow most of t
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### It works without sound  
 
@@ -283,17 +283,17 @@ Many people see it on mute first. So the words on top tell the whole story.
 Full from the first frame The first line is already there when the video starts. That makes a good cover too.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0023.jpeg)
+![Embedded image from page 7](assets/image-0023.jpeg)
 
 One phrase gets a box Only the words that matter. The box grows along with the voice.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0024.jpeg)
+![Embedded image from page 7](assets/image-0024.jpeg)
 
 Crossed out means: not needed The line is drawn as he finishes the word, with the sound of a pen.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0025.jpeg)
+![Embedded image from page 7](assets/image-0025.jpeg)
 
 
 ![The button](assets/image-0026.jpeg)
@@ -315,49 +315,49 @@ A new line only when the old one is gone
 
 Easy to read in every place, on snow and on leaves
 
-### الصفحة 8
+### Page 8
 
 #### The end is thebeginning  
 
 If nobody notices the restart, some people watch it twice. Four things have to fit:  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 The wall Eight pass, then it’s the first one again.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0027.jpeg)
+![Embedded image from page 8](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.jpeg)
+![Embedded image from page 8](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0029.jpeg)
+![Embedded image from page 8](assets/image-0029.jpeg)
 
 The mascot His last pose is his first pose.  
 
 #### 10.5 seconds  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0030.jpeg)
+![Embedded image from page 8](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0031.jpeg)
+![Embedded image from page 8](assets/image-0031.jpeg)
 
 The place The last second melts into the one before the start.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0032.jpeg)
+![Embedded image from page 8](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0033.jpeg)
+![Embedded image from page 8](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0034.jpeg)
+![Embedded image from page 8](assets/image-0034.jpeg)
 
 The song It’s cut on a full beat.  
 
@@ -380,17 +380,17 @@ Make this video a perfect loop of[10.5]seconds. The last picture has to lead int
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Change five things, keep the rest  
 
 The same second, five times. The light on his head changes too. That’s what puts him in the place.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0035.jpeg)
+![Embedded image from page 9](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0036.jpeg)
+![Embedded image from page 9](assets/image-0036.jpeg)
 
 
 ![Place Light on him Loud color You hear](assets/image-0037.jpeg)
@@ -399,10 +399,10 @@ The same second, five times. The light on his head changes too. That’s what pu
 *Place Light on him Loud color You hear*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0038.jpeg)
+![Embedded image from page 9](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0039.jpeg)
+![Embedded image from page 9](assets/image-0039.jpeg)
 
 City pink and blue city at night  
 
@@ -428,7 +428,7 @@ Change only: the background, the light on the mascot, the one loud color, the so
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### 13 sounds, 13 pictures  
 
@@ -468,7 +468,7 @@ The place, you only miss it when it’s gone
 
 Quick test: play it on your phone’s speaker, not on headphones. Can you still follow every word?
 
-### الصفحة 11
+### Page 11
 
 #### Put it together  
 
@@ -504,7 +504,7 @@ Let the computer work.On ours, the mascot took about ten minutes for each place,
 
 ```
 
-### الصفحة 12
+### Page 12
 
 
 ![Three mistakes we made](assets/image-0041.jpeg)
@@ -515,27 +515,27 @@ Let the computer work.On ours, the mascot took about ten minutes for each place,
 **Two pairs of eyes**  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0040.jpeg)
+![Embedded image from page 12](assets/image-0040.jpeg)
 
 We faded one expression into the next. For a moment you saw both. Now he blinks.  
 
 **A grey face**  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0042.jpeg)
+![Embedded image from page 12](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0043.jpeg)
+![Embedded image from page 12](assets/image-0043.jpeg)
 
 He turned his head, and a lamp lay flat on his screen. We dimmed only its reflection.  
 
 **The wrong word**  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0044.jpeg)
+![Embedded image from page 12](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0045.jpeg)
+![Embedded image from page 12](assets/image-0045.jpeg)
 
 He praised the videos while one behind him said “terrible light”. We picked other seconds of it.  
 

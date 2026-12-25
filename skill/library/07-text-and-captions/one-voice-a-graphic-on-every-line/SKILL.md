@@ -12,14 +12,14 @@ vector_figure_crops: 2
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
 #### One voice, a graphic on every line with Claude  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
 ![the reel the same reel on a monitor](assets/image-0002.jpeg)
@@ -31,7 +31,7 @@ A host who never stops talking, and something new on screen for every line she s
 
 12 prompts 4 takes, 1 voice 6 fixes
 
-### الصفحة 2
+### Page 2
 
 #### 30 seconds, 12 things to see  
 
@@ -113,15 +113,15 @@ Orange = the whole screen changes
 
 Black = she stays, a graphic joins her.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0015.jpeg)
+![Embedded image from page 3](assets/image-0015.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0016.webp)
+![Embedded image from page 3](assets/image-0016.webp)
 
 1. **A script of about 70 words**
 
@@ -147,7 +147,7 @@ Whooshes, pops, a few low hits, one click, and a score with a beat.
 
 It writes the Python that cuts, draws and mixes every frame.
 
-### الصفحة 4
+### Page 4
 
 #### Write it in four takes  
 
@@ -175,7 +175,7 @@ Write a[30]-second talking script about[how fast learners pick up a language]. A
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### A host from Google Flow  
 
@@ -188,7 +188,7 @@ First one still picture. It decides the room, the light, the clothes and where t
 *first try in use*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0018.jpeg)
+![Embedded image from page 5](assets/image-0018.jpeg)
 
 Check the clothes before you make a single video.The first picture gave her a thick knitted top. We asked Flow to change only the top: a thin, smooth, fitted blouse. Same face, same room, no new video spent.  
 
@@ -202,7 +202,7 @@ Make a photo, 9:16: [a slim woman in her early thirties, dark hair in a low bun,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Four clips, one host  
 
@@ -270,14 +270,14 @@ Create one 8-second video, 9:16, with sound, from my picture as the first frame.
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### The voice stays whole  
 
 Everything else is built around the voice, never the other way round. Her four clips play one after another at normal speed, and every pause is her own.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 **take 1 take 2 take 3 take 4**  
 
@@ -303,7 +303,7 @@ Here are my four clips, [T1.mp4 to T4.mp4], and the script. Put the voices one a
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Words in front of the mic  
 
@@ -316,7 +316,7 @@ Our first version put the words behind the mic, the way some podcast reels do. H
 *behind in front*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.jpeg)
+![Embedded image from page 8](assets/image-0028.jpeg)
 
 
 ![behind in front](assets/image-0029.jpeg)
@@ -325,7 +325,7 @@ Our first version put the words behind the mic, the way some podcast reels do. H
 *behind in front*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0030.jpeg)
+![Embedded image from page 8](assets/image-0030.jpeg)
 
 Text is never hidden.Not by the mic, not by her hands, not by a graphic.  
 
@@ -341,7 +341,7 @@ Put my captions on the reel from[words.json]. Font[Outfit]. The words of each ph
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A graphic for every line  
 
@@ -397,7 +397,7 @@ Go through my script line by line. For every line suggest one simple graphic tha
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### One fact, one chart  
 
@@ -457,7 +457,7 @@ Make a full-screen bar chart for the line “[Most English speakers on the plane
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### B-roll on the words  
 
@@ -503,7 +503,7 @@ Create one 8-second video, 9:16: [a slim young man in a fitted bomber jacket wal
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A checklist, then a pause  
 
@@ -516,7 +516,7 @@ The question to the viewer becomes a checklist. The third box blinks pink on “
 *So check…*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0045.jpeg)
+![Embedded image from page 12](assets/image-0045.jpeg)
 
 
 ![Fix that](assets/image-0046.jpeg)
@@ -551,7 +551,7 @@ Turn the line “[Which of the three are you skipping?]” into a small checklis
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### A sound for every move  
 
@@ -560,7 +560,7 @@ Turn the line “[Which of the three are you skipping?]” into a small checklis
 **voice drops**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **Whooshes 14**  
 
@@ -590,7 +590,7 @@ Make the sound for my reel. Voice: [voice.wav]. Sounds: the folder [sounds]. Lis
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Then put it on a monitor  
 
@@ -638,7 +638,7 @@ Put my finished reel[reel.mp4]on the monitor in my room[room passes]. The screen
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### Now all of it  
 
@@ -666,7 +666,7 @@ Render a small version first and check it frame by frame before you show it to m
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Every “mistake we made” in this guide really happened.
 
-### الصفحة 16
+### Page 16
 
 
 ![Before youpost it](assets/image-0052.jpeg)
@@ -675,7 +675,7 @@ Be honest with yourself: the first try won’t be perfect. Ours wasn’t either.
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0053.webp)
+![Embedded image from page 16](assets/image-0053.webp)
 
 Listen with your eyes closed.Does the voice ever stop where it shouldn’t?  
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Annotated storyboard image: arrows / frames / numbers over a still, with a legend (Arabic-safe).
+"""Annotated storyboard image: arrows / frames / numbers over a still, with a legend (any language).
 keys.json: [{"type":"enter|move|exit|text|note","text":"...","box":[x,y,w,h]} or {"...","arrow":[x1,y1,x2,y2],"curve":40}]"""
 import argparse, base64, html, json, os
 from PIL import Image
@@ -18,8 +18,8 @@ for i, k in enumerate(json.load(open(a.keys, encoding="utf-8")), 1):
     legend += f'<li><b style="background:{c}">{i}</b>{html.escape(k["text"])}</li>'
 marks = "".join(f'<marker id="{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="{c}"/></marker>' for c in C.values())
 src = base64.b64encode(open(a.image, "rb").read()).decode()
-page = f'''<!doctype html><meta charset="utf-8"><style>body{{margin:0;width:{W}px;font:{max(14, W//55)}px/1.8 system-ui,sans-serif;background:#111;color:#eee}}svg{{display:block}}ul{{direction:rtl;list-style:none;padding:1em;margin:0}}b{{display:inline-block;width:1.6em;text-align:center;border-radius:50%;margin-inline-end:.6em;color:#fff}}</style>
-<svg width="{W}" height="{H}"><defs>{marks}</defs><image href="data:image/png;base64,{src}" width="{W}" height="{H}"/>{svg}</svg><ul>{legend}</ul>'''
+page = f'''<!doctype html><meta charset="utf-8"><style>body{{margin:0;width:{W}px;font:{max(14, W//55)}px/1.8 system-ui,sans-serif;background:#111;color:#eee}}svg{{display:block}}ul{{list-style:none;padding:1em;margin:0}}b{{display:inline-block;width:1.6em;text-align:center;border-radius:50%;margin-inline-end:.6em;color:#fff}}</style>
+<svg width="{W}" height="{H}"><defs>{marks}</defs><image href="data:image/png;base64,{src}" width="{W}" height="{H}"/>{svg}</svg><ul dir="auto">{legend}</ul>'''
 os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
 with sync_playwright() as pw:
     b = pw.chromium.launch(); g = b.new_page(viewport={"width": W, "height": H}); g.set_content(page); g.screenshot(path=a.out, full_page=True); b.close()

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture of a woman in a snowy cab
 *The prompt*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one AI picture of a woman in a snowy cab
 *IT OPENS ON THE PROMPT IT CLOSES ON ITS TIMELINE*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One AI picture of a woman in a snowy pine cabin, two silent 8-second clips. She never speaks.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one AI picture of a woman in a snowy cab
 
 04. **The end: the edit shrinks above its own timeline. 243 sounds, no voice.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -67,7 +67,7 @@ Everything starts from one picture made with an AI image model. The room is in t
 *HER ROOM, FROM THE PICTURE THE ROBOT’S SKY, SAME MODEL*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE
@@ -81,7 +81,7 @@ Same face everywhere.Her standing photo for the OWNER card was made from this pi
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -90,10 +90,10 @@ STEP 02 / 10  ·  THE CLIPS
 Two 8-second videos from the same picture, both silent. In one she laughs and settles, in the other she waves at the camera, then sits calm.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0007.webp)
+![Embedded image from page 4](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0005.webp)
+![Embedded image from page 4](assets/image-0005.webp)
 
 CLIP 2 AT 1.4 S: THE WAVE CLIP 2 AT 6.1 S: CALM AGAIN  
 
@@ -109,7 +109,7 @@ Static locked-off camera, no movement. The woman smiles at the camera, lifts her
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE CLIPS  
 
@@ -153,7 +153,7 @@ Before cutting, map every second of my clips: where her hands move, where she is
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -195,7 +195,7 @@ Extend the wall above her 100 px in every frame (grow it from a clean band of th
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -235,7 +235,7 @@ COLOUR pine green 21, 128, 88 into mint; white pills; deep green ink for small w
 
 CARDS her standing photo, two studio shots, a creator, a portrait: all generated
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE ROBOT  
 
@@ -248,7 +248,7 @@ STEP 06 / 10  ·  THE ROBOT
 *THE EARLIER REEL: VIOLET THIS REEL: PINE GREEN, MINT EYES*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.webp)
+![Embedded image from page 8](assets/image-0015.webp)
 
 
 ![SKY](assets/image-0016.webp)
@@ -288,17 +288,17 @@ The robot is built in Blender from Python, so its accent is one value. The white
 
 A generated picture of a snowy ridge above the clouds sits behind him; real clouds from a stock clip roll over the keyboard edge.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE FRAME  
 
 #### Open on the prompt.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0021.webp)
+![Embedded image from page 9](assets/image-0021.webp)
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **terminal timeline Owner Studio Robot Claude**  
 
@@ -330,14 +330,14 @@ Her clip is attached as a chip (8 s, no edits). The prompt types itself, one key
 The reel grows out of a blur inside the window and starts playing. At
 2.05 s it grows to the whole frame; the window drops back and fades.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
 #### End on the timeline.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0022.webp)
+![Embedded image from page 10](assets/image-0022.webp)
 
 
 ![ROWS SLOT IN](assets/image-0023.webp)
@@ -369,7 +369,7 @@ At the end, shrink the edit into a card with Comment CLAUDE above it and an edit
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -392,7 +392,7 @@ THE SOUND MAP: 243 SOUNDS AND A QUIET BED IN 14.6 S
 terminal the edit timeline  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -410,7 +410,7 @@ terminal the edit timeline
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -429,10 +429,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *THE FRAME, CHECKED AT EVERY HAND-OFF*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 The wave appears once; her hands never jump at a cut.  
 
@@ -446,7 +446,7 @@ The terminal text reads on a phone; the timeline matches the edit.
 
 The first strips showed the wave twice, in the studio scene and at the end. The calm tail of clip 2 replaced it. One render also stopped on a full disk: check free space before the final pass.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

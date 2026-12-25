@@ -1,4 +1,4 @@
-# الطبقات (من الخلف للأمام)
-1. لون القاعدة 2. توهج/خلفية متحركة 3. عناصر بعيدة (أصغر، ضبابية) 4. العنصر البطل 5. النص 6. المؤشر والعناصر القريبة.
+# Layers (back to front)
+1. Base color 2. Glow or moving background 3. Far items (small, blurred) 4. Hero 5. Text 6. Cursor and near items.
 
-العمق: مقياس + ضبابية + سرعة مختلفة (بارالاكس) + ظل. الداخل «من العدسة» يبدأ بمقياس ~2.3 وضبابية 9px، والداخل «من العمق» بمقياس ~0.35. الكود: `primitives/depth.js`.
+Depth: scale, blur, different speed (parallax), shadow. Entering "from the lens" starts near 2.3× with 9px blur; "from deep" starts near 0.35×. Code: `primitives/depth.js`.

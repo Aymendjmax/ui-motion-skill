@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 15-second intro on our own Before/After page: the raw take on the left, the full edit on the right. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 15-second intro on our own Before/After page: the raw take on the left, the fu
 
 04.455 frames, 32 sounds on things you see, ambience under two scenes, Comment “CLAUDE” on every frame.
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. He shares his routine like an energetic crea
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  SCRIPT  
 
@@ -178,7 +178,7 @@ Write my new lines on [topic]: same number of sentences, same shape, about the s
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  VOICE  
 
@@ -189,7 +189,7 @@ Inside a phrase the take plays sample for sample at 1.0×. Only the pauses get l
 11 PHRASES, 8 PIECES OF VOICE, 6 CUTS, ALL IN PAUSES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **OLD**  
 
@@ -231,7 +231,7 @@ Place my takes with no time-stretch: every phrase plays at 1.0×, only the pause
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  LIP SYNC  
 
@@ -279,7 +279,7 @@ Map the picture to the voice: 1.0× on every word, easing only in pauses. Measur
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  PAGE  
 
@@ -321,7 +321,7 @@ Build a Before/After page in our brand: purple gradient, a faint Claude mark, th
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  B-ROLL  
 
@@ -367,7 +367,7 @@ For every B-roll moment, show what the words mean: a phone with a day plan for �
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  TYPE  
 
@@ -415,7 +415,7 @@ Put the name in big type behind the host: cut him out and lay him over the lette
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  SOUND  
 
@@ -428,7 +428,7 @@ STEP 08 / 09  ·  SOUND
 **take 1 take 2**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 **HIT**  
 
@@ -474,7 +474,7 @@ Give every visual event its own sound that means the same thing: a hit when a wo
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  QA  
 
@@ -525,7 +525,7 @@ true peak −1.3 dB
 
 ##### Every still in this guide is a closed-mouth frame.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

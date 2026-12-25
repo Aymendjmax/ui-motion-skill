@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Creator learning & habits / language learning
 
-### الصفحة 1
+### Page 1
 
 **ETHERON STUDIO  ·  CLAUDE GUIDE**  
 
@@ -21,10 +21,10 @@ vector_figure_crops: 0
 Six steps for people who know the words and still freeze. Every prompt is ready to copy.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 1. **Open the door 2 Say it out loud 3 Hear your mistakes**
 
@@ -33,7 +33,7 @@ Six steps for people who know the words and still freeze. Every prompt is ready 
 Find the rhythm
 6. Keep going**
 
-### الصفحة 2
+### Page 2
 
 **BEFORE YOU START**  
 
@@ -59,7 +59,7 @@ Fill in the brackets.Write your own language, level and interests wherever you s
 
 Not sure of your level?Say it in plain words: “I can order food, but I can’t tell a story.” That tells Claude more than A2 or B1.
 
-### الصفحة 3
+### Page 3
 
 **STEP 1 OF 6**  
 
@@ -79,7 +79,7 @@ You are a patient local who has just met me. - Use only[language], short sentenc
 When I write “stop”, show me the 3 corrections that help me most, explained in[English]. Start by saying hello.
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0003.jpeg)
+![Embedded image from page 3](assets/image-0003.jpeg)
 
 Three words are an answer.“Yes, with friends” keeps a chat alive. Long sentences come later.
 
@@ -94,7 +94,7 @@ Do the same chat tomorrow.Second time around, you already have half the answers.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 1  ·  WHAT IT LOOKS LIKE**  
 
@@ -140,7 +140,7 @@ Yours is correct. This is how people in Spain often order at the bar.
 
 Para aquí. Para tomar aquí. Short is fine, everyone understood. The full version sounds smoother.
 
-### الصفحة 5
+### Page 5
 
 **STEP 2 OF 6**  
 
@@ -151,7 +151,7 @@ Send prompt 1 first. Then stop typing and use one of these three.
 Voice mode.In the Claude app, tap the sound wave next to the microphone. You speak and Claude answers with a voice. Choose the language in the voice settings first: it doesn’t switch by itself, but you can ask it to.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0004.jpeg)
+![Embedded image from page 5](assets/image-0004.jpeg)
 
 The microphone icon.Your speech becomes text, and Claude replies in writing. It has its own language setting.  
 
@@ -175,7 +175,7 @@ Read what it heard.If the text isn’t what you said, try that word again, slowe
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 3 OF 6**  
 
@@ -209,7 +209,7 @@ Me gusta los perros.
 More than one dog, so “gustan”.
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0005.jpeg)
+![Embedded image from page 6](assets/image-0005.jpeg)
 
 
 ```
@@ -230,7 +230,7 @@ Keep one list, in your notes.Cross a line out when you get it right in three cha
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 4 OF 6**  
 
@@ -239,7 +239,7 @@ Keep one list, in your notes.Cross a line out when you get it right in three cha
 Four stops from the map. Each one has a small problem in it, because real life does.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0006.jpeg)
+![Embedded image from page 7](assets/image-0006.jpeg)
 
 Go in order.The market needs numbers and a few nouns. By the park you are making small talk.  
 
@@ -287,7 +287,7 @@ A neighbour sits down next to me in the park: that’s you. Only [language], lev
 
 ```
 
-### الصفحة 8
+### Page 8
 
 **STEP 5 OF 6**  
 
@@ -307,7 +307,7 @@ For each line show: - the line as it is written - again, with STRESSED parts in 
 Shortest first. Tell me if a line is slang or only used in one region.
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0007.jpeg)
+![Embedded image from page 8](assets/image-0007.jpeg)
 
 **EXAMPLE IN SPANISH**
 
@@ -352,7 +352,7 @@ from memory
 
 Other languages, other music.Ask for tones in Mandarin or pitch in Japanese. Treat the marks as a first guide, then check the line against a real speaker: a series, a podcast, a friend.
 
-### الصفحة 9
+### Page 9
 
 **STEP 6 OF 6**  
 
@@ -363,10 +363,10 @@ Other languages, other music.Ask for tones in Mandarin or pitch in Japanese. Tre
 *Keep going: ten minutes a day*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0008.jpeg)
+![Embedded image from page 9](assets/image-0008.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0010.jpeg)
+![Embedded image from page 9](assets/image-0010.jpeg)
 
 **1 min**  
 
@@ -408,7 +408,7 @@ Nobody can give you a date for “fluent”. Aim smaller: start talking a little
 
 ```
 
-### الصفحة 10
+### Page 10
 
 **WHEN IT GOES WRONG**  
 

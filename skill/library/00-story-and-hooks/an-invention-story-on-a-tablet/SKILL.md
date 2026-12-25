@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a true invention story told only in word
 *ONE OF FIVE PICTURES*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a true invention story told only in word
 
 **04.122 sounds and a 100 BPM score with a stop, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -72,7 +72,7 @@ Copy the shape of an edit, not its subject. The reel we liked told a life in gia
 SEVEN SCENES ON A 100 BPM GRID, EVERY CUT ON A BEAT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **name radar melt pop board giant today**  
 
@@ -111,7 +111,7 @@ Write a 7-scene story, under 18 seconds, with no voiceover: [your true story]. E
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE RESEARCH  
 
@@ -159,7 +159,7 @@ Check every fact in this script against at least two sources. List what they agr
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE PICTURES  
 
@@ -203,7 +203,7 @@ The candy bar in a pocket and today's microwave stay as they come, edge to edge.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE CUT-OUTS  
 
@@ -245,7 +245,7 @@ Cut these out of the green: alpha from G minus max(R, B), soft edge, then clamp 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  SCENE 1  
 
@@ -281,7 +281,7 @@ The words are already rising when the reel starts, so the first frame works as a
 
 1945 is drawn 16 times, each one a little lower and darker, then a gold face on top and a light sweep across it.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  SCENES 2 + 3  
 
@@ -313,7 +313,7 @@ Rings, crosshairs and a rotating sweep. Gold blips glow as the sweep passes them
 
 “ONE DAY,” rises out of a mask. The arrow draws on along a curve, a gold circle closes round the drip, and “melted.” is written left to right.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  SCENES 4 + 5  
 
@@ -346,7 +346,7 @@ STEP 07 / 11  ·  SCENES 4 + 5
 **SCENE 4: SIX KERNELS POP ON THE BEAT GRID**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 7.3
 7.9
@@ -364,7 +364,7 @@ A kernel trembles for 0.4 s, then a popped piece flies out with a spin and falls
 
 Three polaroids slide in, pins land, a red string joins them, then two label strips: PATENT FILED and OCT 8, 1945, typed.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  SCENES 6 + 7  
 
@@ -394,7 +394,7 @@ A gold height bar climbs to 1.8 M on the beat, then a pill counts up to 340 KG.
 
 Today's microwave, “NOW IT'S in your kitchen”, a small line under it and a ding.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE TRANSITIONS  
 
@@ -450,7 +450,7 @@ The iris opens from the magnetron's centre in a gold ring, so the cut grows out 
 
 Each slide gets motion blur from how far it moves in one frame: sharp when slow, streaked at its fastest.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE TABLET  
 
@@ -495,7 +495,7 @@ The playhead stays in the middle and the tracks scroll under it: text bars, real
 
 Navy plaster, a dark desk, the tablet on a stand with a cobalt glow behind it, a slight camera roll. The CTA sits 40 px above the tablet.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -504,7 +504,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 122 SOUNDS AND A SCORE IN 17.9 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 **AIR**  
 
@@ -536,7 +536,7 @@ shaded: the six cuts highest: 7.0 at 1.37 s, the pull-out
 
 ##### −14 LUFS, true peak −1.3 dBTP. Pops land with their kernels.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

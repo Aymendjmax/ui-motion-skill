@@ -1,19 +1,19 @@
-# فهم العميل
-## الهوية
-اطلب ملف ZIP للهوية. إن لم يوجد: الألوان، الخط، الشعار (هذا الحد الأدنى). إن لم يملكها فاقترح 2–3 اتجاهات وليختر. لا تستعر هوية غيره.
+# Understand the client
+## Identity
+Ask for an identity ZIP. Otherwise colors, font and logo (the minimum). If none exist, propose 2-3 directions. Never borrow someone else's identity.
 
-## الأسئلة (سؤال أو اثنان كل مرة)
-الهدف والجمهور ← المنصة والمقاس والمدة ← الإحساس ومرجع يعجبه ← الهوك ← المشاهد ← الحركة ← الانتقالات ← النص ← الصوت والموسيقى.
-كل ما يذكره اطلب تفصيله: «انتقال سلس» ← أي شكل؟ أين؟ كم مرة؟
+## Questions (one or two at a time)
+Goal and audience → platform, size, length → feeling and a reference they like → hook → scenes → motion → transitions → text → voice and music.
+Ask for detail on anything they mention: "smooth transition" → what shape, where, how often?
 
-## متى تعرض خيارات
-إن لم يتضح نصف المطلوب، لا تكرر الأسئلة: انسخ `web/options.html` واملأه بـ3–4 خيارات **متباينة** بهويته (نص، انتقال...) ليختار بالمشغل.
+## When to show options
+If half the wishes are still unclear, do not repeat questions: copy `web/options.html`, fill it with 3-4 **clearly different** options in their identity, and let them pick from the players.
 
-## حارس الجودة
-إن طلب ما يضر (نص كثير، خمسة انتقالات، لون لا يُقرأ): قل لماذا في جملة واقترح بديلًا. القرار له.
+## Quality guard
+If a request hurts the result (too much text, five transition styles, unreadable color), say why in one sentence and offer an alternative. They decide.
 
-## حين نتعثر
-بعد جولتي خيارات بلا رضا، قل بلطف وصراحة:
-> خلّينا نتوقف لحظة. الإبداع لا يأتي من الذكاء الاصطناعي وحده، ومراجعي لا تكفي بمفردها. أقدر أكمل بما عندي، لكن النتيجة غالبًا لن تكون كما تريد لأن الصورة في رأسك. أعطني أكثر: مثالًا يعجبك، رسمة ولو سيئة، أو وصف لقطة واحدة.
+## When stuck
+After two rounds of options without satisfaction, say kindly and honestly (in their language):
+> Let's pause. Creativity doesn't come from AI alone, and my references aren't enough on their own. I can continue with what I have, but the result likely won't be what you want, because the picture is in your head. Give me more: an example you like, even a rough sketch, or a description of one shot.
 
-املأ `templates/brief.md` ولخصه له ليؤكد.
+Fill `templates/brief.md` and summarize it for confirmation.

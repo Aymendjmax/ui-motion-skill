@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Brand & commercial content / business and commercials
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a woman who was never filmed, four rooms
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a woman who was never filmed, four rooms
 
 04. **It plays in an editor drawn in code, on a laptop keyed into a phone photo. 125 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  THE CAST  
 
@@ -105,7 +105,7 @@ Slim, fitted, closed shoes.Every prompt names a fitted blazer, slim trousers and
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  THE TAKES  
 
@@ -133,7 +133,7 @@ The slim Middle Eastern woman with the long sleek dark high polished ponytail an
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  THE TAKES  
 
@@ -144,7 +144,7 @@ The first cut had a flaw you only feel while it plays: each time she came back, 
 WHICH PART OF EACH 8 S CLIP PLAYS (60 FPS)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 end flash  
 
@@ -178,7 +178,7 @@ Interpolate every Veo clip to 60 fps (motion-compensated), rebuild her matte on 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  THE EDIT  
 
@@ -214,7 +214,7 @@ The graded room, then the words, then her cut-out on top: OWNERS sits behind her
 
 Each letter grows in from 78 % with a little blur and takes at least 0.3 s, so nothing pops on.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  THE EDIT  
 
@@ -250,7 +250,7 @@ Three rings pulse out behind her, each with its own low hit, and the mint BIG MI
 
 Outside that beat every take gets the same look: a touch of contrast, warm highlights, lifted blacks, so four rooms feel like one shoot.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  THE PAGES  
 
@@ -263,10 +263,10 @@ STEP 06 / 12  ·  THE PAGES
 *A PUSH, HALFWAY*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.webp)
+![Embedded image from page 8](assets/image-0017.webp)
 
 **PAGE 1: THEY ONLY COMPARE**  
 
@@ -275,7 +275,7 @@ PAGE 2: THE 20 % FEE
 THE SCENE MAP: 10 SCENES, 6 PUSHES, 24.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 **title THEY 20% monthly the wall $375 $2,500 $1,500**  
 
@@ -297,7 +297,7 @@ The jade plaster and asphalt under page 1 are noise fields made in Python; the c
 On “the same everywhere” the drums drop out and the music goes muffled for
 0.8 s, then 20 % lands digit by digit, each with its own hit.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  THE PAGES  
 
@@ -343,7 +343,7 @@ Photorealistic photo, vertical 9:16, shot straight on: a white matte wall densel
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  THE EDIT  
 
@@ -379,7 +379,7 @@ $375 and $1,500 run through random digits and lock one by one, under a soft data
 
 “the deposit / other managers / hold” fade in and out around her, then $2,500 hits with a sparkle.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE SCREEN  
 
@@ -421,7 +421,7 @@ Photorealistic vertical 9:16 photo taken with a phone held very close to an open
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE SCREEN  
 
@@ -457,7 +457,7 @@ The meters move with the real mix, the timecode runs with the reel, and the play
 
 The editor is drawn at 1100 x 1980 with the program at exactly 720 x 1280, then shrunk once and warped onto the four corners.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  THE SOUND  
 
@@ -468,7 +468,7 @@ With no voice, the sound tells the story. The reel we studied hits hard on every
 **THE SOUND MAP: 125 SOUNDS ON ONE 140 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 **MUSIC**  
 
@@ -498,7 +498,7 @@ Before a big cut only the drums and the 808 rest for 3–4 steps; the 808 comes 
 
 Impacts and subs sit on the pushes and slams; counters get a roll or a shimmer. The music ducks under big hits, −14 LUFS after the limiter.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  PICTURE + SOUND  
 
@@ -536,7 +536,7 @@ Compare each frame with the next and flag every jump above 3x the local median. 
 
 ```
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

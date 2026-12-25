@@ -12,14 +12,14 @@ vector_figure_crops: 3
 
 > Podcasts & talking-heads / podcast edits
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
 #### A podcast for two, word by word  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 A 27-second podcast clip with two people who don’t exist. Every word on screen lands on the word you hear.  
 
@@ -27,23 +27,23 @@ A 27-second podcast clip with two people who don’t exist. Every word on screen
 
 ready to paste
 
-### الصفحة 2
+### Page 2
 
 #### 13 shots, one room  
 
 One question, one answer, and a new picture every one to four seconds.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0002.jpeg)
+![Embedded image from page 2](assets/image-0002.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.jpeg)
+![Embedded image from page 2](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.jpeg)
+![Embedded image from page 2](assets/image-0005.jpeg)
 
 A short talk.The host asks, the guest answers in three parts, and the host agrees once in between.  
 
@@ -69,7 +69,7 @@ words
 
 sounds
 
-### الصفحة 3
+### Page 3
 
 
 ![Beforeyou start](assets/image-0006.jpeg)
@@ -105,7 +105,7 @@ Pops, thuds, whooshes, a camera click. Only ones you’re allowed to use.
 
 It works in a folder on your computer. It cuts, draws, mixes and checks the video for you.
 
-### الصفحة 4
+### Page 4
 
 #### Write itin takes  
 
@@ -137,19 +137,19 @@ I make it with a video model in takes of 8 seconds, so every take is one person 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Make the roomfirst  
 
 One wide picture with both people in it. Every close-up after it starts from this one, so the light, the clothes and the wall match in every shot.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.jpeg)
+![Embedded image from page 5](assets/image-0008.jpeg)
 
 The start picture: the panel on the wall is left empty.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.jpeg)
+![Embedded image from page 5](assets/image-0009.jpeg)
 
 In the edit: our own sign in that panel, drawn in code inside the picture’s own wooden frame. The words cross it.  
 
@@ -167,7 +167,7 @@ In front of each, a black podcast microphone on a thin boom arm. Behind them[a d
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Close-ups, then takes  
 
@@ -231,14 +231,14 @@ Use the uploaded picture as the first frame. 16:9, 8 seconds, with sound.
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Her voice, her lips  
 
 The voice comes first. Then every picture gets moved onto it. Top: whose voice you hear. Bottom: whose picture you see.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 hear  
 
@@ -270,7 +270,7 @@ Then show me a strip of mouth close-ups, every 4th frame, under the sound wave.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Cuton the voice  
 
@@ -362,17 +362,17 @@ Give me a table: shot, from, to, which take and which second of it, what we see.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Small line, big word  
 
 Each sentence appears as she says it. One word in it is much bigger.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
 ![warm white every small line](assets/image-0028.jpeg)
@@ -381,7 +381,7 @@ Each sentence appears as she says it. One word in it is much bigger.
 *warm white every small line*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 sun-yellow big words like ONE, SINK, freedom  
 
@@ -413,24 +413,24 @@ First give me a list: sentence, big word, color, where it sits. Wait for my OK, 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Windowsand boxes  
 
 Three moves that keep the people on screen while the words get room.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0004.jpeg)
+![Embedded image from page 10](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.jpeg)
+![Embedded image from page 10](assets/image-0030.jpeg)
 
 Her shot shrinks into a window and uncovers the next words.  
 
 Three boxes in teal and cream, one shutter click each.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0031.jpeg)
+![Embedded image from page 10](assets/image-0031.jpeg)
 
 Two windows slide in from their own sides with a little motion blur, each playing its own take.  
 
@@ -452,7 +452,7 @@ Send me five stills of each move before you render.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### A picturefor the line  
 
@@ -475,10 +475,10 @@ A coral suitcase, drawn in code, turns upright on a boom.
 Two hands meet on the beat: one rolls a shirt, one holds the cube.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0032.jpeg)
+![Embedded image from page 11](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0033.jpeg)
+![Embedded image from page 11](assets/image-0033.jpeg)
 
 Each hand is its own picture on plain green. Claude cuts it out and slides it in.  
 
@@ -502,7 +502,7 @@ Cut the hands out of[left.png]and[right.png]with soft edges. On the word[“cube
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A camera clickas the cut  
 
@@ -533,7 +533,7 @@ Seven blades close over one shot, shut on the cut, and open on her close-up. The
 *frame +13*
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 click + cut  
 
@@ -567,7 +567,7 @@ Show me eight stills across the move, then the move at full speed.
 
 ```
 
-### الصفحة 13
+### Page 13
 
 
 ![Less on screen, one ask](assets/image-0038.jpeg)
@@ -599,14 +599,14 @@ Put[Comment “CLAUDE” for the full guide]as a black rounded pill with white l
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### 61 sounds, three kinds  
 
 Whenever you hear something, something moves. The 61 sounds come from only 25 files.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 14](assets/diagram-page-014-03.webp)
+![Vector figure from page 14](assets/diagram-page-014-03.webp)
 
 Words 40  
 
@@ -648,7 +648,7 @@ Write a short music bed in code: [a slow trap beat, A minor, 128 BPM half time].
 
 ```
 
-### الصفحة 15
+### Page 15
 
 
 ![The clip ona purple page](assets/image-0040.jpeg)
@@ -690,7 +690,7 @@ Show me the page at 0, 10 and 20 seconds before you render the whole thing.
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### Let Claudecheck itself  
 

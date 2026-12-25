@@ -12,14 +12,14 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
 #### A reel built ona laptop at night  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 Claude writes a poster reel in its own editor, presses play, and the camera moves in while it plays.  
 
@@ -29,7 +29,7 @@ The room is 3D. The screen is code. The sound is ours.
 
 ready to paste
 
-### الصفحة 2
+### Page 2
 
 #### Three acts, one screen  
 
@@ -75,7 +75,7 @@ posters
 
 sounds
 
-### الصفحة 3
+### Page 3
 
 #### Beforeyou start  
 
@@ -103,7 +103,7 @@ For the title and the last card. Ours are General Sans and Bricolage Grotesque.
 
 It works in a folder on your computer: it writes, renders, mixes and checks the video for you.
 
-### الصفحة 4
+### Page 4
 
 #### The room, in layers  
 
@@ -163,7 +163,7 @@ First show me one quick look at 40 % size.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The editoris a drawing  
 
@@ -201,7 +201,7 @@ Put it on the laptop screen using the four corners in[room.json], and light the 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Build fast, then play  
 
@@ -239,7 +239,7 @@ The build shows my reel fast, from first to last frame. Give me the total length
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### A phonein a hand  
 
@@ -286,7 +286,7 @@ Then check every frame: is the view inside the render, and is the top edge of th
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Three thingswe fixed  
 
@@ -334,14 +334,14 @@ Look for: an edge or line running through the title, burned-out highlights (more
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### 64 sounds, all on time  
 
 While it builds, every key and every poster makes a sound. When the reel plays, its own sound takes over and the room gets quieter.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 keys  
 
@@ -392,7 +392,7 @@ Final −14 LUFS, peak under −1 dB. Show me the list of every sound with its t
 
 ```
 
-### الصفحة 10
+### Page 10
 
 
 ![One ask, in its colour](assets/image-0020.jpeg)
@@ -420,7 +420,7 @@ My title[Comment “CLAUDE” for the full guide]stays on top, in the same place
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Let Claudecheck itself  
 

@@ -1,9 +1,9 @@
-# ألا يبان AI
-ممنوع:
-- كل شيء يدخل بالتلاشي والانزلاق نفسه، أو دفعة واحدة.
-- حركة خطية، أو توقف تام، أو عنصر يظهر من العدم.
-- تدرجات بنفسجية افتراضية، إيموجي كأيقونات، توهجات في كل مكان.
-- مشاهد متشابهة: عنوان في الوسط وتحته بطاقات.
-- نسخ إحداثيات المرجع دون فهم القاعدة التي ولّدت الحركة.
+# Don't look AI-made
+Forbidden:
+- Everything entering with the same fade and slide, or all at once.
+- Linear motion, dead stops, things appearing from nowhere.
+- Default purple gradients, emoji as icons, glows everywhere.
+- Look-alike scenes: centered title with cards under it.
+- Copying reference coordinates without understanding the rule behind the motion.
 
-مطلوب: هدف واحد للعين في كل لحظة، تسليم بين المشاهد، إيقاع متنوع مربوط بالكلام، تفاصيل صغيرة داخل العناصر، وحذف ما لا يخدم الرسالة.
+Required: one focus for the eye at any moment, handoffs between scenes, varied rhythm tied to speech, small details inside elements, and cutting what doesn't serve the message.

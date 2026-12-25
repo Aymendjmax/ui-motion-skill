@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a woman who doesn’t exist, three 8-sec
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a woman who doesn’t exist, three 8-sec
 *THE EDIT THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One woman from one Google Flow picture. Three talking clips and one wide shot.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a woman who doesn’t exist, three 8-sec
 
 04. **Real pushes and whips, 94 sounds with a paper layer, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -67,7 +67,7 @@ She is invented. One picture in Google Flow is the start frame of every talking 
 *THE CLOSE PICTURE THE WIDE PICTURE*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE (NANO BANANA, FREE)
@@ -81,7 +81,7 @@ Pick the colour in the room.The cobalt window frame and vases are the reel’s a
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -131,7 +131,7 @@ Flow has a “Return silent videos” switch. For talking clips it has to be off
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -142,7 +142,7 @@ The AI voice leaves long gaps: 17.8 seconds of speech in 24 seconds of clips. Ev
 THE VOICE: 17.8 S HEARD FROM 3 CLIPS → 16.7 S AT 1.10×  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 clip 1  
 
@@ -177,7 +177,7 @@ Build one voice track from my three clips. Cut only inside pauses measured from 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FOOTAGE  
 
@@ -223,7 +223,7 @@ Upscale my 720p clips 2x, cut a matte of me on every frame and refine its edge w
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE WORDS  
 
@@ -265,7 +265,7 @@ SMALL Newsreader Italic, 72–150 px, ink or deep cobalt
 
 MOTION each letter grows from 55 % with a blur, 0.46 s, letters land on the spoken word
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE CARDS  
 
@@ -309,7 +309,7 @@ Two black-and-white documentary pictures from Flow become cobalt duotone stamps 
 
 A postmark “NOT POSTED” lands on the word “post”, a tape types “scared to post”, the second stamp flies off before OUTGREW.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -355,7 +355,7 @@ In the wide shot the words sit on the white wall above her, never on the blue wi
 
 Every scene change moves: the new shot slides in, motion blur only while it moves, 0.40 s centred on the cut. The last one zooms out to the wide. No dissolves.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FIX  
 
@@ -370,7 +370,7 @@ The brief said closed shoes. The first wide picture came back with sandals, and 
 *FIRST WIDE SHOT: SANDALS NOW: CLOSED LOAFERS*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0027.webp)
+![Embedded image from page 10](assets/image-0027.webp)
 
 
 #### PROMPT — ONE DETAIL CHANGED (NANO BANANA, FREE)
@@ -390,7 +390,7 @@ Write the footwear into every full-body prompt and look at the feet before you m
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -401,7 +401,7 @@ The cards are paper, so they sound like paper. The big moves sit in her breaths;
 THE SOUND MAP: 94 SOUNDS AND A SOFT PAD IN 16.7 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -437,17 +437,17 @@ A whoosh and a sub on every push and whip, a soft tick on each day dot, a chord 
 
 D, G, Bm, G, D, A, D, changing with the scenes, quiet and low.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  FRAME + QA  
 
 #### Your frame, then check.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0029.webp)
+![Embedded image from page 12](assets/image-0029.webp)
 
 The reel you saw is a before-after page built from zero in code, in the same sand and cobalt: a prompt bar that types, “One take.” and “Claude cut the rest.”, the edit as a white-bordered print, the raw take behind it, a postmark on the corner. Make yours the same way.  
 
@@ -484,7 +484,7 @@ a scene change
 
 ##### 802 frames at 48 fps, −14 LUFS, true peak −0.94 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

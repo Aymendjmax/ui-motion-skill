@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A 27-second ad with a narrator, ten animated scenes and a studio monitor playing
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A 27-second ad with a narrator, ten animated scenes and a studio monitor playing
 *THE OPENING SHOT THE CARD, RENDERED*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The ad asks how many hours editing costs, then answers with one prompt to Claude, in nine spoken lines.**
 
@@ -50,7 +50,7 @@ A 27-second ad with a narrator, ten animated scenes and a studio monitor playing
 
 03. **Monitor, desk and laptop are a Blender room; the ad and the editor on the screen are drawn in Python.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE SCRIPT  
 
@@ -88,7 +88,7 @@ Write a 25-second voice-over ad for my editing service. Nine short lines: a ques
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE VOICE  
 
@@ -114,7 +114,7 @@ Lines sit 0.36 s apart. Whisper writes down the time of every word in the final 
 
 Said twice.The first cut opened with the question on its own, then asked it again with every single week. It was spotted on the first watch, so that line was cut out of the voice and every scene moved up by 2.4 s.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SCENES  
 
@@ -176,7 +176,7 @@ JOINS Flash, push up, two pushes left, a dark cut, a blur morph, a whip, a cover
 
 TYPE Bricolage Grotesque ExtraBold for hero words, General Sans for lines, Instrument Serif Italic for accents
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE CARD  
 
@@ -210,14 +210,14 @@ The tiles slide into one preview while the counter runs from 24 to 1, then the c
 
 Pressed on Claude.The click lands on the last word of the line, with a click and two glass notes, and the button turns green: final.mp4.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE ROOM  
 
 #### Close, and at an angle.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL  
 
@@ -235,7 +235,7 @@ RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL
 
 The edit wasn't visible.The first cut framed the whole desk head-on, so the ad was a small rectangle and the monitor looked empty. The camera moved in and turned: the ad fills almost half the frame from the first second, the editor and the laptop beside it.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE MONITOR  
 
@@ -261,7 +261,7 @@ The bars scroll left at 92 px a second under a fixed playhead, while a large blu
 
 *THE LAPTOP: CLAUDE CODE WRITING THE AD'S SCENES*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -313,7 +313,7 @@ In to 70 % on the raw footage, to 93 % on takes time, back to 61 % for the card,
 
 A few slow sine waves shift the frame by a couple of pixels; the moves get motion blur from five sub-frames.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -324,7 +324,7 @@ Our own score at 104 BPM: filtered keys at first, a pulse on the red scene, drum
 ALL 103 SOUND EFFECTS, BY KIND  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 music drops out end card  
 
@@ -354,7 +354,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1632 FRAMES (0-255)
 
 ##### Whisper hears every narrated word over the finished mix.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

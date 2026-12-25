@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / code and screen design
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -57,7 +57,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Your colours, your type, a quiet sound.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 09**  
 
@@ -106,7 +106,7 @@ Here are frames from a 16:9 edit, every 3 frames, with timestamps. Find every cu
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 09**  
 
@@ -154,7 +154,7 @@ Their card is 993 px wide: an AI upscale, blended with a plain one so skin stays
 
 *AI UPSCALE*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 09**  
 
@@ -200,7 +200,7 @@ Write a Blender Python script: import this brain mesh (PLY), add a cerebellum an
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 09**  
 
@@ -242,7 +242,7 @@ ICONS free open-source line icons, drawn in code
 
 *YOURS*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 09**  
 
@@ -278,7 +278,7 @@ STOICS lands i, o, t, s, c and then the S — the same order as the reference.
 
 “the system” and “like the” appear letter by letter, on the voice.
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 09**  
 
@@ -289,7 +289,7 @@ Three icons orbit slowly while one sweep turns. Each icon lights upwhen the swee
 **THE SWEEP LIGHTS ONE ICON AT A TIME**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 EYE + TEAR  
 
@@ -314,7 +314,7 @@ whip: the radar comes back small
 
 *THEN THE PERSON*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 09**  
 
@@ -335,7 +335,7 @@ Whooshes about 15 dB under the voice, details 22–27. No music. One master at �
 THE SOUND MAP — 19 EFFECTS IN 14 SECONDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **WHOOSH**  
 
@@ -347,7 +347,7 @@ THE SOUND MAP — 19 EFFECTS IN 14 SECONDS
 
 **VOICE**
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 09**  
 
@@ -381,7 +381,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 05 — THE RADAR*
 
-### الصفحة 11
+### Page 11
 
 **STEP 09 / 09**  
 
@@ -401,7 +401,7 @@ The voice on top, the effects in the background, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

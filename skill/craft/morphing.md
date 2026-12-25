@@ -1,6 +1,6 @@
-# العنصر المتحوّل
-عنصر واحد يغيّر شكله ووظيفته: لوحة ← كبسولة ← رسالة، أو حرف ← شعار كامل.
-- حرّك **كل** الخصائص معًا بمنحنى واحد: x, y, w, h, radius, color.
-- المحتوى القديم يختفي قبل منتصف التحوّل والجديد يظهر بعده.
-- المدة 8–18 إطارًا بـcubicInOut، ثم نبضة استقرار صغيرة واحدة.
-- الكود: `primitives/morph.js`.
+# Morphing
+One element changes shape and job: panel → pill → message, or a letter → full logo.
+- Drive **all** properties with one curve: x, y, w, h, radius, color.
+- Old content leaves before mid-morph; new content appears after.
+- 8-18 frames cubicInOut, then one small settle.
+- Code: `primitives/morph.js`.

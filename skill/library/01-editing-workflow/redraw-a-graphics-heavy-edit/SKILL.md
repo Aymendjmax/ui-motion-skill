@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE YOURS — YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The same 9 scenes — every move on the same frame.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 **04.116 sound effects, one for every move.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 09**  
 
@@ -105,7 +105,7 @@ Here are frames from a reel, every 3 frames, with timestamps. Find every cut. Fo
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 09**  
 
@@ -145,7 +145,7 @@ Everywhere else the edit’s own pixels stay — sharpest where it counts.
 
 *CLEAN TAKE*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 09**  
 
@@ -160,7 +160,7 @@ rests 0.6 s click · frame 469
 **Consult Buy Now**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 enters  
 
@@ -176,7 +176,7 @@ Here are frames 390-480 of a reel. Track the pointing fingertip in every frame (
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 09**  
 
@@ -222,7 +222,7 @@ Get the main streets of downtown Cleveland from OpenStreetMap (Overpass API). Ke
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 09**  
 
@@ -252,7 +252,7 @@ FIX “theirbudget” → “their budget”
 
 *YOURS*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 09**  
 
@@ -318,7 +318,7 @@ frame 226 then one every 6 frames (0.2 s)
 
 *PILL → CARD*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 09**  
 
@@ -339,7 +339,7 @@ Main hits 4–9 dB under the voice, details 12–20. No music. One master at −
 THE SOUND MAP — 116 EFFECTS + 48 KEYSTROKES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **WHOOSH**  
 
@@ -355,7 +355,7 @@ THE SOUND MAP — 116 EFFECTS + 48 KEYSTROKES
 
 **VOICE**
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 09**  
 
@@ -389,7 +389,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 06 — BUY OR ASK*
 
-### الصفحة 11
+### Page 11
 
 **STEP 09 / 09**  
 
@@ -409,7 +409,7 @@ Every move has a sound, the voice on top, −14 LUFS.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

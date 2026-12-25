@@ -1,11 +1,11 @@
-# دخول وخروج النص (أنماط ثابتة)
-| النمط | الوصفة | الدالة |
+# Text in and out (reusable patterns)
+| Pattern | Recipe | Function |
 |---|---|---|
-| Focus-pull | ألفا p^0.85، ضبابية max→0، ارتفاع من الأسفل | `focusWord` |
-| Zoom landing | من 2.4× إلى 1× بـexpoOut خلال ~4f مع ضبابية | `zoomWord` |
-| كلمة كلمة | كل كلمة مع توقيتها، والسطر يعيد تمركزه | `wordLine` |
-| كتابة | حرف حرف، كل حرف يتلاشى ويرتفع 5px (لاتيني فقط) | `typed` |
-| تبديل عمودي | الجملة ثابتة والكلمة الأخيرة تدور، quintOut ~9f | `roller` |
-| خروج | ضبابية + تكبير 1.07 + ارتفاع 4px، أسرع من الدخول | `focusWord` مع `out` |
+| Focus pull | alpha p^0.85, blur max→0, rises from below | `focusWord` |
+| Zoom landing | 2.4× to 1× with expoOut in ~4f, blurred | `zoomWord` |
+| Word by word | each word on its timestamp, line re-centers | `wordLine` |
+| Typed | letter by letter, fading and rising 5px (Latin only) | `typed` |
+| Vertical roller | phrase holds, last word rolls, quintOut ~9f | `roller` |
+| Exit | blur, scale 1.07, rise 4px, faster than entrance | `focusWord` with `out` |
 
-لا تخلط أكثر من 2–3 أنماط في فيديو قصير.
+No more than 2-3 patterns in a short video.

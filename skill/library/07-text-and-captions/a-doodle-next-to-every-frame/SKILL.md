@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a pen sketch on the left, the finished a
 *THE SKETCH FOR SCENE 2*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -75,7 +75,7 @@ A launch promo for a made-up plant app, Sprout: a sky of icons, a title, a pot, 
 
 **04.900 frames at 60 fps, cut on the track, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE RHYTHM  
 
@@ -86,7 +86,7 @@ The track sets the edit. A piano chord changes eleven times in 15 seconds, so th
 THE TRACK FIRST: 11 CUTS, EACH ON A CHORD CHANGE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **sky title pot desktop calendar text shelf banners your ___ end**  
 
@@ -114,7 +114,7 @@ Here is my track [music.wav]. Find every chord change and loud hit. Give me a cu
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  TYPING  
 
@@ -127,7 +127,7 @@ THE FIRST 0.9 S: CLICKS IN THE DRUM STEM, LETTERS ON THEM
 text  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-02.webp)
+![Vector figure from page 4](assets/diagram-page-004-02.webp)
 
 drums  
 
@@ -184,7 +184,7 @@ Split my track into stems with demucs. From the drum stem, list every click onse
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  FLOW  
 
@@ -244,7 +244,7 @@ Make an image, square 1:1: a neat 3 by 3 grid of nine separate glossy 3D icons o
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE MOTION  
 
@@ -334,7 +334,7 @@ Draw my app promo in skia at 1080 x 1920, one function per scene, on my cut list
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE LEFT SIDE  
 
@@ -418,83 +418,83 @@ A handwriting font plus a thin outline stroke, so it looks like a felt-tip pen r
 
 Each sketch is drawn once, cached, and changes on the exact frame of the cut.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TRANSITIONS  
 
 #### Four joins that move.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0041.webp)
+![Embedded image from page 8](assets/image-0041.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0042.webp)
+![Embedded image from page 8](assets/image-0042.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0043.webp)
+![Embedded image from page 8](assets/image-0043.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0044.webp)
+![Embedded image from page 8](assets/image-0044.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0045.webp)
+![Embedded image from page 8](assets/image-0045.webp)
 
 **Fade**  
 
 2.92–3.00 s  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0046.webp)
+![Embedded image from page 8](assets/image-0046.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0047.webp)
+![Embedded image from page 8](assets/image-0047.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0048.webp)
+![Embedded image from page 8](assets/image-0048.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0049.webp)
+![Embedded image from page 8](assets/image-0049.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0050.webp)
+![Embedded image from page 8](assets/image-0050.webp)
 
 **Circle**  
 
 4.02–4.16 s  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0051.webp)
+![Embedded image from page 8](assets/image-0051.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0052.webp)
+![Embedded image from page 8](assets/image-0052.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0053.webp)
+![Embedded image from page 8](assets/image-0053.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0054.webp)
+![Embedded image from page 8](assets/image-0054.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0055.webp)
+![Embedded image from page 8](assets/image-0055.webp)
 
 **Push**  
 
 5.86–6.00 s  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0056.webp)
+![Embedded image from page 8](assets/image-0056.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0057.webp)
+![Embedded image from page 8](assets/image-0057.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0058.webp)
+![Embedded image from page 8](assets/image-0058.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0059.webp)
+![Embedded image from page 8](assets/image-0059.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0060.webp)
+![Embedded image from page 8](assets/image-0060.webp)
 
 **Whip**  
 
@@ -502,7 +502,7 @@ STEP 06 / 10  ·  TRANSITIONS
 
 Short and eased.Each join lasts 0.08–0.16 s with an ease-in-out. The push zooms the old scene 16% while the new one settles from 106%. The whip blurs vertically and fills cream behind, so no dark edge flashes.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  COLOUR  
 
@@ -566,47 +566,47 @@ Take my sky photo and sweep it from peach to rose to violet to blue in the first
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  SMALL MOTION  
 
 #### Notifications that take turns.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0067.webp)
+![Embedded image from page 10](assets/image-0067.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0068.webp)
+![Embedded image from page 10](assets/image-0068.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0069.webp)
+![Embedded image from page 10](assets/image-0069.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0070.webp)
+![Embedded image from page 10](assets/image-0070.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0071.webp)
+![Embedded image from page 10](assets/image-0071.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0072.webp)
+![Embedded image from page 10](assets/image-0072.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0073.webp)
+![Embedded image from page 10](assets/image-0073.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0074.webp)
+![Embedded image from page 10](assets/image-0074.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0075.webp)
+![Embedded image from page 10](assets/image-0075.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0076.webp)
+![Embedded image from page 10](assets/image-0076.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0077.webp)
+![Embedded image from page 10](assets/image-0077.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0029.webp)
+![Embedded image from page 10](assets/image-0029.webp)
 
 01. **The next one waits below**
 
@@ -620,7 +620,7 @@ The banner is the blurred sky with a white wash, a thin light edge and big text,
 
 “your fern” becomes “shelf”, then “jungle”, which is selected and deleted, one key click per letter.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  LAYOUT  
 
@@ -656,7 +656,7 @@ STEP 09 / 10  ·  LAYOUT
 
 The track is limited to a true peak of −0.8 dB at −13.9 LUFS and fades out over the last 0.15 s.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -692,7 +692,7 @@ Compare every frame of the render with the next and list every jump that isn’t
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

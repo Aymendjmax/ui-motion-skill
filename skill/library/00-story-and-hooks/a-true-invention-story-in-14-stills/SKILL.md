@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: the safety pin’s real story in twelve 
 *THE FIRST PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: the safety pin’s real story in twelve 
 
 04. **All of it on a monitor in a candle-lit 3D room. 253 sounds and a clockwork score, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -101,7 +101,7 @@ TWIST years before he built an early sewing machine and never patented it
 
 LEFT OUT who bought the patent: the sources disagree, so the script never names the buyer
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE PICTURES  
 
@@ -145,7 +145,7 @@ Mouth closed and closed shoes in every prompt with a person.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -156,7 +156,7 @@ Chatterbox reads the twelve lines in one cloned narrator voice. A forced aligner
 TWELVE LINES, 19 SHOTS, ONE CLOCK  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 shots  
 
@@ -181,7 +181,7 @@ NUMBERS written as words in the script (fifteen dollars, eighteen forty-nine), s
 
 TIMES a wav2vec2 alignment: start and end of all 109 words
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE SHOTS  
 
@@ -190,7 +190,7 @@ STEP 04 / 10  ·  THE SHOTS
 EACH SHOT, COLOURED BY HOW IT COMES IN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 shots  
 
@@ -224,7 +224,7 @@ Each new picture lands about 0.1 s before its word.
 
 The first render had the camera stop for 0.1 s before some cuts. Now every move is already under way when its shot appears and still moving when it leaves.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CAPTIONS  
 
@@ -260,7 +260,7 @@ Every word pops in on its own spoken time: grows from 86 %, sharpens, rises 10 p
 
 Top of frame on dark wood, lower third on faces, scattered in depth for the question.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE GRAPHICS  
 
@@ -279,7 +279,7 @@ STEP 06 / 10  ·  THE GRAPHICS
 *A POSTMARK*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.webp)
+![Embedded image from page 8](assets/image-0020.webp)
 
 AN I.O.U.  
 
@@ -305,7 +305,7 @@ AN I.O.U.
 
 The graphic is the sentence: “three hours” is brass on the bench, “patented” is a red stamp, “four hundred dollars” is the number itself.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE DRAWING  
 
@@ -337,7 +337,7 @@ The pin is a single line: the straight wire swings up over the top and folds rou
 
 The same drawing is FIG. 1 on drafting paper, the figure on the 1849 patent page, and a line laid over a modern pin: the design has not changed.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -369,7 +369,7 @@ A warm umber wall, a copper glow behind the monitor, a brass candlestick on old 
 
 The render’s flame was a flat white blob. It is painted out and a drawn flame breathes there, with the candle’s light flickering on the wall.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE EDITOR  
 
@@ -382,7 +382,7 @@ STEP 09 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0030.webp)
+![Embedded image from page 11](assets/image-0030.webp)
 
 01. **Built, not captured**
 
@@ -392,7 +392,7 @@ A Claude chat with the brief, the scene grid made of the real frames, the voice 
 
 “Opus 5.5 cooked this” sits about 40 px above the monitor’s top edge, so it belongs to the scene.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -401,7 +401,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 253 SOUNDS AND A SCORE IN 39.0 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **MOVES**  
 
@@ -457,7 +457,7 @@ triangles: the cuts
 
 ##### 2340 frames at 60 fps, frame jumps only on the three planned cuts, −14 LUFS, true peak −1.1 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

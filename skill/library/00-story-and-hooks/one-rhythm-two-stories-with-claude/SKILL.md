@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio Claude guide**  
 
@@ -33,11 +33,11 @@ vector_figure_crops: 3
 **the same nine beats**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 1](assets/diagram-page-001-01.webp)
+![Vector figure from page 1](assets/diagram-page-001-01.webp)
 
 **13 prompts 2 reels 1 AI host per reel**
 
-### الصفحة 2
+### Page 2
 
 #### One page, two cards  
 
@@ -78,12 +78,12 @@ Comment CLAUDE stays in the same place on every frame.
 We made it twice.The first reel copies an edit beat for beat, with our own AI host. The second keeps only the rhythm: new words, new host, new colors, new pictures. This guide shows both.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.jpeg)
+![Embedded image from page 2](assets/image-0005.jpeg)
 
-### الصفحة 3
+### Page 3
 
 #### Nine beats, one rhythm  
 
@@ -96,7 +96,7 @@ Both reels, side by side. Left the first, right the second. The beats land at al
 *1*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.jpeg)
+![Embedded image from page 3](assets/image-0007.jpeg)
 
 **Face box
 0.0 s · 0.0 s**  
@@ -110,7 +110,7 @@ A frame snaps round the face, a number types in, the key word lands under it.
 *2*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0009.jpeg)
+![Embedded image from page 3](assets/image-0009.jpeg)
 
 **Wide + photos
 1.3 s · 1.2 s**  
@@ -124,7 +124,7 @@ Cut to the wide shot. Three small photos pop out beside the host.
 *3*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0011.jpeg)
+![Embedded image from page 3](assets/image-0011.jpeg)
 
 **Photo cross
 2.8 s · 2.9 s**  
@@ -138,7 +138,7 @@ Six photos in a plus shape, a cut-out person in the middle, two big words.
 *4*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0013.jpeg)
+![Embedded image from page 3](assets/image-0013.jpeg)
 
 **Close word
 5.1 s · 5.1 s**  
@@ -152,7 +152,7 @@ Back to the face. One word comes in blurred and turns sharp.
 *5*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0015.jpeg)
+![Embedded image from page 3](assets/image-0015.jpeg)
 
 **Close word
 6.2 s · 6.8 s**  
@@ -166,7 +166,7 @@ The same trick again, with a line or a pill under it.
 *6*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0017.jpeg)
+![Embedded image from page 3](assets/image-0017.jpeg)
 
 **Wide + trail
 7.8 s · 7.8 s**  
@@ -180,7 +180,7 @@ Words above the head, and a streak that falls onto the last word.
 *7*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0019.jpeg)
+![Embedded image from page 3](assets/image-0019.jpeg)
 
 **Collage
 10.0 s · 10.1 s**  
@@ -194,7 +194,7 @@ The host is cut out with the chair and laid on a page of notes.
 *8*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0021.jpeg)
+![Embedded image from page 3](assets/image-0021.jpeg)
 
 
 ![Close pill
@@ -213,14 +213,14 @@ A small pill, then two words that type in.
 *9*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0024.jpeg)
+![Embedded image from page 3](assets/image-0024.jpeg)
 
 **Last lines
 17.0 s · 17.0 s**  
 
 Two big lines to finish, and a tick.
 
-### الصفحة 4
+### Page 4
 
 #### What youneed  
 
@@ -255,9 +255,9 @@ It measures the edit, builds every frame in Python and mixes the sound.
 Rebuilding an edit frame by frame is the fastest way to learn it. In our first reel the host says the same words as the original, only to test the copy. The reel you post is the second one: your words, your host, your pictures, your sounds.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0022.webp)
+![Embedded image from page 4](assets/image-0022.webp)
 
-### الصفحة 5
+### Page 5
 
 #### Measure itframe by frame  
 
@@ -303,14 +303,14 @@ Show me a contact sheet with the frame numbers so I can check it.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Same pose, new person  
 
 The host has to sit exactly where the person in your edit sits, or none of the graphics fit. So Claude turns the frame into flat color shapes first, and Nano Banana paints a new person and a new room into those shapes.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0025.jpeg)
+![Embedded image from page 6](assets/image-0025.jpeg)
 
 
 ![the shapes close shot the shapes wide shot](assets/image-0026.jpeg)
@@ -319,10 +319,10 @@ The host has to sit exactly where the person in your edit sits, or none of the g
 *the shapes close shot the shapes wide shot*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0027.jpeg)
+![Embedded image from page 6](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0028.jpeg)
+![Embedded image from page 6](assets/image-0028.jpeg)
 
 Say where the head is.“The top of his head at 19 % of the frame height, the chin at 41 %.” Numbers beat words.  
 
@@ -338,12 +338,12 @@ The wide shot needs the same man.Upload the close photo with a thick red border 
 Turn the attached flat color layout into ONE real photograph, portrait 9:16, same composition, same place and same size for every shape. A medium close-up from a podcast.[A lean man in his early thirties with a short black buzz cut and a trimmed beard]sits in[a light oak armchair], arms crossed, and looks a little to the left of the camera. The top of his head at[19]% of the frame height, his chin at[41]%. He wears[a fitted off-white half-zip top]. A [white]podcast microphone on a boom arm sits in front of his chest. Background: [a warm apricot plaster wall in soft morning light]. A new place and a new person: do not copy any face from the layout. No text, no logos, no border.
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0022.webp)
+![Embedded image from page 6](assets/image-0022.webp)
 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Same timing, real voice  
 
@@ -373,14 +373,14 @@ Make one video with Veo 3.1 Lite, 9:16, 8 seconds, with sound, from the uploaded
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Zoom outwithout a camera  
 
 The edit pushes in and pulls out on the wide shot, so the picture needs room around the man. We asked Nano Banana to zoom out. It gave us the same picture back.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.jpeg)
+![Embedded image from page 8](assets/image-0028.jpeg)
 
 
 ![the picture “zoom out” a grey border filled in](assets/image-0029.jpeg)
@@ -389,10 +389,10 @@ The edit pushes in and pulls out on the wide shot, so the picture needs room aro
 *the picture “zoom out” a grey border filled in*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0030.jpeg)
+![Embedded image from page 8](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0031.jpeg)
+![Embedded image from page 8](assets/image-0031.jpeg)
 
 Make the border yourself.Shrink the picture to about 82 % and put it in a grey frame of the old size.  
 
@@ -408,12 +408,12 @@ Do it before Veo.The filled picture becomes the first frame of the wide clips.
 The uploaded picture is a photo with a flat grey border all around it. Fill the grey border with the natural continuation of the same room so it becomes one seamless photo: more[ceiling with the oak beam]on top, more[light oak floor]at the bottom, more[apricot plaster wall]on the left and on the right, same light and colors. Keep everything inside the photo exactly as it is, the same size and in the same place. No grey border left, no frame, no new people, no new objects, no text.
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.webp)
+![Embedded image from page 8](assets/image-0022.webp)
 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Buildthe page  
 
@@ -422,7 +422,7 @@ Claude rebuilds the frame in Python, layer by layer, with the sizes it measured.
 1  the page one color, a little darker at the bottom  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 2. **Before the raw take in black and white, 65 % as big, tilted 13°**
 
@@ -448,7 +448,7 @@ Build my reel in Python, 1080 x 1920, 30 frames per second, with one function fr
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### The firstsecond  
 
@@ -485,13 +485,13 @@ The reel opens on the face. A box snaps round it, a number types in, and the key
 *first reel*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.jpeg)
+![Embedded image from page 10](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 The box follows the face.Claude finds the face on every frame and draws the four corners around it. Its color is the color of the reel.  
 
@@ -505,14 +505,14 @@ Gone at the cut.At 1.2 s it’s already the wide shot.
 ```text
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0022.webp)
+![Embedded image from page 10](assets/image-0022.webp)
 
 The first[1.2]seconds on the close shot. Find the face on every frame and draw four[lime]corner brackets round it that follow it smoothly, with a small[spark]icon on the top corner. Then type “[80%]” in, one character at a time, as he says it, and bring the key word “[easy]” in under it, blurred first and sharp after[6]frames. Everything leaves at the cut.
 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Words arriveblurred  
 
@@ -525,16 +525,16 @@ In this edit no word just appears. It comes in soft, with a tint of color, and t
 *second reel: a lime tint while it’s soft*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0042.jpeg)
+![Embedded image from page 11](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0043.jpeg)
+![Embedded image from page 11](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0044.jpeg)
+![Embedded image from page 11](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0045.jpeg)
+![Embedded image from page 11](assets/image-0045.jpeg)
 
 
 ![first reel: the same move with a gold tint](assets/image-0046.jpeg)
@@ -543,10 +543,10 @@ In this edit no word just appears. It comes in soft, with a tint of color, and t
 *first reel: the same move with a gold tint*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0047.jpeg)
+![Embedded image from page 11](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0048.jpeg)
+![Embedded image from page 11](assets/image-0048.jpeg)
 
 **blur opacity color tint**  
 
@@ -562,7 +562,7 @@ Bring every word in like this: it starts[14]px blurred and transparent, with a[l
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A crossof photos  
 
@@ -599,13 +599,13 @@ For two seconds the host is gone. Six photos make a plus sign, a person stands c
 *first reel*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0054.jpeg)
+![Embedded image from page 12](assets/image-0054.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0055.jpeg)
+![Embedded image from page 12](assets/image-0055.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0056.jpeg)
+![Embedded image from page 12](assets/image-0056.jpeg)
 
 One idea per photo.Ours: a forest, a lake, shoes, a bottle, a trail. All in one style, so they belong together.  
 
@@ -621,14 +621,14 @@ Leave the middle freefor the words.
 Write me[six]photo prompts for Nano Banana about[my sentence], portrait 9:16, one place or object each, the same light and the same film look, no people, no text. And one full-body studio photo of[a runner in a lime top]on a plain light grey background.
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0022.webp)
+![Embedded image from page 12](assets/image-0022.webp)
 
 Then build the cross: the six photos as a plus sign in the middle of the card, the person cut out in front of them, and “[miles]” and “[chat]” on top. It all comes in blurred and turns sharp in[8]frames.
 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Words thatpoint  
 
@@ -665,24 +665,24 @@ On the wide shot the words sit above his head, small and big mixed. Then a strea
 *first reel*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0062.jpeg)
+![Embedded image from page 13](assets/image-0062.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0063.jpeg)
+![Embedded image from page 13](assets/image-0063.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0064.jpeg)
+![Embedded image from page 13](assets/image-0064.jpeg)
 
 The first wide shotdoes it with photos: three small cards pop out beside him, one after the other.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0065.jpeg)
+![Embedded image from page 13](assets/image-0065.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0066.jpeg)
+![Embedded image from page 13](assets/image-0066.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0067.jpeg)
+![Embedded image from page 13](assets/image-0067.jpeg)
 
 
 #### Prompt 9 The streak
@@ -694,14 +694,14 @@ On the wide shot, put the line “[with more blood vessels in the muscles]” ab
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### The host, cut out  
 
 The longest beat: the room disappears, the man and his chair are laid on a page of notes, and the notes fill up while he talks. To do that, Claude needs two clean cut-outs.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0068.jpeg)
+![Embedded image from page 14](assets/image-0068.jpeg)
 
 
 ![man and chair second reel first reel](assets/image-0069.jpeg)
@@ -710,7 +710,7 @@ The longest beat: the room disappears, the man and his chair are laid on a page 
 *man and chair second reel first reel*
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0070.jpeg)
+![Embedded image from page 14](assets/image-0070.jpeg)
 
 Two masks, not one.The man moves, the chair doesn’t. A light chair on a light wall needs help: we drew its wooden frame by hand as a polygon and let Claude find the cushion.  
 
@@ -726,12 +726,12 @@ The page fills up on the beat.A title, a list that ticks itself, a photo, a stic
 The collage beat: hide the room and lay[the man and his chair], cut out, on a page of[lined paper notes]. Make two masks, one for him on every frame and one for the chair. Around him, fill the page in the rhythm of the beat sheet: [a title, a checklist that ticks itself, a photo with a caption, a hand-written note], and at the end “[TOP SPEED]” in big letters. No text may go behind him, the chair or his feet. Show me the mask on[5]frames.
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0022.webp)
+![Embedded image from page 14](assets/image-0022.webp)
 
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### Your words, their beats  
 
@@ -740,7 +740,7 @@ Your voice will never have the same timing as the original. So Claude pairs ever
 **shift in frames dots: one word pair each**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 15](assets/diagram-page-015-02.webp)
+![Vector figure from page 15](assets/diagram-page-015-02.webp)
 
 **+20**  
 
@@ -768,14 +768,14 @@ Then make one smooth curve from the original’s time to my time and move every 
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### Same sounds, new places  
 
 The second reel reuses the sounds of the first, but each one sits on a new move: where a streak runs, a whoosh; where a pill appears, a pop.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 16](assets/diagram-page-016-03.webp)
+![Vector figure from page 16](assets/diagram-page-016-03.webp)
 
 **Voice**  
 
@@ -807,12 +807,12 @@ Make the sound. Voice: [voice.wav]. Effects: the folder[sounds]. Music: [song.mp
 Go through my frames and list everything that comes in, lands, runs or pops, with its exact time. Give each a fitting effect from the folder and put the loudest point of the effect on that frame. No file more than twice. Keep the song about[6]dB under the voice and let it dip a little while he talks. Finish at −14 LUFS.
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0022.webp)
+![Embedded image from page 16](assets/image-0022.webp)
 
 
 ```
 
-### الصفحة 17
+### Page 17
 
 #### Or all of itin one go  
 
@@ -843,46 +843,46 @@ sharp. Nothing goes behind the host or the chair.
 At the end put my reel next to the original and go through it frame by frame. Fix what you find before you show it to me.
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0071.jpeg)
+![Embedded image from page 17](assets/image-0071.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0072.jpeg)
+![Embedded image from page 17](assets/image-0072.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0073.jpeg)
+![Embedded image from page 17](assets/image-0073.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0074.jpeg)
+![Embedded image from page 17](assets/image-0074.jpeg)
 
 
 ```
 
-### الصفحة 18
+### Page 18
 
 #### Same rhythm, new story  
 
 The beats, the moves and the sounds stay. Everything you look at changes. The trick is the words: every new sentence is about as long as the one it replaces.  
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0075.jpeg)
+![Embedded image from page 18](assets/image-0075.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0076.jpeg)
+![Embedded image from page 18](assets/image-0076.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0077.jpeg)
+![Embedded image from page 18](assets/image-0077.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0078.jpeg)
+![Embedded image from page 18](assets/image-0078.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0079.jpeg)
+![Embedded image from page 18](assets/image-0079.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0080.jpeg)
+![Embedded image from page 18](assets/image-0080.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0081.jpeg)
+![Embedded image from page 18](assets/image-0081.jpeg)
 
 
 ![first reel second reel](assets/image-0082.jpeg)
@@ -891,10 +891,10 @@ The beats, the moves and the sounds stay. Everything you look at changes. The tr
 *first reel second reel*
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0083.jpeg)
+![Embedded image from page 18](assets/image-0083.jpeg)
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0084.jpeg)
+![Embedded image from page 18](assets/image-0084.jpeg)
 
 Page light grey purple  
 
@@ -915,11 +915,11 @@ Music a trap beat a lighter electronic track
 My first reel is done. Now a second one with the same beats about[my new topic].  
 
 
-![صورة مضمّنة من الصفحة 18](assets/image-0022.webp)
+![Embedded image from page 18](assets/image-0022.webp)
 
 Write the new script first: one sentence for each sentence of the old one, about the same number of syllables, with the key word in the same place. Then give me a table: new host, room, page color, three accent colors, fonts, photos and the collage page. Keep the beat sheet, the moves and the sound files, but put every sound on the new moves.
 
-### الصفحة 19
+### Page 19
 
 #### What wegot wrong  
 
@@ -952,9 +952,9 @@ Where two clips meet, a tool paints the pictures in between, so the cut turns in
 “At 17.7 s I can’t read ‘hard on purpose’, it’s lime on his white top.” “In the collage his mouth is late. Line the wide clip up by the words.”  
 
 
-![صورة مضمّنة من الصفحة 19](assets/image-0022.webp)
+![Embedded image from page 19](assets/image-0022.webp)
 
-### الصفحة 20
+### Page 20
 
 #### Before youpost it  
 
@@ -977,10 +977,10 @@ Look at the call. Same place on the first and on the last frame?
 Check what’s yours. Host, photos, words, fonts, sounds, music.  
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0087.jpeg)
+![Embedded image from page 20](assets/image-0087.jpeg)
 
 
-![صورة مضمّنة من الصفحة 20](assets/image-0088.jpeg)
+![Embedded image from page 20](assets/image-0088.jpeg)
 
 **Copying a prompt?**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Motion design & graphics / code and screen design
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the 22-second watch film was made: a drawing that turns into metal, a watch 
 *YOUR STARTER: ONE PROMPT, ONE FILE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -63,7 +63,7 @@ How the 22-second watch film was made: a drawing that turns into metal, a watch 
 
 03. **Python with skia and numpy for every frame, music written in code, ffmpeg. 60 fps, −14 LUFS, zero jumps between frames.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STARTER  
 
@@ -113,7 +113,7 @@ this guide is one of those asks.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE BLUEPRINT  
 
@@ -155,7 +155,7 @@ Start on a technical drawing of the watch with real dimensions that draws itself
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE BUILD  
 
@@ -195,14 +195,14 @@ The case side is a ring of small quads between the top and the bottom edge, each
 
 shaded by the light, so the edge never looks paper-thin.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
 #### Metal that catches the light.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.jpeg)
+![Embedded image from page 6](assets/image-0013.jpeg)
 
 
 ![POLISHED INDICES AND HANDS, EACH WITH A CREAM LUME INLAY](assets/image-0014.jpeg)
@@ -230,14 +230,14 @@ Each index and hand is drawn as two facets with a gradient along its length, plu
 
 thin edge line. That alone makes it look polished.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE MOVES  
 
 #### A camera that never stops.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.jpeg)
+![Embedded image from page 7](assets/image-0016.jpeg)
 
 EVERY SHOT IS A MOVE, AND THE BIG ONES LAND ON THE DROPS  
 
@@ -255,7 +255,7 @@ The note on v3: “much better, nicer graphics, more zoom movement”.v3 held it
 
 *NOW AT 3.45 S: MACRO ON THE DATE*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  EXPLODED + MACRO  
 
@@ -289,7 +289,7 @@ Each wheel turns at its true ratio to the one before (48:24 is ×2.0), and the b
 
 Depth of field where it helps.In the exploded view the glass and the movement go slightly soft and the dial stays sharp. On the macros a tilt-shift blur keeps the eye on one gear.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE COLOURWAYS  
 
@@ -327,7 +327,7 @@ The neighbours sit at offsets that scale with the main zoom, so the push into bl
 
 moves them out on its own.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE TIME-LAPSE  
 
@@ -369,7 +369,7 @@ Speed up time: 12 hours in 3 seconds. The light turns with the hour hand, night 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  BLUR + LIGHT  
 
@@ -403,7 +403,7 @@ shadows, a vignette.
 
 A fine film grain over everything, so the flat colours never look digital.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -433,7 +433,7 @@ places 51 sounds, mixed to −14 LUFS.
 
 screen from the first frame to the last.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

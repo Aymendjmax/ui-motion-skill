@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,12 +21,12 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the 3D ad in the reel you just watched was made, with no footage and no After Effects. With the prompts to run it with Claude.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -52,7 +52,7 @@ How the 3D ad in the reel you just watched was made, with no footage and no Afte
 
 04. **On a monitor in a night room, 78 sounds from the motion.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE PLAN  
 
@@ -95,7 +95,7 @@ Write a 12-second 3D ad for [brand] as beats with times: a hero object flies in,
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE BUILD  
 
@@ -127,7 +127,7 @@ A few frames at half size in seconds. Fix what looks wrong, then render all 696 
 
 Flipped around the ripple’s angle, squares land as diamonds. Flipped around the grid’s own axis, they land square.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE AD  
 
@@ -167,7 +167,7 @@ In Blender, from Python: a phone with rounded corners whose screen shows [image]
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE AD  
 
@@ -195,7 +195,7 @@ The flood and the lit tile measure (217, 123, 94) and (219, 125, 95). Light leve
 
 The dive lands 3 frames early. Those frames are all coral, so the stop is invisible.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE AD  
 
@@ -235,7 +235,7 @@ A grid of rounded tiles in [colour], riding a wave. A 3D word rises behind it. C
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE AD  
 
@@ -265,7 +265,7 @@ It slides left, and the name comes out from behind it letter by letter. The word
 
 *THE END CARD*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE DESK  
 
@@ -295,7 +295,7 @@ It drifts and leans in. The picture moves with the monitor’s plane, the room b
 
 *FINAL: CLEAN*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  SOUND + QA  
 
@@ -304,7 +304,7 @@ STEP 08 / 08  ·  SOUND + QA
 THE SOUND MAP: 78 SOUNDS IN 11.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **CLICKS**  
 
@@ -326,7 +326,7 @@ Exact frame count (696), 60 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

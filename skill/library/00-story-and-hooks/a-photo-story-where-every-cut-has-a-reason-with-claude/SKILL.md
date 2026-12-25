@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -33,9 +33,9 @@ Six spoken lines, six pictures, five cuts. Snow, a small plane and a letter carr
 1. final check*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
-### الصفحة 2
+### Page 2
 
 #### One line, one picture  
 
@@ -87,12 +87,12 @@ the landing*
 
 a line is spoken a cut 0 to 17.1 s
 
-### الصفحة 3
+### Page 3
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0009.jpeg)
+![Embedded image from page 3](assets/image-0009.jpeg)
 
 1. **A tiny story**
 
@@ -118,7 +118,7 @@ It works in a folder on your computer, writes the film as Python code and render
 
 Free. Claude writes the scene. Without it, post the vertical film on its own.
 
-### الصفحة 4
+### Page 4
 
 #### Six lines, 43 words  
 
@@ -168,20 +168,20 @@ Give me three versions, and for each sentence the one picture you see. If it isn
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### The same woman, every time  
 
 She’s in two pictures and on the stamp, and you know it’s her. The trick: one description, copied word for word into every prompt.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.jpeg)
+![Embedded image from page 5](assets/image-0010.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0011.jpeg)
+![Embedded image from page 5](assets/image-0011.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0012.jpeg)
+![Embedded image from page 5](assets/image-0012.jpeg)
 
 Same person: hair, eyes, freckles, jacket, scarf, cap. Always the same words, in the same order.  
 
@@ -205,7 +205,7 @@ Seen from the chest up in the lower half of the frame, looks straight into the c
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Letthreeof them move  
 
@@ -218,10 +218,10 @@ The pilot, the flight and the landing are real moving clips, made from the pictu
 *the pilot*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.jpeg)
+![Embedded image from page 6](assets/image-0014.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0015.jpeg)
+![Embedded image from page 6](assets/image-0015.jpeg)
 
 
 ![the flight](assets/image-0016.jpeg)
@@ -230,10 +230,10 @@ The pilot, the flight and the landing are real moving clips, made from the pictu
 *the flight*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0017.jpeg)
+![Embedded image from page 6](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0018.jpeg)
+![Embedded image from page 6](assets/image-0018.jpeg)
 
 
 ![the landing](assets/image-0019.jpeg)
@@ -242,10 +242,10 @@ The pilot, the flight and the landing are real moving clips, made from the pictu
 *the landing*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0020.jpeg)
+![Embedded image from page 6](assets/image-0020.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0021.jpeg)
+![Embedded image from page 6](assets/image-0021.jpeg)
 
 Give it the picture as the first frame.Then the clip starts exactly like your photo.  
 
@@ -271,7 +271,7 @@ Sound: [a steady warm propeller engine and wind], no music, no voice.
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Every wordon its moment  
 
@@ -325,17 +325,17 @@ Then listen with a second tool and tell me if any word sounds different from the
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Make the picturedo it  
 
 She says “snow swallowed the only road”, and the road goes. That’s two pictures: the same photo with the road and without it. A soft edge of snow rolls down between them.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.jpeg)
+![Embedded image from page 8](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0023.jpeg)
+![Embedded image from page 8](assets/image-0023.jpeg)
 
 
 ![1.0 s
@@ -350,7 +350,7 @@ She says “snow swallowed the only road”, and the road goes. That’s two pic
 2.4 s*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0025.jpeg)
+![Embedded image from page 8](assets/image-0025.jpeg)
 
 
 #### PROMPT 5: THE SECOND PICTURE
@@ -378,26 +378,26 @@ Works for any before and after: an empty room fills up, a wall gets painted, a d
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Let somethingwrite it  
 
 One word in the video deserves more than a caption. Here a tiny plane flies in and writes it in white smoke.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 
 #### PROMPT 7: THE WRITTEN WORD
@@ -431,23 +431,23 @@ At first the camera left while the plane was still writing. Nobody could read th
 
 So the plane starts earlier now, and there’s 0.34 s more silence after the sentence. The word stands there for half a second.
 
-### الصفحة 10
+### Page 10
 
 #### Cuts made ofthe story  
 
 Ask one question at every cut: what in this picture could carry me to the next one?  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0033.jpeg)
+![Embedded image from page 10](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0034.jpeg)
+![Embedded image from page 10](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0035.jpeg)
+![Embedded image from page 10](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.jpeg)
+![Embedded image from page 10](assets/image-0036.jpeg)
 
 ##### Snow wall  
 
@@ -457,16 +457,16 @@ Behind it, it’s a new
 day.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0037.jpeg)
+![Embedded image from page 10](assets/image-0037.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.jpeg)
+![Embedded image from page 10](assets/image-0038.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 ##### Pan right  
 
@@ -475,16 +475,16 @@ the little plane out
 of the frame.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0041.jpeg)
+![Embedded image from page 10](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0042.jpeg)
+![Embedded image from page 10](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0043.jpeg)
+![Embedded image from page 10](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0044.jpeg)
+![Embedded image from page 10](assets/image-0044.jpeg)
 
 ##### Going down  
 
@@ -493,16 +493,16 @@ peaks down to the
 lake.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0045.jpeg)
+![Embedded image from page 10](assets/image-0045.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0046.jpeg)
+![Embedded image from page 10](assets/image-0046.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0047.jpeg)
+![Embedded image from page 10](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0048.jpeg)
+![Embedded image from page 10](assets/image-0048.jpeg)
 
 ##### Map slides in  
 
@@ -529,17 +529,17 @@ stills of each.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Endinsidethe last picture  
 
 The camera dives into an empty letter until its paper fills the frame. Then the last word lands, and so does the stamp.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0049.jpeg)
+![Embedded image from page 11](assets/image-0049.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0050.jpeg)
+![Embedded image from page 11](assets/image-0050.jpeg)
 
 
 ![letters land the dive clean paper it lands postmark](assets/image-0051.jpeg)
@@ -548,10 +548,10 @@ The camera dives into an empty letter until its paper fills the frame. Then the 
 *letters land the dive clean paper it lands postmark*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0052.jpeg)
+![Embedded image from page 11](assets/image-0052.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0053.jpeg)
+![Embedded image from page 11](assets/image-0053.jpeg)
 
 5 times closer in 0.68 s.Nine in-between pictures per frame make the blur soft.  
 
@@ -576,7 +576,7 @@ very slow push in.
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Put itsomewhere  
 
@@ -624,14 +624,14 @@ Then put my film into the screen in Python: mix the lights per frame, let the fl
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### The musictells it too  
 
 A lone flute over the snowed-in village. The full orchestra opens on the first big shot of the plane. The last chord lands with the stamp.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-01.webp)
+![Vector figure from page 13](assets/diagram-page-013-01.webp)
 
 mix  
 
@@ -667,7 +667,7 @@ One fitting sound for every visible move, its loudest point where the move lands
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Now the whole film  
 
@@ -701,7 +701,7 @@ Look at the sheet of stills first.A sheet takes a minute, a render took us about
 
 ```
 
-### الصفحة 15
+### Page 15
 
 
 ![Before youpost it](assets/image-0057.jpeg)
@@ -710,7 +710,7 @@ Look at the sheet of stills first.A sheet takes a minute, a render took us about
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0058.webp)
+![Embedded image from page 15](assets/image-0058.webp)
 
 Sound off.Can you follow the story from the pictures and the words?  
 

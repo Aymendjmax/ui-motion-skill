@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 7-second pep talk on a dark stage: a host from Flow and Veo, a glitch into space, three travel cards and a sound on every move. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 7-second pep talk on a dark stage: a host from Flow and Veo, a glitch into spa
 
 **04.404 frames at 60 fps, −14 LUFS, lips checked against the voice in both host scenes.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. She keeps this pose the whole time: crossed 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  CAMERA  
 
@@ -125,7 +125,7 @@ STEP 02 / 10  ·  CAMERA
 ONE CAMERA FOR THE WHOLE PICTURE: ZOOM AND DRIFT PER FRAME  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **stage space stage end**  
 
@@ -167,7 +167,7 @@ Remove the small drift of my Veo take, then move the whole picture (host, chair,
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  STAGE  
 
@@ -176,7 +176,7 @@ STEP 03 / 10  ·  STAGE
 The reel opens on an orange wash over her. A pixel mosaic drains away, the stage comes up, and the line builds above her head.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.jpeg)
+![Embedded image from page 5](assets/image-0010.jpeg)
 
 
 ![›](assets/image-0011.jpeg)
@@ -262,14 +262,14 @@ The panel sits behind her cut-out, the words and plus signs in front, so the sta
 
 depth from the first frame.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SPACE  
 
 #### A glitch into space.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0020.jpeg)
+![Embedded image from page 6](assets/image-0020.jpeg)
 
 
 ![›](assets/image-0021.jpeg)
@@ -365,7 +365,7 @@ Photorealistic vertical 9:16 close-up in outer space. A big astronaut in a bulky
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  DROP  
 
@@ -374,7 +374,7 @@ STEP 05 / 10  ·  DROP
 The cut back to her lands on the beat drop at 3.97 s. Then the words build while two glowing swooshes trace around her.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0030.jpeg)
+![Embedded image from page 7](assets/image-0030.jpeg)
 
 
 ![›](assets/image-0031.jpeg)
@@ -460,7 +460,7 @@ Each swoosh leaves a short trail of pixels that fades behind it, so the eye foll
 
 the cards.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  CARDS  
 
@@ -510,7 +510,7 @@ Draw three travel cards in code at the sizes of the three card slots: a boarding
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  END  
 
@@ -574,7 +574,7 @@ The corner brackets from the stage scene come back, so the end looks like part o
 
 same reel.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  PALETTE  
 
@@ -585,7 +585,7 @@ The motion was designed in blue. One colour switch moves the whole reel to golde
 ONE SWITCH: EVERY BLUE BECOMES GOLDEN HOUR AT THE SAME LIGHTNESS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 **DESIGNED**  
 
@@ -621,7 +621,7 @@ Add one colour switch to my edit: map every blue, cyan and violet to a golden-ho
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  VOICE  
 
@@ -630,7 +630,7 @@ STEP 09 / 10  ·  VOICE
 THE NEW TAKE’S WORDS, MOVED ONTO THE OLD MOUTH: ONE SPEED PER WORD  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 You're  
 
@@ -756,7 +756,7 @@ Make a second Veo take of the same host, same first frame and voice, saying my n
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -765,7 +765,7 @@ STEP 10 / 10  ·  SOUND + QA
 71 SOUNDS, EACH ON SOMETHING YOU SEE, OVER OUR OWN 131 BPM BEAT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-04.webp)
+![Vector figure from page 12](assets/diagram-page-012-04.webp)
 
 **stage space stage end**  
 
@@ -799,7 +799,7 @@ Her voice is at least 10.6 dB over sounds and music at every word.
 
 Closed boots in every frame; every still here holds a closed-mouth frame of the same take.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

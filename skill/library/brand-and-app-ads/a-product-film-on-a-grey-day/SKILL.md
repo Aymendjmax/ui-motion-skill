@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Berry UI cards on a graphite monitor in a concrete room under soft grey light. B
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ Berry UI cards on a graphite monitor in a concrete room under soft grey light. B
 
 04. **No words spoken. A G-major track at 112 BPM and 150 UI effects, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -113,7 +113,7 @@ Help me plan an app launch film, 14 seconds. Break the app’s core flow into fo
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE MOTION  
 
@@ -151,7 +151,7 @@ Write a card renderer: each card gets a 4x4 transform (perspective, rotation x/y
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENES 01 + 02  
 
@@ -187,7 +187,7 @@ The reading bar ticks through 24 segments; the tick rises in pitch as it fills.
 
 Each line is swept and ticked in turn, the parsed card types its values, a check badge closes the scene.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 03 + 04  
 
@@ -236,7 +236,7 @@ Equal shares of $46.05 re-flow into by-item shares that still total $184.20.
 
 Three friends settle, the ring fills to $132.10, and the activity card logs who paid and when.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CUTS  
 
@@ -286,7 +286,7 @@ Audit the transitions: list each card change and its type. Swap any opacity fade
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE LOGO  
 
@@ -328,7 +328,7 @@ Shrink the app icon to 48 px and compare it with the system icons on a phone scr
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -372,7 +372,7 @@ Model a calm desk in Blender on an overcast day: concrete wall, soft window fill
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  OPENING + EDITOR  
 
@@ -418,7 +418,7 @@ shaded: the pull-out, 5 sub-frames per frame zoom
 
 While the camera moves fast, five sub-frames are averaged per frame: real motion blur, no smear added later.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE VERSIONS  
 
@@ -480,7 +480,7 @@ Turn this edit into five looks driven by one setting: per look an accent colour,
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -489,7 +489,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 150 SOUNDS OVER A 112 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -529,7 +529,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 864 FRAMES
 
 ##### Totals, shares and the payback checked against the receipt.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

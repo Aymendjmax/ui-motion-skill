@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Podcasts & talking-heads / talking heads
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a creator who was never filmed, five tal
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a creator who was never filmed, five tal
 
 04. **A portrait editor on a monitor in golden-hour light, with a laptop beside it. 154 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 13  ·  THE CAST  
 
@@ -99,7 +99,7 @@ Pick the straight-on one.Output 2 is closer and turned, so a word behind her wou
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 13  ·  THE TAKES  
 
@@ -129,7 +129,7 @@ The slim Black woman with short natural dark curls, small gold stud earrings and
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 13  ·  THE TAKES  
 
@@ -175,7 +175,7 @@ Lips close exactly where the voice stops, in all five clips.
 
 Picture and voice share one time map, so squeezing a pause never moves the lips off the words.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 13  ·  THE EDIT  
 
@@ -211,7 +211,7 @@ Each letter rises from below 0.045 s after the last one, with a small overshoot 
 
 On “cheap” the camera eases in to 1.14 in a third of a second instead of cutting, and the word fades into rose instead of butter.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 13  ·  THE EDIT  
 
@@ -257,7 +257,7 @@ A cream tag on white.The usual cut-out ate the price tag’s cream paper, so tha
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 13  ·  THE CARDS  
 
@@ -284,7 +284,7 @@ STEP 06 / 13  ·  THE CARDS
 THE SCENE MAP: 4 FACE SCENES, 3 CARDS, 1 PAGE, 26.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 **her: PHOTOS · CHEAP 1 flat SOFT 2 busy pills 3 no ADJUST page ticks · SELLING**  
 
@@ -309,7 +309,7 @@ BACKGROUNDS is too wide for the side layout, so card 2 stacks: number on top, th
 
 Down after card 1, up after card 2, down again after the page, so no return feels copied.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 13  ·  THE CARDS  
 
@@ -345,7 +345,7 @@ Both pages move together for half a second with motion blur at the middle. A fad
 
 The three ? coins from the opening come back on “three” and flip, 0.09 s apart, into butter ticks on “right”.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 13  ·  THE SCREEN  
 
@@ -383,7 +383,7 @@ Draw a slim portrait editor at 1440 x 2560 around my edit: a top bar, the progra
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 13  ·  THE SCREEN  
 
@@ -421,7 +421,7 @@ Every label box must fade in and out with its own text or icon, never on its own
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 13  ·  THE ROOM  
 
@@ -457,7 +457,7 @@ One warm spotlight behind a row of slats throws blind stripes across a sand wall
 
 Every frame, the monitor’s and the laptop’s average colour tint their own light pass, so the desk changes with the edit.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 13  ·  THE ROOM  
 
@@ -493,7 +493,7 @@ While the camera is in close, the player is drawn straight from the 720 x 1280 e
 
 “Comment CLAUDE for the full guide” fades in only once the monitor sits under it. In the first version it came in early and lay over the top of the screen.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 13  ·  THE SOUND  
 
@@ -504,7 +504,7 @@ A warm C-minor groove at 100 BPM runs the whole reel. Half a second before each 
 THE SOUND MAP: 154 SOUNDS ON A 100 BPM GROOVE, 26.6 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 14](assets/diagram-page-014-02.webp)
+![Vector figure from page 14](assets/diagram-page-014-02.webp)
 
 **GROOVE**  
 
@@ -536,7 +536,7 @@ On the first render, speech-to-text heard “For one” and “For three”: the
 
 A sound for every move, and every word stays at least 11.8 dB above the effects and the music. Loudness is measured after the limiter: −14 LUFS.
 
-### الصفحة 15
+### Page 15
 
 STEP 13 / 13  ·  PICTURE + SOUND  
 
@@ -574,7 +574,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 16
+### Page 16
 
 **RUN IT ALL WITH CLAUDE**  
 

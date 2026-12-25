@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Podcasts & talking-heads / talking heads
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one host image, four Veo takes, one voic
 *THE ONLY PICTURE WE STARTED FROM*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -65,7 +65,7 @@ White type with soft shadows, a prop that flies in, a clock, numbers, app screen
 
 **04**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 13  ·  GOOGLE FLOW  
 
@@ -109,7 +109,7 @@ A fitted black top gives a clean edge for the cut-out, so the type can go behind
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 13  ·  VEO  
 
@@ -155,7 +155,7 @@ the clean first frame. The last 0.45 s of every take is never used.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 13  ·  VOICE + CAMERA  
 
@@ -195,7 +195,7 @@ Convert all four takes to the voice of take 1 with Chatterbox and check each aga
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 13  ·  ROUND TWO  
 
@@ -249,14 +249,14 @@ Don't restyle the reel I sent: copy its look. Measure its fonts, sizes and posit
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 13  ·  FONTS  
 
 #### Measure the type, don't guess it.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 FITTED AGAINST THE REEL'S OWN FRAMES  
 
@@ -270,20 +270,20 @@ LIST Poppins Black Italic, 720 px for the number
 
 SHADOW a soft warm-brown shadow under all white type
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 13  ·  THE HOOK  
 
 #### A title, a prop, a pill.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.webp)
+![Embedded image from page 8](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 
 ![THE PROP, KEYED](assets/image-0023.webp)
@@ -337,7 +337,7 @@ Each title word fades in on its spoken word in 0.13 s, with a 7 px blur that cle
 
 Maroon at 58% over her, the words appearing on her voice.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 13  ·  TRANSITIONS  
 
@@ -378,7 +378,7 @@ A LIGHT BAND SLIDES IN FROM THE RIGHT, THE FRAME GOES WHITE, THE NEXT SECTION IS
 SECTIONS, TAKES AND WHITE-OUTS, 67 WORDS, 21.9 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **hook clock name 1 2 3 4 5 6 all pdf end**  
 
@@ -404,17 +404,17 @@ On the big changes: the clock, the list, take 3, “All in one chat”, take 4 a
 
 When one list item swaps for the next, only the light band passes.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 13  ·  BEHIND THE HEAD  
 
 #### A clock, then a name behind her.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0004.webp)
+![Embedded image from page 10](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0030.webp)
+![Embedded image from page 10](assets/image-0030.webp)
 
 
 ![THE CLOCK](assets/image-0031.webp)
@@ -462,20 +462,20 @@ At the cut to take 2 the picture racks from blur to sharp in 0.6 s; “I tell”
 
 lands big behind her head.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 13  ·  ITEMS 1-6  
 
 #### The list: number, circle, screen.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0036.webp)
+![Embedded image from page 11](assets/image-0036.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0037.webp)
+![Embedded image from page 11](assets/image-0037.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0038.webp)
+![Embedded image from page 11](assets/image-0038.webp)
 
 
 ![2 · CAPTIONS](assets/image-0039.webp)
@@ -523,7 +523,7 @@ Poppins Black Italic at 720 px, behind her shoulder.
 
 Clay, behind her head; it grows on item 1 and again at take 3.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 13  ·  SCREENS  
 
@@ -536,10 +536,10 @@ STEP 10 / 13  ·  SCREENS
 *1 · CUT*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0045.webp)
+![Embedded image from page 12](assets/image-0045.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0046.webp)
+![Embedded image from page 12](assets/image-0046.webp)
 
 
 ![2 · CAPTIONS](assets/image-0048.webp)
@@ -573,7 +573,7 @@ times are the real word times.
 
 Each screen slides down from the top in 0.3 s with a soft shadow.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 13  ·  THE END  
 
@@ -621,7 +621,7 @@ End on falling pages of the guide: give them a paper texture, tumble them in 3D 
 
 ```
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 13  ·  SOUND  
 
@@ -630,7 +630,7 @@ STEP 12 / 13  ·  SOUND
 THE SOUND MAP: 127 SOUNDS ON THE PICTURE, 21.9 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 14](assets/diagram-page-014-02.webp)
+![Vector figure from page 14](assets/diagram-page-014-02.webp)
 
 **FLASH**  
 
@@ -678,7 +678,7 @@ Put a sound on every move in the picture from the same timeline: whooshes for fl
 
 ```
 
-### الصفحة 15
+### Page 15
 
 STEP 13 / 13  ·  PICTURE + SOUND  
 
@@ -718,7 +718,7 @@ Compare every frame of the render with the next and list the biggest jumps. Anyt
 
 ```
 
-### الصفحة 16
+### Page 16
 
 **RUN IT ALL WITH CLAUDE**  
 

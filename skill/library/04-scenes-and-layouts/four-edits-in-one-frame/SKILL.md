@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: four small edits that play at the same t
 *An old clip*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: four small edits that play at the same t
 *FOUR TITLES BUILD AFTER THE DROP*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Four small edits play side by side in one 9:16 frame. No voice.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: four small edits that play at the same t
 
 04. **A house groove and 76 sounds, kept under the music.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE GRID  
 
@@ -61,7 +61,7 @@ STEP 01 / 10  ·  THE GRID
 The frame is a dark 1080 x 1920 page with four rounded cards. Each card is its own little reel, made at 540 x 960 and placed into its corner.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 **Four cards**  
 
@@ -85,7 +85,7 @@ Make a 9:16 frame, 1080 x 1920, with four rounded cards in a 2 x 2 grid (6 px ga
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CAST  
 
@@ -100,7 +100,7 @@ No new videos were made. Every person comes from AI clips made for earlier reels
 *A WIDE CLIP: THE SLICE WE KEPT TOP LEFT*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0007.webp)
+![Embedded image from page 4](assets/image-0007.webp)
 
 
 ![TOP RIGHT, USED WHOLE](assets/image-0008.webp)
@@ -122,7 +122,7 @@ No new videos were made. Every person comes from AI clips made for earlier reels
 
 24 frames become 60.The clips came out at 24 fps. Each one is turned into 60 fps with motion interpolation before anything else, so slides and zooms stay smooth.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE EDIT  
 
@@ -135,7 +135,7 @@ STEP 03 / 10  ·  THE EDIT
 *A FRAME OF THE CLIP HER CUT-OUT, IN EVERY FRAME*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0012.webp)
+![Embedded image from page 5](assets/image-0012.webp)
 
 01. **A cut-out in every frame**
 
@@ -155,7 +155,7 @@ Cut the person out of every frame of each clip and measure where the top of the 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -193,7 +193,7 @@ TYPE Satoshi Black stack, Instrument Serif Italic small words, Barlow Condensed 
 
 COLOUR rose 240, 80, 127 on a blue night set; the profile in black and white with a thin white rim
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -241,7 +241,7 @@ Same title animation in two cards: a small italic word over a big serif word, a 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -283,7 +283,7 @@ Bottom left: BRAND in teal with a soft glow, then cut to a white card with a slo
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE TIMING  
 
@@ -294,7 +294,7 @@ Four edits at once can turn into noise. The fix is timing: they build on their o
 **THE FOUR EDITS ON ONE CLOCK**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **TOP LEFT hook profile**  
 
@@ -316,7 +316,7 @@ The top left flashes into the profile, and both title cards cut to their walls o
 
 The bottom left cuts earlier and later (2.7 s and 5.2 s), so the grid is never still and the eye always has a new place to go.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
@@ -350,7 +350,7 @@ A pill in the centre of the frame: dark glass, a thin violet-to-blue edge, a sof
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -367,7 +367,7 @@ open
 900 Hz  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **HITS**  
 
@@ -389,7 +389,7 @@ Ticks for words, swishes for slides, air for focus pulls, a hit on every big lan
 
 The music dips for a third of a second at the four biggest hits. Loudness is measured after the limiter, until −14 LUFS.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -429,7 +429,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

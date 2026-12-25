@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -55,7 +55,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **A calm camera, warm film burns, 49 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -74,7 +74,7 @@ It is a clip of a long podcast episode. The full episode is on YouTube in 4K at 
 16:9, full frame. He sits right of centre, so every word lives in the free space on the left.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -86,7 +86,7 @@ Here is a clip from a podcast: [link]. Find the full episode, download it in 4K 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CUT  
 
@@ -120,7 +120,7 @@ Cut the pauses out of this clip. Put every cut inside a silence measured from th
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE LOOK  
 
@@ -154,7 +154,7 @@ serif: That's -> fulfillment | peace | joy pill: really hard band: present -> mo
 
 *THE LOOK*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE OPEN  
 
@@ -173,7 +173,7 @@ A cream band drops in behind him, his matte keeps him in front, and the opening 
 On “fulfillment, peace or joy” the shot shrinks into a frame on paper. A box marks each word, an orange curve runs behind.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
 ![THE HOOK, TYPED ON THE BAND](assets/image-0009.webp)
@@ -189,7 +189,7 @@ On “fulfillment, peace or joy” the shot shrinks into a frame on paper. A box
 
 **THE FRAME**
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE WORDS  
 
@@ -231,7 +231,7 @@ Fulfillment, peace, joy: big cream serif with a soft shimmer, the same each time
 
 *HIS MATTE*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE B-ROLL  
 
@@ -291,7 +291,7 @@ For each phrase I list, find a 4K stock clip that shows it literally. Measure th
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CAMERA + BURNS  
 
@@ -329,7 +329,7 @@ An organic light leak that peaks exactly on the cut and never washes out to whit
 
 *OUT, ON THE CUT*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -346,7 +346,7 @@ Soft typing under the hook, a shimmer on each serif word, a whoosh into each cli
 **THE SOUND MAP: 49 SOUNDS IN 22 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **TYPING**  
 
@@ -368,7 +368,7 @@ Keep the voice as it is. Add one quiet sound per visual event: typing for the ho
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -402,7 +402,7 @@ Each card draws itself at its scene’s start, so the two play side by side.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -421,7 +421,7 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY BLOCK OF TEXT, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 Every clip lands on its word, checked against the word times.  
 
@@ -435,7 +435,7 @@ Exact frame count (1073), 48 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

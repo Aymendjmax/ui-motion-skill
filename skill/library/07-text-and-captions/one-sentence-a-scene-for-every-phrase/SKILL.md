@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -21,16 +21,16 @@ vector_figure_crops: 3
 ##### with Claude  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 One person, one sentence. Her face when she talks about herself, a picture the moment she names something.  
 
 **11 prompts 2 reels, 1 method 4 mistakes**
 
-### الصفحة 2
+### Page 2
 
 #### One sentence, 11 scenes  
 
@@ -61,7 +61,7 @@ She says one sentence in 11 seconds, and the picture never sits still: three tim
 *fear in the face*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.jpeg)
+![Embedded image from page 2](assets/image-0007.jpeg)
 
 
 ![I’m gonna burn](assets/image-0008.jpeg)
@@ -96,7 +96,7 @@ She says one sentence in 11 seconds, and the picture never sits still: three tim
 *out of tune*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0013.jpeg)
+![Embedded image from page 2](assets/image-0013.jpeg)
 
 #### 11  
 
@@ -108,15 +108,15 @@ She says one sentence in 11 seconds, and the picture never sits still: three tim
 
 A phrase you could take a photo of gets that photo.
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0014.jpeg)
+![Embedded image from page 3](assets/image-0014.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0015.webp)
+![Embedded image from page 3](assets/image-0015.webp)
 
 1. **One sentence**
 
@@ -142,7 +142,7 @@ Whooshes, clicks and hits you have the rights to. The soft chords can be made by
 
 It writes the Python that cuts, draws and mixes every frame.
 
-### الصفحة 4
+### Page 4
 
 #### Split the sentence  
 
@@ -190,7 +190,7 @@ Here is my sentence: “[your sentence]”. Split it into phrases of 2 to 6 word
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### A host from Google Flow  
 
@@ -238,14 +238,14 @@ Then an 8-second Veo clip from that photo: she says exactly “[my sentence]”,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Cut on the voice  
 
 Every scene change sits on a word. Get the time of each word first, then build the picture on top of it.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **scared**  
 
@@ -291,7 +291,7 @@ Here is[voice.wav]with my sentence: “[my sentence]”. Find the start and end 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Theframe around it  
 
@@ -337,7 +337,7 @@ Draw one frame, 1080 x 1920. Background: [purple, a little lighter at the top]. 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Two fonts, one voice  
 
@@ -400,7 +400,7 @@ seconds.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A picture per phrase  
 
@@ -470,14 +470,14 @@ Write me[8]picture prompts for Nano Banana, one for each phrase in my list. All 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Each scenebecomes the next one  
 
 No hard cuts. Something in the old scene carries you into the new one, in about half a second.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0034.jpeg)
+![Embedded image from page 10](assets/image-0034.jpeg)
 
 
 ![A blurred push to the red card](assets/image-0035.jpeg)
@@ -486,10 +486,10 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *A blurred push to the red card*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0036.jpeg)
+![Embedded image from page 10](assets/image-0036.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0037.jpeg)
+![Embedded image from page 10](assets/image-0037.jpeg)
 
 
 ![The card shuts like eyelids](assets/image-0038.jpeg)
@@ -498,10 +498,10 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *The card shuts like eyelids*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0039.jpeg)
+![Embedded image from page 10](assets/image-0039.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 
 ![A pancake flies at the lens](assets/image-0041.jpeg)
@@ -510,10 +510,10 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *A pancake flies at the lens*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0042.jpeg)
+![Embedded image from page 10](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0043.jpeg)
+![Embedded image from page 10](assets/image-0043.jpeg)
 
 
 ![A paint stroke wipes over](assets/image-0044.jpeg)
@@ -522,7 +522,7 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *A paint stroke wipes over*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0045.jpeg)
+![Embedded image from page 10](assets/image-0045.jpeg)
 
 
 ![The canvas falls away](assets/image-0046.jpeg)
@@ -531,13 +531,13 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *The canvas falls away*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0047.jpeg)
+![Embedded image from page 10](assets/image-0047.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0048.jpeg)
+![Embedded image from page 10](assets/image-0048.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0049.jpeg)
+![Embedded image from page 10](assets/image-0049.jpeg)
 
 
 ![The singer folds into a window](assets/image-0050.jpeg)
@@ -546,7 +546,7 @@ No hard cuts. Something in the old scene carries you into the new one, in about 
 *The singer folds into a window*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0051.jpeg)
+![Embedded image from page 10](assets/image-0051.jpeg)
 
 
 #### PROMPT 7: THE CHANGES
@@ -558,7 +558,7 @@ Join my scenes without hard cuts. For every change use something from the scene:
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### End on a grid  
 
@@ -595,13 +595,13 @@ The last line says why. Four windows show the bad tries, then turn good one by o
 *Our first reel ends the same way, with faces:*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0056.jpeg)
+![Embedded image from page 11](assets/image-0056.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0058.jpeg)
+![Embedded image from page 11](assets/image-0058.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0059.jpeg)
+![Embedded image from page 11](assets/image-0059.jpeg)
 
 The grid tells the story again: pancakes, a sunset, a vase and a line for the singing. The viewer knows the bad ones, so the good ones read at once.  
 
@@ -617,7 +617,7 @@ Make the last scene: a 2 x 2 grid inside the card, “[because that’s how you 
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A sound for every move  
 
@@ -626,7 +626,7 @@ Everything that moves gets a sound, and soft held chords sit under it all. No so
 **voice**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **Whooshes**  
 
@@ -656,7 +656,7 @@ Make the sound for my reel. Voice: [voice.wav]. Sounds: the folder [sounds]. Lis
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Now all of it  
 
@@ -687,26 +687,26 @@ Render a small version first and check it frame by frame before you show it to m
 
 Be honest with yourself: the first try won’t be perfect. Ours wasn’t either. Pages 15 and 16 show what we had to fix.
 
-### الصفحة 14
+### Page 14
 
 #### Same edit, new topic  
 
 We made it twice. The method and the frame are the same, everything you look at is new.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0060.jpeg)
+![Embedded image from page 14](assets/image-0060.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0061.jpeg)
+![Embedded image from page 14](assets/image-0061.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0062.jpeg)
+![Embedded image from page 14](assets/image-0062.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0063.jpeg)
+![Embedded image from page 14](assets/image-0063.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0064.jpeg)
+![Embedded image from page 14](assets/image-0064.jpeg)
 
 
 ![First reel Second reel](assets/image-0065.jpeg)
@@ -715,10 +715,10 @@ We made it twice. The method and the frame are the same, everything you look at 
 *First reel Second reel*
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0066.jpeg)
+![Embedded image from page 14](assets/image-0066.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0067.jpeg)
+![Embedded image from page 14](assets/image-0067.jpeg)
 
 **Colours black, dark green, white purple, red, yellow**  
 
@@ -742,7 +742,7 @@ New sentence: “[my new sentence]”, about the same length. Colours: [purple, 
 
 Calculate all times again from the new voice. Then put both reels side by side and tell me where they still look too much alike.
 
-### الصفحة 15
+### Page 15
 
 #### What we gotwrong  
 
@@ -788,7 +788,7 @@ Every Veo clip of our first reel opened with a blink, and new takes did the same
 
 The prompt said hands still, but she lifted one and waved it. We took still hands from another moment of the same clip and put them in, frame by frame. Nothing else in the picture changed.
 
-### الصفحة 16
+### Page 16
 
 #### Two more mistakes  
 
@@ -805,7 +805,7 @@ One Veo clip spoke so slowly that, cut only in pauses, it came in 18 to 27 frame
 **0 s 8 s**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 16](assets/diagram-page-016-03.webp)
+![Vector figure from page 16](assets/diagram-page-016-03.webp)
 
 **few words**  
 
@@ -821,7 +821,7 @@ One Veo clip spoke so slowly that, cut only in pauses, it came in 18 to 27 frame
 
 The time, what’s wrong, what it should be.You don’t need more than that.
 
-### الصفحة 17
+### Page 17
 
 
 ![Before youpost it](assets/image-0074.jpeg)
@@ -830,7 +830,7 @@ The time, what’s wrong, what it should be.You don’t need more than that.
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0075.webp)
+![Embedded image from page 17](assets/image-0075.webp)
 
 Read along.Does every word appear exactly when you hear it?  
 

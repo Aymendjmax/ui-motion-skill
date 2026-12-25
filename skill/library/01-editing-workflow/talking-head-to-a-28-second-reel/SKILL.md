@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW TAKE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One idea, not five: hook, best tip, ending.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A visual every 2–4 seconds.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 06**  
 
@@ -85,7 +85,7 @@ final script.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 06**  
 
@@ -107,7 +107,7 @@ My raw video has [burned-in captions / a logo / background music]. Give me a ste
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 06**  
 
@@ -116,7 +116,7 @@ My raw video has [burned-in captions / a logo / background music]. Give me a ste
 2–5 words at a time. Small, light words — andone keyword per line, big, in a contrasting serif and one accent colour. Each word appears the moment it’s spoken: auto-transcripts are often 0.2–0.4 s off, so check the timing.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0005.webp)
+![Embedded image from page 5](assets/image-0005.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -128,7 +128,7 @@ Here's my final script with word timestamps. Split it into caption groups of 2-5
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 06**  
 
@@ -178,7 +178,7 @@ For each caption group, suggest one cutaway that shows the idea literally or as 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 06**  
 
@@ -207,7 +207,7 @@ Add it in the app at upload, so it’s licensed.
 
 1080×1920, 30 fps, about −14 LUFS.
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 06**  
 
@@ -231,7 +231,7 @@ Music licensed — or added in the app.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

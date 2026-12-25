@@ -12,7 +12,7 @@ vector_figure_crops: 5
 
 > Brand & commercial content / business and commercials
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one host image, two Veo clips, an editor
 *THE ONLY PICTURE WE STARTED FROM*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -63,7 +63,7 @@ Around it: an editor drawn in code on a monitor in a 3D room, an edit-style scor
 
 **04**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 13  ·  GOOGLE FLOW  
 
@@ -109,7 +109,7 @@ later in step 07.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 13  ·  VEO  
 
@@ -157,7 +157,7 @@ of 471 (7.33 s).
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 13  ·  THE VOICE  
 
@@ -168,7 +168,7 @@ Every Veo clip invents its own voice. Chatterbox voice conversion turns take 2 i
 TAKE 1: HOW FAR HER LIPS OPEN VS THE LOUDNESS OF HER VOICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 0 s
 7.9 s
@@ -198,7 +198,7 @@ Convert the speech of both clips to the voice of clip 1 with Chatterbox, two see
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 13  ·  CUT-OUT  
 
@@ -242,7 +242,7 @@ Interpolate both takes to 60 fps, cut her out with RVM on the GPU, one matte per
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 13  ·  THE EDIT  
 
@@ -251,7 +251,7 @@ STEP 05 / 13  ·  THE EDIT
 NINE BEATS ON TWO TAKES, 40 WORDS, 13.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 **1 2 3 4 5 6 7 8 9**  
 
@@ -272,7 +272,7 @@ push flash to silhouette glide drift on
 **THE CAMERA INSIDE THE EDIT: ZOOM PER FRAME**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-03.webp)
+![Vector figure from page 7](assets/diagram-page-007-03.webp)
 
 1.4  
 
@@ -300,7 +300,7 @@ frame. Now the camera moves her and the type is drawn after it, at its own size,
 
 pinned to her head.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 13  ·  BEATS 1-3  
 
@@ -342,7 +342,7 @@ Open in black and white with a brand-colour disc behind her and a short glitch. 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 13  ·  BEATS 4, 5, 8  
 
@@ -392,20 +392,20 @@ On the question, cut to her silhouette: fill the matte flat on the brand colour 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 13  ·  BEATS 6, 7, 9  
 
 #### Question marks and post cards.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0019.webp)
+![Embedded image from page 10](assets/image-0019.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0005.webp)
+![Embedded image from page 10](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0020.webp)
+![Embedded image from page 10](assets/image-0020.webp)
 
 
 ![6 · PEOPLE](assets/image-0021.webp)
@@ -432,10 +432,10 @@ STEP 08 / 13  ·  BEATS 6, 7, 9
 *SIX CAFÉ PHOTOS FROM NANO BANANA, ONE PROMPT EACH*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0024.webp)
+![Embedded image from page 10](assets/image-0024.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0026.webp)
+![Embedded image from page 10](assets/image-0026.webp)
 
 **01.3D, in three sizes**  
 
@@ -457,14 +457,14 @@ Square photo for an Instagram post of a small specialty coffee shop: a latte wit
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 13  ·  THE SCREEN  
 
 #### An editor in code, on a monitor in 3D.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0027.webp)
+![Embedded image from page 11](assets/image-0027.webp)
 
 
 ![ROOM, SCREEN OFF](assets/image-0028.webp)
@@ -496,7 +496,7 @@ Rendered once in Blender, relit every frame by the screen's average colour, with
 
 push from frame 0 to the end.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 13  ·  THE SCORE  
 
@@ -517,7 +517,7 @@ DUCK the music dips 10.5 dB under every word
 OUR SCORE: 136 BPM HALF-TIME IN C MINOR, 13.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-04.webp)
+![Vector figure from page 12](assets/diagram-page-012-04.webp)
 
 drop 3.88 s re-drop 10.54 s  
 
@@ -551,7 +551,7 @@ Write an edit-style trap score: 136 BPM half-time in C minor, a bell motif, kick
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 13  ·  SOUND DESIGN  
 
@@ -560,7 +560,7 @@ STEP 11 / 13  ·  SOUND DESIGN
 THE SOUND MAP: 106 SOUNDS ON THE PICTURE, 13.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-05.webp)
+![Vector figure from page 13](assets/diagram-page-013-05.webp)
 
 **PUSH**  
 
@@ -610,17 +610,17 @@ Design a sound for every move from the same word list: synthesize them, don't st
 
 ```
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 13  ·  TRIALS  
 
 #### Five more looks, zero new clips.  
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0031.webp)
+![Embedded image from page 14](assets/image-0031.webp)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0032.webp)
+![Embedded image from page 14](assets/image-0032.webp)
 
 
 ![B · MAGENTA](assets/image-0033.webp)
@@ -658,7 +658,7 @@ ROOM wall, lamp and glow colour, blinds on or off, the wood
 
 HOOK a new first line above the monitor
 
-### الصفحة 15
+### Page 15
 
 STEP 13 / 13  ·  PICTURE + SOUND  
 
@@ -699,7 +699,7 @@ Compare every frame of the render with the next and list the biggest jumps. Anyt
 
 ```
 
-### الصفحة 16
+### Page 16
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: eight lines in one AI narrator voice, ni
 *ONE OF NINE PICTURES*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: eight lines in one AI narrator voice, ni
 
 **04.54 sounds and a D-major score with a break, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -72,7 +72,7 @@ Copy the shape of an edit, not its words. The reel we liked ran one narrator ove
 EIGHT LINES, EIGHT SCENES + A CARD, 52 WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **clarity drop order film beat moon voice frame end**  
 
@@ -112,7 +112,7 @@ Write an 8-line voiceover, under 19 seconds, on one idea: [your idea]. Line 1 na
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE VOICE  
 
@@ -123,7 +123,7 @@ Chatterbox reads each line in one cloned male voice, two to four times. Speech-t
 THE PICTURE LEADS THE VOICE BY 0.22 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-02.webp)
+![Vector figure from page 4](assets/diagram-page-004-02.webp)
 
 **clarity drop order**  
 
@@ -160,7 +160,7 @@ Read each line 3 times with Chatterbox in this voice [ref.wav]. Transcribe every
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE PICTURES  
 
@@ -204,7 +204,7 @@ The dancer wears fitted rust silk and closed dance shoes, the café photo is war
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  ONTO THE PAPER  
 
@@ -242,7 +242,7 @@ These pictures are on white. Measure the backdrop from the borders, blur its bri
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  SCENE 1  
 
@@ -286,7 +286,7 @@ The first render faded it in, so frame 1 was blank paper, a bad thumbnail. Now i
 
 Corner brackets shrink onto the glass sphere and count up to FOCUS LOCKED as “Clarity” lands letter by letter.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  SCENES 2 + 3  
 
@@ -322,7 +322,7 @@ Scattered clips slide into three tracks between “settles” and “order”, a
 
 The music stops right after “order”, so the next line lands alone.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  SCENE 4  
 
@@ -359,7 +359,7 @@ graded café photo behind it. The label flips with it.
 
 The beat comes back with a hit as this scene slides in, after a riser through the break.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  SCENES 5–8  
 
@@ -401,7 +401,7 @@ The beat goes half-time, dust drifts, “Nothing forced.” types slower, then t
 
 A gold hairline draws under “honest voice.”. A dark panel lifts into a split and “final cut” writes itself over the dancer on “earning”.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE TRANSITIONS  
 
@@ -461,7 +461,7 @@ Covers, pushes, a slanted rust band and a whip all show the old and the new scen
 
 Each slide gets motion blur from how far it moves in one frame: sharp when slow, streaked at its fastest.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE MONITOR  
 
@@ -506,7 +506,7 @@ Dark walnut slats, low amber light through the window, an opal globe lamp. The s
 
 “Comment CLAUDE for the full guide” sits about 40 px over the monitor’s top edge, never on the edit.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -515,7 +515,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 54 SOUNDS AND A SCORE IN 21.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 **AIR**  
 
@@ -542,7 +542,7 @@ the beat stops after “order” and drops back in on the phone
 THE WORD CHECK: EVERY WORD OVER THE REST BY 5.1 DB OR MORE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-04.webp)
+![Vector figure from page 13](assets/diagram-page-013-04.webp)
 
 30  
 
@@ -560,7 +560,7 @@ dB of voice over music + effects, per word (300 Hz–4 kHz) lowest: “It's” 5
 
 ##### −14 LUFS, true peak −1.4 dBTP. No sound on a word.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,14 +25,14 @@ ETHERON STUDIO  ·  FREE GUIDE
 *TWO OF THE FOUR OTHER LOOKS*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.webp)
+![Embedded image from page 1](assets/image-0003.webp)
 
 How the 10-second reel you just watched was made, plus four more looks from the same pipeline. No camera, no After Effects. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A backlit silhouette says “check this out” while the words land on an arc ar
 
 03. **Her laptop runs our editor, her phone comments CLAUDE. 613 frames at 60 fps, −14 LUFS, and four more looks at the end.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE SCRIPT  
 
@@ -81,7 +81,7 @@ A hook, a claim, the proof, the ask. Each line gets one picture, and no two line
 FOUR LINES, FOUR SHOTS: EVERY CUT LANDS JUST BEFORE A LINE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **hook paper laptop phone**  
 
@@ -116,7 +116,7 @@ Write a 10-second voice-over in four lines: a three-word hook, one claim about w
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  FLOW  
 
@@ -164,7 +164,7 @@ Photorealistic vertical 9:16 film still. A slim woman with a sharp, glossy jet-b
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE HOOK  
 
@@ -234,7 +234,7 @@ Turn the silhouette still into a violet duotone. Put “check”, “this” and
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  VEO  
 
@@ -273,16 +273,16 @@ into them. Fingers and hair stay in front, because only green is replaced.
 A shoulder over the corner.In one of the looks her shoulder hid the lower left corner, and the corners jumped 23 px (red). Fix: corners from the four straight edges, plus a smooth path through time (green).  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0021.webp)
+![Embedded image from page 6](assets/image-0021.webp)
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE PAPER  
 
 #### A front page printed in code.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0022.webp)
+![Embedded image from page 7](assets/image-0022.webp)
 
 
 ![RISING, OUT OF FOCUS](assets/image-0023.webp)
@@ -312,14 +312,14 @@ then the focus racks from her eyes to the headline.
 
 The highlighter swipes “From a single prompt” while she says “single prompt”.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  LAPTOP  
 
 #### The editor on her laptop.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0025.webp)
+![Embedded image from page 8](assets/image-0025.webp)
 
 
 ![PUSH IN](assets/image-0026.webp)
@@ -349,7 +349,7 @@ Export lights up on “All of it.”
 
 24 small frames of our own hook loop in the Program window.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  PHONE  
 
@@ -395,7 +395,7 @@ Put a comment sheet on the phone's green screen. Type CLAUDE in the field while 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  VOICE  
 
@@ -431,7 +431,7 @@ Make two Chatterbox takes of every line from my reference voice. Transcribe each
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  SOUND  
 
@@ -440,7 +440,7 @@ STEP 09 / 11  ·  SOUND
 ONE GROOVE AT 137.8 BPM THAT NEVER RESTARTS, EFFECTS ON EVERY MOVE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 beats  
 
@@ -469,23 +469,23 @@ A sound for every move: a blip per word, marker squeaks, paper flutter, keys, st
 
 The music ducks 10.5 dB under the voice. The mix sits at −14 LUFS.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  TRIAL LOOKS  
 
 #### Four more looks, one pipeline.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0032.webp)
+![Embedded image from page 12](assets/image-0032.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0033.webp)
+![Embedded image from page 12](assets/image-0033.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0034.webp)
+![Embedded image from page 12](assets/image-0034.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0035.webp)
+![Embedded image from page 12](assets/image-0035.webp)
 
 
 ![PODCAST CLIPS](assets/image-0036.webp)
@@ -529,7 +529,7 @@ Playfair Black Italic  ·  140.7 BPM, E-flat minor
 
 Each look is one small settings file: palette, font, headline, editor labels, voice, key and tempo. The code stays the same. The cheapest way to make looks: keep the main clips and change only the settings.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -557,7 +557,7 @@ When she is close to the phone, “comment” goes left and “CLAUDE” right, 
 
 letter covers her face.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

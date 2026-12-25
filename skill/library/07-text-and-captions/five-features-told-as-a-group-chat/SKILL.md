@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,27 +25,27 @@ ETHERON STUDIO  ·  FREE GUIDE
 *EVERY BUBBLE LANDS ON A BEAT*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 How the group-chat reel was made: the timing of an edit that works, paper drawn in code, hand-cut bubbles, Claude screens on cards, torn-paper cuts and new music on the same beat. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 51 seconds. Five features, one chat.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.webp)
+![Embedded image from page 2](assets/image-0003.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.webp)
+![Embedded image from page 2](assets/image-0006.webp)
 
 
 ![THE QUESTION](assets/image-0007.webp)
@@ -87,7 +87,7 @@ Five things Claude does now, each told as a group-chat moment: edit a sent promp
 
 **03.3060 frames at 60 fps, −14 LUFS, 155 sounds and a “Comment CLAUDE” pill from the first frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  TIMING  
 
@@ -98,7 +98,7 @@ Pick an edit whose rhythm works and write down when everything happens: each bub
 EVERY MOMENT ON THE COPIED TIMING, 36 ENTRANCES IN 51 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **A B edit mode C publish a link D find an old chat E real slides F projects scene**  
 
@@ -132,7 +132,7 @@ Find every entrance in this edit by frame differences: bubbles, cards, taps, zoo
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  STORY  
 
@@ -192,7 +192,7 @@ Write five group-chat moments, one per scene, each showing one real Claude featu
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  BACKGROUNDS  
 
@@ -250,7 +250,7 @@ Draw five 1080x1920 paper backgrounds in numpy: apricot with white dots, cream g
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  BUBBLES  
 
@@ -308,7 +308,7 @@ Draw chat bubbles in skia with a thick hand-cut border. Each one fades in, slide
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  UI  
 
@@ -339,10 +339,10 @@ STEP 05 / 10  ·  UI
 *3.60 S*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0027.webp)
+![Embedded image from page 7](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0028.webp)
+![Embedded image from page 7](assets/image-0028.webp)
 
 SCREEN AT 100%: TOO SMALL ON A PHONE THE SAME CARD, SCREEN AT 125%  
 
@@ -356,7 +356,7 @@ The Claude-style screen is drawn at 1.15–1.25× inside the same card, so its t
 
 matches the chat bubbles.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  MOMENTS  
 
@@ -412,23 +412,23 @@ Add a hand-drawn cursor that eases onto the Edit row, dips when it presses and o
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CUTS  
 
 #### Torn paper between scenes.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.webp)
+![Embedded image from page 9](assets/image-0032.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.webp)
+![Embedded image from page 9](assets/image-0033.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0034.webp)
+![Embedded image from page 9](assets/image-0034.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0035.webp)
+![Embedded image from page 9](assets/image-0035.webp)
 
 
 ![21.92 S](assets/image-0036.webp)
@@ -470,7 +470,7 @@ Three sine waves plus a little noise, so no two tears look the same.
 
 A soft shadow, a fibre rim in the new paper’s colour, 0.20–0.28 s with a rip under it.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  MUSIC  
 
@@ -479,7 +479,7 @@ STEP 08 / 10  ·  MUSIC
 117 BPM, THE FIRST BEAT AT 0.095 S, AND EVERY ENTRANCE ON THE GRID  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 bars  
 
@@ -519,7 +519,7 @@ Find the tempo and the first beat of this edit's music. Write a new track on the
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -528,7 +528,7 @@ STEP 09 / 10  ·  SOUND
 155 SOUNDS IN SIX FAMILIES, ONE FOR EACH KIND OF EVENT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 chat 25  
 
@@ -554,7 +554,7 @@ Each transition has its own whoosh, each tap its own click.
 
 −14 LUFS, true peak −2.2 dB.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -592,7 +592,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, 3060 FRAMES
 
 a planned cut or tear
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

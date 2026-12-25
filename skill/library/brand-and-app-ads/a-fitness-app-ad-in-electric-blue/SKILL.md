@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A home-training app ad: narrated, animated in electric blue and violet, and play
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A home-training app ad: narrated, animated in electric blue and violet, and play
 *THE OPENING DONE, ON THE CARD*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **From a month of skipped sessions to a 20-minute plan for today, in nine narrated lines.**
 
@@ -50,7 +50,7 @@ A home-training app ad: narrated, animated in electric blue and violet, and play
 
 03. **The darkest studio of the five: near-black blue walls, a dark desk and a blue glow.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE SCRIPT  
 
@@ -88,7 +88,7 @@ Write nine narrator lines for a home-workout app, one per scene: question, the m
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE VOICE  
 
@@ -116,7 +116,7 @@ Three new takes of just those two lines, scored again; the clean ones replaced t
 
 Check what you hear.Text-to-speech can add a word that isn't in the script. Comparing a transcript of every take with the script catches it before any animation is timed to it.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SCENES  
 
@@ -178,7 +178,7 @@ JOINS The stat flashes in, paper scenes push, the dark ones cut through black, t
 
 TYPE Urbanist Black for the key words, Inter Tight for everything else
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE CARD  
 
@@ -212,14 +212,14 @@ The cursor glides in and presses Start once the narrator is done, then a tick: D
 
 A spring, not a slide.The card rises on a damped spring, so it overshoots slightly and settles, which reads as a physical object.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE ROOM  
 
 #### Darker, bluer.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL  
 
@@ -237,7 +237,7 @@ RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL
 
 Low light, strong screen.With almost no light on the walls, the monitor carries the room. Its light is a separate pass, tinted every frame by the colour on screen.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE MONITOR  
 
@@ -263,7 +263,7 @@ The laptop shows Claude Code writing the scenes, with a green tick as each one r
 
 *THE LAPTOP: CLAUDE CODE WRITING THE AD'S SCENES*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -315,7 +315,7 @@ Between moves the zoom keeps creeping slowly, so the frame never sits dead still
 
 Every move lasts 0.8-1.2 s with a smootherstep ease, so it starts and stops softly.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -326,7 +326,7 @@ The fastest score of the five: four semitones above trial one at 110 BPM, with t
 ALL 98 SOUND EFFECTS, BY KIND  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 music drops out end card  
 
@@ -356,7 +356,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1572 FRAMES (0-255)
 
 ##### Both retaken lines transcribe correctly in the final mix.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

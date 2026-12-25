@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: a creator who was never filmed, four tal
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE 16:9 EDIT](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: a creator who was never filmed, four tal
 
 *THE 16:9 EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -67,7 +67,7 @@ How the reel you just watched was made: a creator who was never filmed, four tal
 
 04. **Every panel reads real data from the edit. 153 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  THE CAST  
 
@@ -99,7 +99,7 @@ Put the hands where the clips need them.Every clip starts from this frame, so ha
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  THE TAKES  
 
@@ -141,7 +141,7 @@ The slim Brazilian woman with long voluminous dark-brown curly hair, in the fitt
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  THE TAKES  
 
@@ -154,7 +154,7 @@ Take 4 sounded perfect, but on “referral” her lips barely moved for almost h
 “referral”: lips barely part the full page covers this  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 someone buys ask referral month  
 
@@ -185,7 +185,7 @@ Check lips against voice on every take. Wherever a word is said with frozen lips
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  THE FRAME  
 
@@ -225,17 +225,17 @@ Stack three full-width panels in 1080 x 1920: the original take, my 16:9 edit, a
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  THE EDIT  
 
 #### Numbers behind her head.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
 
 ![HER MATTE, EVERY FRAME](assets/image-0014.webp)
@@ -265,7 +265,7 @@ At first the 10 hid behind her. Making it 640 px tall lets the digits stand out 
 
 The 10 counts up from “first” to “customers”, a tick on every number. The strike through SALES PITCH lands on “pitch”, in front of her.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  THE EDIT  
 
@@ -301,7 +301,7 @@ On “here’s exactly” THE EXACT PLAN appears and three emerald circles pop i
 
 *BACK ON HER: STEP 01*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  THE EDIT  
 
@@ -337,7 +337,7 @@ Back on her, “What I do” slides in from the left on “what” and “Who it
 
 *THE SAME PHONE LATER: HER REELS GRID*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  THE EDIT  
 
@@ -367,7 +367,7 @@ On “showing” the page slides to a phone with her reels grid, the view counts
 
 On “people buy” the page turns night green and a line draws itself from week 1 to week 4. It reaches the top on “weeks” and a + SALE chip lands on its tip.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE EDIT  
 
@@ -380,7 +380,7 @@ STEP 09 / 12  ·  THE EDIT
 *$ ON “BUYS”*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0025.webp)
+![Embedded image from page 11](assets/image-0025.webp)
 
 
 ![THE REFERRAL PAGE](assets/image-0026.webp)
@@ -398,14 +398,14 @@ Buyer, you, then +1 referral: three faces joined by moving dashed arrows, and th
 
 On “and those ten” her frame eases into a rounded card and ten faces fly in from outside and dock in a ring, while 10/10 CUSTOMERS counts up.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE FRAME  
 
 #### A timeline that is the edit.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 01. **Clips from the edit**
 
@@ -425,7 +425,7 @@ The playhead holds at 38 % of the width while 8 seconds of timeline scroll under
 
 *AT THE END, THE TIMECODE TURNS INTO THE ASK*
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  THE SOUND  
 
@@ -436,7 +436,7 @@ A bright 112 BPM bed in A major sits low under her voice and fills out on the gr
 THE SOUND MAP: 153 SOUNDS ON A 112 BPM BED, 27.4 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **WHOOSH**  
 
@@ -466,7 +466,7 @@ Paper flutter under the banknotes, a tick per number on the counters, a quick se
 
 Every word stays well above the effects and the music, and loudness is measured after the limiter, until −14 LUFS.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  PICTURE + SOUND  
 
@@ -504,7 +504,7 @@ Run speech-to-text on the final render, flag every frame jump that is not a plan
 
 ```
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

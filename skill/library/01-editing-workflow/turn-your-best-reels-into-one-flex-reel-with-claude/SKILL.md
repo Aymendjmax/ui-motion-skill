@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 Etheron Studio  ·  Claude guide  
 
@@ -21,10 +21,10 @@ Etheron Studio  ·  Claude guide
 A glowing title, a beat drop and three of your own reels side by side, framed on your brand page. 9.7 seconds, every move made with Claude.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 Made landscape, posted vertical: the whole video sits in a frame on a purple page, so the feed never shows black bars.  
 
@@ -34,7 +34,7 @@ Made landscape, posted vertical: the whole video sits in a frame on a purple pag
 
 1 final check
 
-### الصفحة 2
+### Page 2
 
 #### Two parts, one drop  
 
@@ -57,19 +57,19 @@ drop 2.83 s](assets/image-0003.jpeg)
 drop 2.83 s*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 Build it landscape: 1920 x 1080, 60 frames per second, 582 frames.Three vertical reels fit side by side. At the end it goes into a frame on a vertical page (page 9).
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.jpeg)
+![Embedded image from page 3](assets/image-0005.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 1. **Your finished reels**
 
@@ -91,7 +91,7 @@ A top-down desk for the title, two page colors and one bright accent.
 
 It works in a folder on your computer, cuts the reels, draws everything and renders the video.
 
-### الصفحة 4
+### Page 4
 
 #### A title thatlands  
 
@@ -149,32 +149,32 @@ Letters tumble in one by one, 18 ms apart, each landing in about 0.27 seconds wi
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Pick yourbest seconds  
 
 Seven of our reels share three columns. Each one starts where something is already happening.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0012.jpeg)
+![Embedded image from page 5](assets/image-0012.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0013.jpeg)
+![Embedded image from page 5](assets/image-0013.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0014.jpeg)
+![Embedded image from page 5](assets/image-0014.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0015.jpeg)
+![Embedded image from page 5](assets/image-0015.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0016.jpeg)
+![Embedded image from page 5](assets/image-0016.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0017.jpeg)
+![Embedded image from page 5](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0018.jpeg)
+![Embedded image from page 5](assets/image-0018.jpeg)
 
 Mix the kinds.Talking heads next to posters and illustrations. Neighbors never share a color.  
 
@@ -196,23 +196,23 @@ Watch each reel and suggest the best start time: something already moving, a wor
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Everything onthe drop  
 
 At 2.83 seconds the song hits. Three reels slide up from below, one after the other, and cover the title.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0019.jpeg)
+![Embedded image from page 6](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0020.jpeg)
+![Embedded image from page 6](assets/image-0020.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0021.jpeg)
+![Embedded image from page 6](assets/image-0021.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0022.jpeg)
+![Embedded image from page 6](assets/image-0022.jpeg)
 
 
 ![2.55 s
@@ -223,7 +223,7 @@ the middle reel starts rising from below](assets/image-0023.jpeg)
 the middle reel starts rising from below*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0024.jpeg)
+![Embedded image from page 6](assets/image-0024.jpeg)
 
 2.83 s
 middle reel lands, on the hit  
@@ -252,7 +252,7 @@ They slide up from below the frame and land in 0.28 seconds with a soft stop: mi
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### One reelat a time  
 
@@ -276,16 +276,16 @@ right
 *Push up*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0026.jpeg)
+![Embedded image from page 7](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0027.jpeg)
+![Embedded image from page 7](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0028.jpeg)
+![Embedded image from page 7](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0029.jpeg)
+![Embedded image from page 7](assets/image-0029.jpeg)
 
 
 ![Dissolve](assets/image-0030.jpeg)
@@ -294,16 +294,16 @@ right
 *Dissolve*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0031.jpeg)
+![Embedded image from page 7](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0032.jpeg)
+![Embedded image from page 7](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0033.jpeg)
+![Embedded image from page 7](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0034.jpeg)
+![Embedded image from page 7](assets/image-0034.jpeg)
 
 Four kinds of change: push up, slide left, blur dissolve, push down. 0.4 seconds each, always on a beat.  
 
@@ -321,14 +321,14 @@ Each change happens on a beat and lasts 0.4 s. Never two columns at the same tim
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### A sound forevery move  
 
 One song with a clear drop, and 14 short sounds, each one sitting on something you see.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-01.webp)
+![Vector figure from page 8](assets/diagram-page-008-01.webp)
 
 mix  
 
@@ -360,7 +360,7 @@ Start the song so its drop lands exactly when the reels land, at[2.83]s. Keep it
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Frame it forthe feed  
 
@@ -400,7 +400,7 @@ Page: a diagonal gradient from[#6F3CE6]to[#2044F0], darkened to two thirds, soft
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Now the whole reel  
 
@@ -433,7 +433,7 @@ Say no to the plan if it’s boring.Moving one clip is quick. Re-rendering a fin
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Three thingswe fixed  
 
@@ -454,13 +454,13 @@ Asked for a purple background, we first turned the reels into cards on a purple 
 *3 Every frame read*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0038.jpeg)
+![Embedded image from page 11](assets/image-0038.jpeg)
 
 One clip ended on a price counter caught mid-count. Frozen, it looked like a price nobody wants to see. We moved its window so it ends before the counter.  
 
 Ask Claude to look, not only to build.“Read every word on screen in these frames” finds things you stop seeing after the tenth playback.
 
-### الصفحة 12
+### Page 12
 
 
 ![Before youpost it](assets/image-0039.jpeg)
@@ -469,7 +469,7 @@ Ask Claude to look, not only to build.“Read every word on screen in these fram
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0006.webp)
+![Embedded image from page 12](assets/image-0006.webp)
 
 Watch it on your phone.No black above or below? Can you read the line under the video?  
 

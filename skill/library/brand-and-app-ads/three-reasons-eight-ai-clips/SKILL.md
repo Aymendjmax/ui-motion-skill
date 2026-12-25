@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a creator who was never filmed, eight ta
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a creator who was never filmed, eight ta
 
 04. **The raw clip plays in the Source panel the whole time. 162 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -99,7 +99,7 @@ Fix one thing, keep the rest.The square neckline looked wrong, so output 2 went 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE TAKES  
 
@@ -112,7 +112,7 @@ THE LIP CHECK (CLIP 1): LIPS OPEN WHERE THE VOICE IS
 frame 178  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 lip gap (MediaPipe)
 voice energy
@@ -138,7 +138,7 @@ The slim woman with warm tan skin, a sleek high dark-brown ponytail and small go
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE TAKES  
 
@@ -186,7 +186,7 @@ Check what the edit covers too: the raw clip on the monitor shows everything.
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -224,7 +224,7 @@ Cream at the top, lime in the middle, dark green at the foot, so the bottom of t
 
 A matte for every frame, on the GPU.The cut-out model runs on the graphics card, about 8 seconds per clip, so all eight takes are cut out at full size.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -272,7 +272,7 @@ Glossy stylized 3D icon render, square 1:1. One target with an arrow in the bull
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PAGES  
 
@@ -285,7 +285,7 @@ STEP 06 / 10  ·  THE PAGES
 *A GLOW BLOOMS OVER HER*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0004.webp)
+![Embedded image from page 8](assets/image-0004.webp)
 
 
 ![A FLARE BRINGS HER BACK](assets/image-0019.webp)
@@ -317,7 +317,7 @@ Three number pages: cream centre, soft green edge. The number rises, a small ita
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGES  
 
@@ -344,7 +344,7 @@ STEP 07 / 10  ·  THE PAGES
 THE SCENE MAP: 8 FACE SCENES, 5 PAGES, 50.0 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **hook 1 visitor why 2 2 sec pills 3 fix**  
 
@@ -364,7 +364,7 @@ cut
 
 “Like a…” cuts to a page where four white pills slide in on each tool, each with a line icon in a lime disc.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
@@ -402,7 +402,7 @@ A bottle-green wall, an ash desk, a cream cup, a warm lamp, cool moonlight and a
 
 Only one line of text in the room: “Comment CLAUDE for the full guide”, just above the monitor.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -413,7 +413,7 @@ The reel we studied has no music. Each of its 91 sounds was measured: where, how
 THE SOUND MAP: 162 SOUNDS ON A QUIET 104 BPM BED, 50.0 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **STUDIED**  
 
@@ -445,7 +445,7 @@ A run of tiny air zips as the slices slide in and a soft low lock when they sett
 
 Every word stays at least 8.5 dB above the effects, and loudness is measured after the limiter, in a loop, until −14 LUFS.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -483,7 +483,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

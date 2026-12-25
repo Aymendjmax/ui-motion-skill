@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: a creator who was never filmed, five tal
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![A BEAT FROM THE EDIT](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: a creator who was never filmed, five tal
 
 *A BEAT FROM THE EDIT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -56,7 +56,7 @@ How the reel you just watched was made: a creator who was never filmed, five tal
 THE SCENE MAP: 14 BEATS IN 30.7 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 2](assets/diagram-page-002-01.webp)
+![Vector figure from page 2](assets/diagram-page-002-01.webp)
 
 **NOBODY room 4 photos NONE small CUT tiles typed ranked end**  
 
@@ -73,7 +73,7 @@ end card
 
 03. **Shown in our own frame: FINAL on top, the RAW take and a Claude chat below, a live timeline. 71 effects, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  THE CAST  
 
@@ -105,7 +105,7 @@ Pick the closer one.The edit runs in a 16:9 panel about 1000 px wide on a phone.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  THE TAKES  
 
@@ -135,7 +135,7 @@ The slim South Asian woman with the long glossy dark-brown hair in a sleek low p
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  THE TAKES  
 
@@ -144,10 +144,10 @@ STEP 03 / 12  ·  THE TAKES
 Before a single cut, the lower half of every clip is checked. Her hands stay together on the desk in all five: no counting, no raised fingers.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.webp)
+![Embedded image from page 5](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
 ![CLIPS 1-3 + 5, LOWER HALF](assets/image-0010.webp)
@@ -156,10 +156,10 @@ Before a single cut, the lower half of every clip is checked. Her hands stay tog
 *CLIPS 1-3 + 5, LOWER HALF*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0011.webp)
+![Embedded image from page 5](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0012.webp)
+![Embedded image from page 5](assets/image-0012.webp)
 
 HER MOUTH CUT OUT OF THE FINAL VIDEO ON SPENT, MONTH, MOVES, MATTER  
 
@@ -169,7 +169,7 @@ Lips close on every M, P and B, in the final video, not just in the clips.
 
 Picture and voice share one time map, so squeezing a pause never moves the lips off the words.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  THE EDIT  
 
@@ -182,7 +182,7 @@ STEP 04 / 12  ·  THE EDIT
 *HER STUDIO*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0014.webp)
+![Embedded image from page 6](assets/image-0014.webp)
 
 
 ![HER + DESK + MIC, KEPT](assets/image-0015.webp)
@@ -200,7 +200,7 @@ The person matte cuts her out but drops the desk and the mic, so she would float
 
 The mic arm is two thin rods in front of slats of the same darkness. A sideways filter keeps the rods and drops the slat gaps; the shock-mount tube is traced from a 4x zoom.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  THE EDIT  
 
@@ -213,7 +213,7 @@ STEP 05 / 12  ·  THE EDIT
 *“THE COFFEE”: A COVER-UP*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 
 ![“REAL BUDGETS”: HER CARD](assets/image-0018.webp)
@@ -239,7 +239,7 @@ The price tag, the four budget cards and the three icons pop as she says them; t
 
 A pill that looked like a loading bar.In the first render the dark pill came in at full width with one word in it. Now it grows with each word she says.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  THE EDIT  
 
@@ -248,10 +248,10 @@ STEP 06 / 12  ·  THE EDIT
 “Real rent, real receipts, real people paying real bills.” One Nano Banana photo per “real”, a push between them, brackets that snap onto the subject and a chip with the number.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.webp)
+![Embedded image from page 8](assets/image-0020.webp)
 
 
 ![RENT · RECEIPTS · PEOPLE · BILLS](assets/image-0021.webp)
@@ -260,7 +260,7 @@ STEP 06 / 12  ·  THE EDIT
 *RENT · RECEIPTS · PEOPLE · BILLS*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0022.webp)
+![Embedded image from page 8](assets/image-0022.webp)
 
 01. **Snap, then label**
 
@@ -270,7 +270,7 @@ The four corners close in from 30 % wider in 0.3 s, then the chip pops 0.1 s lat
 
 “A woman sorting crumpled receipts” was refused by the image model. “A close-up of two hands spreading receipts” went through and reads better anyway.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  THE EDIT  
 
@@ -283,7 +283,7 @@ STEP 07 / 12  ·  THE EDIT
 *NOBODY GOT RICH*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.webp)
+![Embedded image from page 9](assets/image-0024.webp)
 
 
 ![ALMOST NONE](assets/image-0025.webp)
@@ -301,7 +301,7 @@ The graded studio, then the words, then her and the desk on top, so the letters 
 
 The first choice was so wide that NOBODY took 740 px at size 100 and ran into her face. Big Shoulders Black is condensed, so the words stay big and still fit beside her.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  THE EDIT  
 
@@ -314,7 +314,7 @@ STEP 08 / 12  ·  THE EDIT
 *THE TILES LIGHT UP ON “MOVES”*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0027.webp)
+![Embedded image from page 10](assets/image-0027.webp)
 
 
 ![A 0.16 S GLITCH HIT](assets/image-0028.webp)
@@ -332,7 +332,7 @@ STEP 08 / 12  ·  THE EDIT
 
 In the first render the year sat behind her head and hid the 0. Now she glides to the left third as the digits roll in on the right, in front of the mic arm.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE EDIT  
 
@@ -345,7 +345,7 @@ STEP 09 / 12  ·  THE EDIT
 *“NO FLUFF, JUST HONEST MATH.”*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0030.webp)
+![Embedded image from page 11](assets/image-0030.webp)
 
 
 ![RANKED BY WHAT IT SAVES](assets/image-0031.webp)
@@ -363,7 +363,7 @@ An apricot ribbon draws across the page and her words run along it, each one app
 
 The typed card first pushed off as a second cream page arrived, and the seam showed. Now the cream stays still and only the words and her card slide.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE FRAME  
 
@@ -399,7 +399,7 @@ The take under the playhead, ungraded: lifted blacks, flat contrast, a cooler to
 
 A chat card shows the client’s ask, then every step of the edit with a spinner that turns into a tick the moment it lands in the FINAL.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  THE SOUND  
 
@@ -410,7 +410,7 @@ A warm F-minor bed at 96 BPM runs the whole reel. Before the year and the end ca
 THE SOUND MAP: 71 EFFECTS ON A 96 BPM BED, 30.7 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **VOICE**  
 
@@ -428,7 +428,7 @@ The first mix had the music 29 dB under her voice: gone on a phone. It now sits 
 
 Every move gets its own sound (whoosh, pop, click, slot ticks, a blade on CUT), and every word stays at least 9.3 dB above the effects and the music.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  PICTURE + SOUND  
 
@@ -439,7 +439,7 @@ The note on the first cut: “Only when she says 2026 it kind of stutters.” Ve
 “IN TWENTY TWENTY-SIX”: THE VOICE, BEFORE AND AFTER  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 14](assets/diagram-page-014-03.webp)
+![Vector figure from page 14](assets/diagram-page-014-03.webp)
 
 **BEFORE**  
 
@@ -465,7 +465,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1840 FRAMES
 
 a planned cut, push, cover or the slot roll
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

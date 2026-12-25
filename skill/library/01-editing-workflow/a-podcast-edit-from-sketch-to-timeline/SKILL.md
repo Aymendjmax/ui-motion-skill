@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: an invented founder, four short talking 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -49,7 +49,7 @@ How the reel you just watched was made: an invented founder, four short talking 
 
 04. **Waves, a slide, pixel reveals. 173 sounds and a soft bed, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -91,7 +91,7 @@ Photorealistic 16:9 frame from a video podcast interview. A woman in her early 3
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE VOICE  
 
@@ -102,7 +102,7 @@ Half of the reel is graphic pages, where she isn’t seen. Only the lines she sa
 ONE VOICE, TWO SOURCES: 5 ON-CAMERA CLIPS, 5 VOICE-OVER LINES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 scenes  
 
@@ -130,7 +130,7 @@ Veo speaks slowly. One clip was made again with “quickly and fluidly, only a s
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -158,7 +158,7 @@ Make one narrator voice for the whole reel. Read the voice-over lines with Chatt
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE TIMING  
 
@@ -189,14 +189,14 @@ Every word gets its time on the reel. Each box, card and count lands on its word
 
 Speech-to-text puts the first word at 0.0 s. The real start comes from the audio energy, or the first box lands early.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE TALKING SCENES  
 
 #### Boxes that grow word by word.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0008.webp)
+![Embedded image from page 7](assets/image-0008.webp)
 
 THE OPEN: TYPES IN, THEN THE BOX WIPES IN; THE NAME RISES WITH A GLOW  
 
@@ -207,7 +207,7 @@ THE OPEN: TYPES IN, THEN THE BOX WIPES IN; THE NAME RISES WITH A GLOW
 *A DARK BOX GROWS PER WORD A SQUARE OPENS INTO TEXT*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 **THE RULES**  
 
@@ -220,7 +220,7 @@ WIPE
 
 FACES every face in this guide: a frame with closed lips
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE GRAPHIC SCENES  
 
@@ -255,7 +255,7 @@ dark page*
 *A CARD + A BAG THAT BOUNCES A SELECTED BOX, TYPED*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0014.webp)
+![Embedded image from page 8](assets/image-0014.webp)
 
 
 ![BARS FROM THE BOTTOM TOWERS, ONE BY ONE](assets/image-0015.webp)
@@ -264,19 +264,19 @@ dark page*
 *BARS FROM THE BOTTOM TOWERS, ONE BY ONE*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE TRANSITIONS  
 
 #### Moves between the scenes.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0017.webp)
+![Embedded image from page 9](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0018.webp)
+![Embedded image from page 9](assets/image-0018.webp)
 
 
 ![A WAVE WIPES UP EVERYTHING SLIDES, WITH BLUR](assets/image-0019.webp)
@@ -285,7 +285,7 @@ STEP 07 / 10  ·  THE TRANSITIONS
 *A WAVE WIPES UP EVERYTHING SLIDES, WITH BLUR*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.webp)
+![Embedded image from page 9](assets/image-0020.webp)
 
 
 ![A PIXEL REVEAL… …ON THE DARK PAGE](assets/image-0021.webp)
@@ -307,7 +307,7 @@ The wave is a blurred emerald band; the old scene softens as it passes, the new 
 
 The red line is drawn, then she is drawn again on top through a video matte.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE TOP PANEL  
 
@@ -318,10 +318,10 @@ Each scene, redrawn as ink with two greys. When several similar photos sit in on
 The same trick keeps her poses right: eight frames, eight border colours, eight drawings that match their frame.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0023.webp)
+![Embedded image from page 10](assets/image-0023.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0024.webp)
+![Embedded image from page 10](assets/image-0024.webp)
 
 
 ![THE PHOTO ITS DRAWING](assets/image-0025.webp)
@@ -330,10 +330,10 @@ The same trick keeps her poses right: eight frames, eight border colours, eight 
 *THE PHOTO ITS DRAWING*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0026.webp)
+![Embedded image from page 10](assets/image-0026.webp)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0027.webp)
+![Embedded image from page 10](assets/image-0027.webp)
 
 
 ![OUR PAGE: CREAM PAPER, A DOT GRID, GREY PLACEHOLDERS, HAND NOTES](assets/image-0028.webp)
@@ -351,17 +351,17 @@ Using as the only reference the uploaded photo with a thick RED border: redraw i
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE FRAME  
 
 #### A timeline from the real layers.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0029.webp)
+![Embedded image from page 11](assets/image-0029.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0030.webp)
+![Embedded image from page 11](assets/image-0030.webp)
 
 01. **Three panels**
 
@@ -375,7 +375,7 @@ Every row is a real element of this edit: its name, its colour, its in and out o
 
 Your paper, your notes, your editor, your call to action. Copy the idea, never somebody’s layout.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -384,7 +384,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 173 SOUNDS AND A SOFT BED IN 50.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **MOVES**  
 
@@ -429,7 +429,7 @@ crypto
 crash  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 0 s
 50.2 s
@@ -442,7 +442,7 @@ a scene change
 
 ##### 2411 frames at 48 fps, −14 LUFS, true peak −1.3 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

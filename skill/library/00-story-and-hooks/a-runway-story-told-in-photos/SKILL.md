@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: six sepia photos of one AI model, a narr
 *PHOTO 1 OF 6, IN THE PLAYER*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: six sepia photos of one AI model, a narr
 
 04. **It plays in an editor on a monitor in a quiet green room, over Satie: -14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -115,7 +115,7 @@ account, one job at a time.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  FLOW EDITS  
 
@@ -167,7 +167,7 @@ Keep every edit to one change: the framing or the pose, never both plus the ligh
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -210,7 +210,7 @@ Read these six lines with Chatterbox from my reference voice, three takes each. 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LOOK  
 
@@ -256,7 +256,7 @@ Grade every photo the same way: take only the brightness, stretch it, add a soft
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TYPE  
 
@@ -283,7 +283,7 @@ STEP 05 / 10  ·  TYPE
 SIX PHOTOS, SIX LINES, 34 WORDS, 17.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 **portrait rehearsal polaroid the suit the frame cover flash**  
 
@@ -308,7 +308,7 @@ IN it rises 16 px out of a 4 px blur in 0.3 s
 
 FONTS Instrument Serif for the small line; Urbanist Black or an oxblood italic for the key word
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE FLASH CUT  
 
@@ -396,7 +396,7 @@ On the word “changed”, cut to three runway photos for 0.2 s each with 2-3 wh
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  CARDS  
 
@@ -446,7 +446,7 @@ Turn photo 3 into a polaroid with a handwritten caption, photo 5 into a framed p
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE NOTE  
 
@@ -492,7 +492,7 @@ light passes, so the screen lights the room on every frame. Her voice from the f
 
 word, and Satie.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -501,7 +501,7 @@ STEP 09 / 10  ·  SOUND
 THE SOUND: HER VOICE, SATIE UNDER IT, 18 SOFT DETAILS, 17.5 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **SHUTTER**  
 
@@ -537,7 +537,7 @@ Put a calm public-domain piano piece under the narration, 12 dB under her voice,
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -575,7 +575,7 @@ Compare every frame of the render with the next and list the biggest jumps. Anyt
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

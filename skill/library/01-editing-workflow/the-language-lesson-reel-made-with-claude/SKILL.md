@@ -12,7 +12,7 @@ vector_figure_crops: 6
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -34,7 +34,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 16 seconds on a purple Before/After page: one AI host, three Veo takes in her own voice, a cut-out classroom, five transitions, our own sounds. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -72,7 +72,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 **04.991 frames at 60 fps on a purple page with the Claude mark, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -121,7 +121,7 @@ Use the picture as the first frame. She talks straight into the lens and starts 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -201,7 +201,7 @@ Write my new lines on [topic]: one line for each line of the edit, the same numb
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  VOICE  
 
@@ -212,7 +212,7 @@ STEP 03 / 10  ·  VOICE
 VERSION 1: 22 PIECES + 19 SPEED RAMPS. FINAL: 7 PIECES, AS SHE SAID THEM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **VERSION 1**  
 
@@ -225,7 +225,7 @@ take A take B take C a cut to move words a cut in a pause
 PAUSES INSIDE A LINE, IN SECONDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-02.webp)
+![Vector figure from page 5](assets/diagram-page-005-02.webp)
 
 taught · ten
 0.09 → 0.14  
@@ -273,7 +273,7 @@ Use my takes exactly as they were spoken: no time-stretch, no word moved. Cut on
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  PICTURE  
 
@@ -296,7 +296,7 @@ Before card whole reel match 0.994 +0.00 frames
 LEVEL AT EACH CUT AND PAUSE, DB UNDER HER WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-03.webp)
+![Vector figure from page 6](assets/diagram-page-006-03.webp)
 
 cut    3.56 s −44 dB  
 
@@ -334,7 +334,7 @@ Take her picture from the same take at the same time as each word. Then measure 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  SCENE 3  
 
@@ -343,10 +343,10 @@ STEP 05 / 10  ·  SCENE 3
 For “I’d tap my marker on the board” she leaves her room: her take is cut out, turned black and white and set behind a teacher’s desk in an empty Nano Banana classroom, with the words on the board and four photos of the old way of learning.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.jpeg)
+![Embedded image from page 7](assets/image-0010.jpeg)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.jpeg)
+![Embedded image from page 7](assets/image-0011.jpeg)
 
 
 ![THE EMPTY CLASSROOM](assets/image-0012.jpeg)
@@ -398,7 +398,7 @@ Photorealistic 16:9, straight-on, of an empty bright classroom: a large clean wh
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  TYPE  
 
@@ -427,7 +427,7 @@ Every word graphic starts on the frame she says the word, read from her own voic
 42 GRAPHICS, FRAMES AFTER HER WORD STARTS: 42 OF 42 WITHIN 1  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-04.webp)
+![Vector figure from page 8](assets/diagram-page-008-04.webp)
 
 +2  
 
@@ -477,7 +477,7 @@ Find the frame where each of my words starts in the voice track and start its gr
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  TRANSITIONS  
 
@@ -488,57 +488,57 @@ STEP 07 / 10  ·  TRANSITIONS
 **T1 · push left · 30 frames · whoosh 1 of 5**  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.jpeg)
+![Embedded image from page 9](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.jpeg)
+![Embedded image from page 9](assets/image-0020.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0021.jpeg)
+![Embedded image from page 9](assets/image-0021.jpeg)
 
 **T2 · whip pan right · 27 frames · whoosh 2 of 5**  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0022.jpeg)
+![Embedded image from page 9](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.jpeg)
+![Embedded image from page 9](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.jpeg)
+![Embedded image from page 9](assets/image-0024.jpeg)
 
 **T3 · cover up · 30 frames · whoosh 3 of 5**  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.jpeg)
+![Embedded image from page 9](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 **T4 · push down · 30 frames · whoosh 4 of 5**  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 **T5 · cover left · 30 frames · whoosh 5 of 5**  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.jpeg)
+![Embedded image from page 9](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.jpeg)
+![Embedded image from page 9](assets/image-0033.jpeg)
 
 01. **On her pause**
 
@@ -560,7 +560,7 @@ Put a transition on each scene change, centred on the pause between the lines: f
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  PAGE  
 
@@ -569,10 +569,10 @@ STEP 08 / 10  ·  PAGE
 Three notes on the page: “On mine, put a purple background with the Claude mark.” “This part up top slows down a lot, it’s not smooth.” “Down below it should just say: Comment CLAUDE for the full guide.”The first purple version drew the After card at 30 frames a second and scene 4 at 15. Now every frame is its own.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0034.jpeg)
+![Embedded image from page 10](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0035.jpeg)
+![Embedded image from page 10](assets/image-0035.jpeg)
 
 
 ![THE FIRST PAGE](assets/image-0036.jpeg)
@@ -593,7 +593,7 @@ Three notes on the page: “On mine, put a purple background with the Claude mar
 AFTER CARD: FRAMES THAT CHANGE, IN EACH SECOND (OF 60)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-05.webp)
+![Vector figure from page 10](assets/diagram-page-010-05.webp)
 
 60  
 
@@ -624,7 +624,7 @@ Render the After card at a true 60 fps: every output frame its own picture, came
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -651,7 +651,7 @@ the raw take: a click 13 dB over the gap final: pulled down, the words untouched
 EVERY SOUND BETWEEN 1 AND 3.4 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-06.webp)
+![Vector figure from page 11](assets/diagram-page-011-06.webp)
 
 lesson I would have taught ten years ago  
 
@@ -699,7 +699,7 @@ Talent, gifted, ENOUGH (0:07–0:10) two page turns, a chalk line
 
 under it all piano in F# minor, 808 on scene changes
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -761,7 +761,7 @@ true peak −1.0 dB
 
 ##### Stills of people: mouth closed, eyes open.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

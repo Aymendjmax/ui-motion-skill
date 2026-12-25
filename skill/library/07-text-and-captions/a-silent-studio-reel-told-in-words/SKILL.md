@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture, two silent clips, a gian
 *The picture*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one AI picture, two silent clips, a gian
 *PLAYED ON A MONITOR IT ENDS ON A PAGE*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One AI picture, two silent 8-second clips. No voice, no music.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one AI picture, two silent clips, a gian
 
 **04.41 sounds, made for the same moments as a reel we studied.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -67,7 +67,7 @@ Everything starts from one picture made with an AI image model. The backdrop, th
 *THE PICTURE A CLIP MADE FROM IT*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE
@@ -81,7 +81,7 @@ Leave room for the words.The empty backdrop above her head and on the right is w
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE TAKES  
 
@@ -90,10 +90,10 @@ STEP 02 / 10  ·  THE TAKES
 Two 8-second videos from the same picture. The first one runs until the wipe, the second one after it, so she never repeats a move.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0007.webp)
+![Embedded image from page 4](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 TAKE 1: ONE SMALL GESTURE TAKE 2: A TILT AND A SMILE  
 
@@ -109,7 +109,7 @@ Did it really start?Both videos were approved together and nothing was made: no 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE EDIT  
 
@@ -151,7 +151,7 @@ Cut her out in every frame of both clips at full resolution. Then make the backd
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -189,7 +189,7 @@ TYPE Fraunces Italic 900 behind her, Satoshi Black for keywords, Instrument Seri
 
 COLOUR scarlet 230, 28, 26 on sand; cream small words; a scarlet light on the floor behind her boots
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -237,7 +237,7 @@ Two stat cards at the top right: a dash unfolds into each card, three thumbnails
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -250,7 +250,7 @@ STEP 06 / 10  ·  THE EDIT
 *FIRST TRY: BLOCKY NOISE NOW: SMOOTH NOISE, SOFT EDGES*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.webp)
+![Embedded image from page 8](assets/image-0020.webp)
 
 Jagged, with dark specks.The first tear came from blocky noise with hard edges: a stair-step edge and dark dots along it. The fix: smooth noise at three sizes, a light blur, soft edges and a pale pink fringe like paper fibre.  
 
@@ -262,7 +262,7 @@ The first clip ends under the white and the second starts under it, so the switc
 
 The front edge crosses in 0.24 s, the back edge follows, bottom left to top right, and the camera gives a small punch after.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGE  
 
@@ -304,7 +304,7 @@ Glossy stylized 3D render, square. One elegant vintage key in glossy scarlet ena
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
@@ -317,10 +317,10 @@ STEP 08 / 10  ·  THE FRAME
 *IT OPENS TIGHT ON THE PLAYER THEN THE ROOM SHOWS*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0025.webp)
+![Embedded image from page 10](assets/image-0025.webp)
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **one thing numbers clients page page 2**  
 
@@ -361,7 +361,7 @@ A slate-teal wall, a blue dusk window, a scarlet light behind the monitor, a pal
 
 Every frame the room takes the screen's colour, so the white page brightens it. The small panel shows the raw clip under the playhead.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -374,7 +374,7 @@ KIND OF SOUND, AND WHERE IT LANDS studied ours
 GLITCH + SUB  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **SWIPE**  
 
@@ -402,7 +402,7 @@ Static, a sub boom, blips, a zip, thuds, a pop with a small bell, a ratchet, blo
 
 The boom eats loudness at the limiter, so the mix is measured after it, in a loop, until −14 LUFS.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -443,7 +443,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,14 +25,14 @@ ETHERON STUDIO  ·  FREE GUIDE
 *TWO OF THE SCENES, AS RENDERED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.webp)
+![Embedded image from page 1](assets/image-0003.webp)
 
 How the “three mistakes” reel was made: one AI host, a bold scene for every tip, played in our own editor on a laptop at night. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -74,7 +74,7 @@ It all plays inside our own editor on a laptop at night. 1679 frames at 60 fps, 
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  THE SCRIPT  
 
@@ -85,7 +85,7 @@ A hook, three tips and the ask. She says three of the lines on camera; the other
 FIVE LINES, FIVE SECTIONS: HER ON CAMERA THREE TIMES, GRAPHICS TWICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **her · beige**  
 
@@ -136,7 +136,7 @@ Write a 25-second talking-head script in five lines: a hook that promises three 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  FLOW  
 
@@ -149,7 +149,7 @@ STEP 02 / 12  ·  FLOW
 *BEIGE STUDIO*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0009.webp)
+![Embedded image from page 4](assets/image-0009.webp)
 
 
 ![NIGHT TERRACE](assets/image-0010.webp)
@@ -185,7 +185,7 @@ Photorealistic vertical 9:16 frame from a creator video in a photo studio. Full-
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  VEO  
 
@@ -215,7 +215,7 @@ Use the uploaded still as the first frame. She keeps her hands loosely clasped t
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  VOICE  
 
@@ -224,7 +224,7 @@ STEP 04 / 12  ·  VOICE
 EACH CLIP’S OWN TIME (UP) AGAINST THE REEL’S TIME (ACROSS)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 8. **A F B T C**
 
@@ -263,7 +263,7 @@ Transcribe all five clips word by word. Convert every clip to clip A's voice wit
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  THE HOOK  
 
@@ -335,7 +335,7 @@ Three red cubes fly in, a flash, and they land as badges 1, 2, 3 around her. On 
 
 the camera dives 2× into the 3.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  FIRST  
 
@@ -398,9 +398,9 @@ Show the word she says.The first cut put a lone NOTHING over the brain, but she 
 *FIRST CUT  ·  FINAL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0028.webp)
+![Embedded image from page 8](assets/image-0028.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  SECOND  
 
@@ -458,7 +458,7 @@ Dark studio shot. Put a big brushed-metal SECOND behind her using her matte, fly
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  THIRD  
 
@@ -522,7 +522,7 @@ No host in this part. Orange wall, a retro PC drops onto the floor under THIRD, 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE CTA  
 
@@ -572,7 +572,7 @@ Night terrace shot. A Claude disc above her head, neon rings behind her on "shor
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE FRAME  
 
@@ -581,7 +581,7 @@ STEP 10 / 12  ·  THE FRAME
 Drawn in code at 1200×1480: a media bin, live meters that read the real mix, a 9:16 viewer playing the edit, a timecode and a moving playhead. Then it is warped onto a laptop screen with a slight keystone, a slow handheld drift and the keyboard faint at the bottom.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0044.webp)
+![Embedded image from page 12](assets/image-0044.webp)
 
 
 ![BEFORE](assets/image-0045.webp)
@@ -597,7 +597,7 @@ Drawn in code at 1200×1480: a media bin, live meters that read the real mix, a 
 
 “What is this 0/10?”We kept a corner sticker because the original edit had one. Nobody could tell what it meant, so it came out. Take the idea of an edit, not every detail in it.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  SOUND  
 
@@ -606,7 +606,7 @@ STEP 11 / 12  ·  SOUND
 ONE TRAP GROOVE AT 136 BPM THAT NEVER RESTARTS, 97 EFFECTS ON THE MOVES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 beats  
 
@@ -636,7 +636,7 @@ A sound for every move: cube whooshes, badge pops, card pops, a PC thud, keys on
 
 The music ducks under her voice. The mix sits at −14 LUFS.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  QA  
 
@@ -658,7 +658,7 @@ Lips checked against the voice in the frames the edit actually shows.
 
 The CTA pill is on screen from the first frame to the last.
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

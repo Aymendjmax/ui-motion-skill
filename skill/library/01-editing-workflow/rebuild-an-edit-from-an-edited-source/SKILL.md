@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *REFERENCE YOURS — YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The same 6 scenes — every word on the same frame.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 **04.65 sound effects, one for every move.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 09**  
 
@@ -78,7 +78,7 @@ Here is a reel and the long video it was cut from. Find the part the reel uses. 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 09**  
 
@@ -128,7 +128,7 @@ HIM + WORDS
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 09**  
 
@@ -168,7 +168,7 @@ An AI upscale, blended with a plain resize, so skin stays skin.
 
 *CLEAN TAKE*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 09**  
 
@@ -179,7 +179,7 @@ The reel’s sound is music, effects and a squashed voice. The 4K has the clean 
 THE SAME PHRASES, IN TWO FILES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 4K ORIGINAL  
 
@@ -199,7 +199,7 @@ Here are two audio files: the reel, and the original it was cut from. Split the 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 09**  
 
@@ -231,7 +231,7 @@ FIX “Youtube” → “YouTube”
 
 *YOURS*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 09**  
 
@@ -277,7 +277,7 @@ frame →
 
 *WORDS BEHIND HIM*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 09**  
 
@@ -298,7 +298,7 @@ Main hits ~10 dB under the voice, details 15–20. One master at −14 LUFS.
 THE SOUND MAP — 65 EFFECTS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-02.webp)
+![Vector figure from page 9](assets/diagram-page-009-02.webp)
 
 **WHOOSH**  
 
@@ -312,7 +312,7 @@ THE SOUND MAP — 65 EFFECTS
 
 **VOICE**
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 09**  
 
@@ -346,7 +346,7 @@ Each card draws itself at its scene’s start, so it plays next to the edit.
 
 *SC 07 — TRIGGER*
 
-### الصفحة 11
+### Page 11
 
 **STEP 09 / 09**  
 
@@ -366,7 +366,7 @@ Every move has a sound, and none covers the voice.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

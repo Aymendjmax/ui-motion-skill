@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW TAKE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Built to the client’s brief: font, colour, layout, hook.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A sound on every move, under the voice.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -80,7 +80,7 @@ THIS REEL, SECTION BY SECTION
 
 face (3) split (3) B-roll (1)
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -110,7 +110,7 @@ Each caption lands 0.05 s before the word is heard. 1–3 words at a time.
 
 *ONE WORD*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -140,7 +140,7 @@ A fixed-width dark pill just under the split; the words swap inside it, no pop.
 
 *TWO CARDS*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -169,9 +169,9 @@ The old card scrolls out — or lifts up and fades back — as the next one arri
 *GLOW BEHIND MOTION BLUR ON THE RISE*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -192,7 +192,7 @@ Two bars on one baseline: TODAY in solid blue, 2028 as a dashed outline that fil
 *COUNTER BARS*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -204,7 +204,7 @@ Here's my transcript. List every number I say. For each, pick one graphic — co
 
 ```
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -223,9 +223,9 @@ The small line slides in from the left, the big one from the right.
 A neon-green line draws up the screen and tops out as “+40%” lands; the shot grades darker under it.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -251,7 +251,7 @@ A sped-up, high-passed HUD tick while the green line draws.
 
 Effects 14–22 dB below him, limited to −1 dB. Music goes on in the app.
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -273,7 +273,7 @@ One accent colour, one font.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  CLAUDE GUIDE  
 
@@ -27,9 +27,9 @@ An 8-second reel with no voice: a woman who was already on file, a glass card be
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ An 8-second reel with no voice: a woman who was already on file, a glass card be
 
 04. **No voice: 21 short sounds, each on a visual event, over a music bed, mixed to −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -72,7 +72,7 @@ The film says one thing about creators: you keep posting, the views don’t foll
 FOUR SCENES IN EIGHT SECONDS, AND EVERY BEAT ON SCREEN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 2.07
 3.37
@@ -140,7 +140,7 @@ Write an 8-second reel with no voice for [my topic] in four scenes: the habit, t
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  REUSE A CLIP  
 
@@ -184,7 +184,7 @@ Take my existing clip of [person]. Interpolate it to 60 fps and cut the person o
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENE 01  
 
@@ -224,7 +224,7 @@ Open on [person]: build them in top to bottom behind a lime scan line, a mosaic 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENE 02  
 
@@ -270,7 +270,7 @@ On a near-black [dark colour] field, slide a rounded glass tile in from the left
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  SCENE 03 · THE ORB  
 
@@ -314,7 +314,7 @@ Render a glass orb in code: [colour 1] glass on top, a [colour 2] liquid that sw
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SCENE 03 · CARDS  
 
@@ -350,7 +350,7 @@ At 5.23 s and again from 5.40 to 5.60 s everything turns grey and inverted, with
 
 In the last 0.18 s before 6.10 s the orb zooms and blurs away; she comes back out of the same blur.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  SCENE 04  
 
@@ -390,7 +390,7 @@ Bring [person] back out of a zoom blur. Put “[small line]” small and “[BIG
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  WINDOW + ROOM  
 
@@ -399,7 +399,7 @@ STEP 08 / 10  ·  WINDOW + ROOM
 The film plays in a light Claude window drawn in code: the chat on the left, the player on the right, with the film’s palette named in the chat.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0021.jpeg)
+![Embedded image from page 10](assets/image-0021.jpeg)
 
 The window is drawn 1900 px wide, exactly the width of the screen in the 3D room, so nothing is stretched when it is mapped on.  
 
@@ -419,7 +419,7 @@ The room: lavender limewash, afternoon sun through a window, a white monitor, a 
 
 The camera sits at the height of the player.Looking up at the monitor tilts it into a keystone, and the person on screen looks wider than they are. Level, the 9:16 player stays a true 9:16.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -428,7 +428,7 @@ STEP 09 / 10  ·  SOUND
 THE SOUND MAP: 21 SHORT SOUNDS, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **WHOOSH / SWEEP**  
 
@@ -468,7 +468,7 @@ List every visual event in my reel with its time. Give each one short sound: a s
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  FIXES + QA  
 
@@ -492,7 +492,7 @@ A 1–2 px line of the old teal stayed where the wall meets the white arch. Grow
 
 “Comment CLAUDE” on every frame, every word on screen read once, the person on screen not stretched.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

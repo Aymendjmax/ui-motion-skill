@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,10 +21,10 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the reel you just watched was made: seven AI shots, a British narrator, Chopin by the fire, all shown inside an editor we drew in code. No camera, no After Effects. With the prompts.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![TWO OF THE SEVEN SHOTS](assets/image-0003.webp)
@@ -32,17 +32,17 @@ How the reel you just watched was made: seven AI shots, a British narrator, Chop
 
 *TWO OF THE SEVEN SHOTS*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 22.9 seconds. Seven shots, one narrator.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
 ![THE HOUSE](assets/image-0006.webp)
@@ -68,7 +68,7 @@ A made-up London crime family, the Ashbys: a house in the rain, a man by the fir
 
 03. **Seven Veo Lite clips from Google Flow stills. 1376 frames at 60 fps, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -79,7 +79,7 @@ A documentary voice works in short, heavy lines. Each line gets one picture, and
 SIX LINES, SEVEN SHOTS: EVERY CUT SITS JUST BEFORE A LINE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 explosion  
 
@@ -116,7 +116,7 @@ Write a 20-second documentary voice-over about a made-up London crime family: si
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  FLOW  
 
@@ -212,45 +212,45 @@ landscape 16:9. Cinematic still of a grand English living room at night: carved 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  VEO  
 
 #### One clip per still.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0020.webp)
+![Embedded image from page 5](assets/image-0020.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0021.webp)
+![Embedded image from page 5](assets/image-0021.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0022.webp)
+![Embedded image from page 5](assets/image-0022.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0023.webp)
+![Embedded image from page 5](assets/image-0023.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0024.webp)
+![Embedded image from page 5](assets/image-0024.webp)
 
 **Docks**  
 
 clip 2.2–3.9 s  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0025.webp)
+![Embedded image from page 5](assets/image-0025.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0026.webp)
+![Embedded image from page 5](assets/image-0026.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0027.webp)
+![Embedded image from page 5](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0028.webp)
+![Embedded image from page 5](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0029.webp)
+![Embedded image from page 5](assets/image-0029.webp)
 
 **Letter**  
 
@@ -274,7 +274,7 @@ Make an 8 second video from the uploaded image. The camera slowly dollies in. Th
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -310,7 +310,7 @@ Veo blew up the warehouse at 3.0 s of its clip. Starting the clip at 2.1 s puts 
 
 The last 0.4 s of a Veo clip often flashes, so no shot ever reaches it (red).
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  SMOOTH  
 
@@ -356,7 +356,7 @@ Convert every Veo clip to 60 fps with motion-compensated interpolation, export f
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  VIEWPORT  
 
@@ -377,7 +377,7 @@ STEP 06 / 10  ·  VIEWPORT
 HOW LONG EACH TRACKER HOLDS ON, OUT OF THE FRAMES IT IS ON SCREEN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 study · face 100%  
 
@@ -411,7 +411,7 @@ Each point is tracked forward and then back. If it doesn’t land where it start
 
 The fire and the glass lose their texture and stop early. That is honest: a real tracker would lose them too.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  PROGRAM  
 
@@ -451,7 +451,7 @@ Burn in captions word by word from the voice-over's word timings: each word fade
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  INTERFACE  
 
@@ -464,7 +464,7 @@ STEP 08 / 10  ·  INTERFACE
 *VIEWPORT · LETTER*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0038.webp)
+![Embedded image from page 10](assets/image-0038.webp)
 
 
 ![VIEWPORT · MARGOT](assets/image-0039.webp)
@@ -480,7 +480,7 @@ Every bar is a real layer of this edit at its real time: shots, captions, names,
 
 “Comment CLAUDE for the full guide” sits in the timeline’s title bar for the whole reel.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  NARRATOR  
 
@@ -518,7 +518,7 @@ Read my six lines with a slow British voice, then convert it into a deep older n
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -527,7 +527,7 @@ STEP 10 / 10  ·  SOUND + QA
 VOICE ON TOP, CHOPIN UNDER IT, THE ROOM AROUND IT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 voice  
 
@@ -556,7 +556,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, THE FILM PANEL, 1376 FRAMES
 
 a planned dissolve
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

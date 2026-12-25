@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Creator learning & habits / travel and local guides
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -23,7 +23,7 @@ WALK  A WALK  A WALK  A WALK  A NEW  CITY NEW  CITY NEW  CITY NEW  CITY LIKE  A 
 **One small neighborhood, one loop, two to three hours.**  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
 ![1](assets/image-0002.jpeg)
@@ -32,14 +32,14 @@ WALK  A WALK  A WALK  A WALK  A NEW  CITY NEW  CITY NEW  CITY NEW  CITY LIKE  A 
 *1*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.webp)
+![Embedded image from page 1](assets/image-0003.webp)
 
 **The loop on one page  ·  The time math  ·  3 prompts**
 
-### الصفحة 2
+### Page 2
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 2](assets/diagram-page-002-01.webp)
+![Vector figure from page 2](assets/diagram-page-002-01.webp)
 
 #### THE  WHOLE  TRICK THE  WHOLE  TRICK THE  WHOLE  TRICK THE  WHOLE  TRICK on  one  page  
 
@@ -61,10 +61,10 @@ WALK  A WALK  A WALK  A WALK  A NEW  CITY NEW  CITY NEW  CITY NEW  CITY LIKE  A 
 
 4. **Follow  your  line for two or three hours. The rest of the city can wait.**
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0004.jpeg)
+![Embedded image from page 3](assets/image-0004.jpeg)
 
 #### Pick  one tiny neighborhood  
 
@@ -84,7 +84,7 @@ Safe at that hour Ask your host or the hotel desk. They know it better than any 
 
 Can’t decide?Take the one closest to where you sleep. You’ll walk it twice without planning to.
 
-### الصفحة 4
+### Page 4
 
 #### How  far  is two  to  three hours?  
 
@@ -130,10 +130,10 @@ More than 5 stops?That’s a checklist, not a walk. Drop one.
 
 Leave 20 minutes empty.The best stop is the one you didn’t plan.
 
-### الصفحة 5
+### Page 5
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-02.webp)
+![Vector figure from page 5](assets/diagram-page-005-02.webp)
 
 #### Draw  it  as a  loop  
 
@@ -155,7 +155,7 @@ One way out.Mark a bus or tram stop halfway. If it rains or a knee hurts, you’
 
 No pen? Take a screenshot of the map and draw on it with your finger.
 
-### الصفحة 6
+### Page 6
 
 
 ![Build  it  around you](assets/image-0005.jpeg)
@@ -170,7 +170,7 @@ No pen? Take a screenshot of the map and draw on it with your finger.
 Choose one real meal and one small treat. Look where people wait in line at 11 in the morning, not where a menu has photos in six languages.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0006.jpeg)
+![Embedded image from page 6](assets/image-0006.jpeg)
 
 #### PACE PACE PACE PACE  
 
@@ -179,7 +179,7 @@ Choose one real meal and one small treat. Look where people wait in line at 11 i
 Tired from the flight? Flat streets, more benches, a tram for the last part. Full of energy? Add the hill with the view.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0007.jpeg)
+![Embedded image from page 6](assets/image-0007.jpeg)
 
 #### MOOD MOOD MOOD MOOD  
 
@@ -189,7 +189,7 @@ People: market, main square, a busy café. Quiet: the river, side streets, a chu
 
 Two against one?Going with friends, everyone picks one stop. Nobody picks two.
 
-### الصفحة 7
+### Page 7
 
 
 ![Out  onthe  street](assets/image-0008.jpeg)
@@ -213,7 +213,7 @@ Say hello first, in their language. Ask “What do you have most mornings?”
 
 Trust your feeling. If a street feels wrong, turn around. No photo is worth it.
 
-### الصفحة 8
+### Page 8
 
 #### What  a  finished loop  looks  like  
 
@@ -233,7 +233,7 @@ A made-up Saturday in a made-up old town. Yours will look different.
 
 Read it once, then put it away.If the café is closed, the loop still works. You’re only a few minutes from the next stop.
 
-### الصفحة 9
+### Page 9
 
 #### Let  Claude  find the  neighborhood  
 
@@ -257,7 +257,7 @@ Suggest 3 small neighborhoods I can cross on foot in about 20 minutes. For each 
 
 “Where would you go if it was raining?” or “Which one is best with a stroller?” The second answer is often the better one.
 
-### الصفحة 10
+### Page 10
 
 #### Let  Claude  sketch the  loop  
 
@@ -285,7 +285,7 @@ Look up every stop on the map. Check the hours for that day.
 
 Put the stops into your map app and look at the walking time. More than 80 minutes? Ask for a smaller loop.
 
-### الصفحة 11
+### Page 11
 
 #### When  plans change  
 

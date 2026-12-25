@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Three of our talking-head edits play on a laptop in a violet-lit room, with the 
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ Three of our talking-head edits play on a laptop in a violet-lit room, with the 
 *TALKING-HEAD REELS PAYOFF SHOT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Camera Excuse, Tessa and Lara are finished talking-head edits; each gets its own shots.**
 
@@ -50,7 +50,7 @@ Three of our talking-head edits play on a laptop in a violet-lit room, with the 
 
 03. **D minor keys, claps and taps at 100 BPM.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE ROOM  
 
@@ -71,11 +71,11 @@ The desk, the laptop and the skyline come from one Blender scene rendered from f
 *SCREEN OFF, COLOURS MIXED IN WITH THE SCREEN ON*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 Pink lamp, purple rim.The lamp leans pink and the rim deep purple, a cooler room that makes skin tones on the screen stand out.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SCREEN  
 
@@ -105,7 +105,7 @@ Put my talking-head edit in a player page, warp it onto the laptop screen in my 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE HOOK  
 
@@ -143,7 +143,7 @@ TYPE Instrument Serif Italic for the topic, Satoshi for the small lines
 
 COLOUR white on a violet room; lavender #B48CFF for the accent
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE EDITS  
 
@@ -165,7 +165,7 @@ Camera Excuse at 0.05 and 11.9 s, Tessa at 4.1 and 8.4 s, Lara at 5.0 s.
 
 A blank paper page sat in the payoff shot at first; it was replaced with Camera Excuse at 11.9 s, where a title lands.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  STEP 1  
 
@@ -183,7 +183,7 @@ Cut the pauses, a hook word behind the speaker, keywords on the spoken word, two
 
 Edit raw.mp4 into a 17-second talking-head reel. Cut the pauses and the retakes, keep the best take. Hook in the first second: one huge word behind her. Big keyword on every key phrase, small serif line above it, landing on the exact spoken word. Two cutaway cards: a photo stamp and a list. Face always clear of text, calm camera. Clean voice, soft music, whoosh on every card. Render final.mp4 at 1080x1920, -14 LUFS.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  STEP 2  
 
@@ -210,9 +210,9 @@ The terminal ends with a 17-second vertical file.
 *STEP 1 IN THE REEL STEP 2 IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -244,7 +244,7 @@ Hero, close, front and macro use different lenses, so the laptop changes shape b
 
 The macro shot refocuses on the Copy prompt button, everything else falls out of focus.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -255,7 +255,7 @@ Keys in D minor with claps and eighth-note hats at 100 BPM; mouse clicks, key pr
 ALL 52 SOUNDS, BY KIND  ·  MUSIC AT 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 filtered breakdown (steps 1-2)  
 
@@ -287,7 +287,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1008 FRAMES (0-255)
 
 ##### −14 LUFS, peak −1.8 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

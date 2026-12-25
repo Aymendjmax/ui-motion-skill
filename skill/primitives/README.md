@@ -1,2 +1,2 @@
-# أدوات منخفضة المستوى فقط
-هذه دوال مساعدة، **ليست مشاهد**. لا تنسخ منها شكلًا ولا ترتيبًا ولا تسلسلًا: صمّم لقطتك أولًا (../mindset/) ثم استعن بالدالة إن لزمت، أو اكتب غيرها.
+# Low-level helpers only
+These are **not scenes**. Don't copy a look, order or sequence from them: design your shot first (`../mindset/`), then use a helper if needed, or write your own.

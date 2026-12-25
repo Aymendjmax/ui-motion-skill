@@ -1,8 +1,8 @@
-# انتقال الأشكال المتقطعة (شرائط ومثلثات)
-1. أشكال مائلة حادة تقتحم الإطار خلال 2–4 إطارات.
-2. النص أو المشهد يتبدل **تحتها** وهي تغطيه.
-3. تنحف ببطء (expoOut) حتى تصير إبرًا: منتصف الشريط يضيق من عريض إلى نحو الصفر.
-4. قطع حاد لقلب لوني، والأشكال تكمل **بالاتجاه نفسه**.
-5. تبقى خلف النص كخلفية للمشهد الجديد ثم تخرج.
+# Stepped shape transition (stripes and triangles)
+1. Sharp slanted shapes burst into frame in 2-4 frames.
+2. The text or scene swaps **underneath** while covered.
+3. They thin slowly (expoOut) into needles.
+4. Hard color inversion while the shapes keep **the same direction**.
+5. They stay behind the text as the new scene's background, then leave.
 
-التقطّع المحسوس يأتي من القفزة السريعة ثم الزحف البطيء ومن القلب اللوني الحاد، لا من إسقاط الإطارات. مرة أو مرتان في الفيديو تكفي. الكود: `stripes()` في `primitives/transitions.js`.
+The stepped feel comes from the fast jump, the slow crawl and the hard inversion, not from dropping frames. Once or twice per video. Code: `stripes()` in `primitives/transitions.js`.

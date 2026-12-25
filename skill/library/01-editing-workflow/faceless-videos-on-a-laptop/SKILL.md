@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Two faceless explainers, an archive story and a paper-texture film, playing on a
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ Two faceless explainers, an archive story and a paper-texture film, playing on a
 *FACELESS VIDEOS, THE HOOK AFTER THE DROP*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The Eiffel Tower explainer and the Clarity film are both edits Claude made from a script and an AI voice.**
 
@@ -50,7 +50,7 @@ Two faceless explainers, an archive story and a paper-texture film, playing on a
 
 03. **A half-time E minor groove with dark keys fits the documentary tone.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE ROOM  
 
@@ -71,11 +71,11 @@ A laptop, an oak desk and a blurred skyline, built in Blender. For a documentary
 *SCREEN OFF, COLOURS MIXED IN WITH THE SCREEN ON*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 Crimson rim.The rim pass is tinted deep red and the blacks lifted slightly towards red, so the red keywords of the explainers feel at home on the screen.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE SCREEN  
 
@@ -105,7 +105,7 @@ Place my vertical explainer on a laptop screen in a Blender room: four-corner wa
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE HOOK  
 
@@ -143,7 +143,7 @@ TYPE Newsreader Italic for the topic, Satoshi for the small lines
 
 COLOUR white on a dark red room; red #FF4A3A for the accent
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE EDITS  
 
@@ -165,7 +165,7 @@ Eiffel at 0.3, 17.6, 23.0 and 37.0 s, Clarity at 1.0 s.
 
 The Clarity film was rendered flat from its own scene code, so the laptop shows it without the room it was first delivered in.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  STEP 1  
 
@@ -183,7 +183,7 @@ The prompt on the page starts with a topic, then asks for the script, the AI voi
 
 TOPIC: the Eiffel Tower almost got torn down. Make a 45-second faceless Vox-style explainer. Write the script, hook question first, then make an AI voice and time every word with Whisper. One scene per sentence: real archive photos on tilted cards, maps and charts drawn in Python. Paper texture, halftone photos, one red accent, big key words landing on the exact spoken word. Soft music under the voice, render final.mp4.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  STEP 2  
 
@@ -210,9 +210,9 @@ The last line reports a 43-second vertical file, the length of the real explaine
 *STEP 1 IN THE REEL STEP 2 IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.webp)
+![Embedded image from page 8](assets/image-0016.webp)
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -244,7 +244,7 @@ Within a shot the camera only drifts and breathes, which leaves the screen easy 
 
 Whip pans with strong horizontal blur mark each of the three steps.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -255,7 +255,7 @@ Dark keys in E minor with a half-time feel at 100 BPM, claps and soft taps. The 
 ALL 52 SOUNDS, BY KIND  ·  MUSIC AT 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 filtered breakdown (steps 1-2)  
 
@@ -287,7 +287,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1008 FRAMES (0-255)
 
 ##### Mix at −14 LUFS, peak −1.5 dB.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

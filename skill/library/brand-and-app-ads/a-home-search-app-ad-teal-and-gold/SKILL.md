@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A home-search app ad in deep teal and gold, with a narrator, ten scenes and a mo
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A home-search app ad in deep teal and gold, with a narrator, ten scenes and a mo
 *OPENING SHOT BOOKED*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Nine lines move from hundreds of saved homes to three matches and a booked tour.**
 
@@ -50,7 +50,7 @@ A home-search app ad in deep teal and gold, with a narrator, ten scenes and a mo
 
 03. **An amber glow behind the monitor and a teal side light, on an olive-grey wall.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE SCRIPT  
 
@@ -88,7 +88,7 @@ Write the voice-over for a home-search app ad: nine lines covering a question, t
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE VOICE  
 
@@ -116,7 +116,7 @@ vo_tl.json holds the start and end of every word. Scenes, accents and sound effe
 
 Two processes at most.Four voice generations next to a render ran Windows out of memory. Two at a time, with one take per line, finished in minutes.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SCENES  
 
@@ -178,7 +178,7 @@ JOINS Nine joins, all different: flash, pushes, dark cut, morph, whip, cover and
 
 TYPE DM Serif Display for the key words, General Sans for the narration
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE CARD  
 
@@ -212,14 +212,14 @@ The button dips when the cursor clicks, a beat after the narrator's last word, t
 
 Counting the right way.The counter follows the same eased curve as the tiles, so the number lands on 3 just as the last tile disappears.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE ROOM  
 
 #### Amber and teal.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL  
 
@@ -237,7 +237,7 @@ RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL
 
 Two coloured lights.The glow behind the monitor is amber and the side light teal, the ad's own two colours, so the room and the ad look like they belong together.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE MONITOR  
 
@@ -263,7 +263,7 @@ The screen gets a faint reflection of the light bar, a slight falloff and a fine
 
 *THE LAPTOP: CLAUDE CODE WRITING THE AD'S SCENES*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -315,7 +315,7 @@ The camera is closest while the narrator explains the problem, so every word on 
 
 It pulls back for the card, so the timeline layers light up in the same shot.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -326,7 +326,7 @@ The trial-one progression four semitones down at 98 BPM. A tick on every house t
 ALL 102 SOUND EFFECTS, BY KIND  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 music drops out end card  
 
@@ -356,7 +356,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1659 FRAMES (0-255)
 
 ##### Word by word, the final mix still matches the script.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

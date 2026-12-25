@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Podcasts & talking-heads / podcast edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Two people who don’t exist, made in Google Flow. Clips where she talks, joined
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -55,7 +55,7 @@ Two people who don’t exist, made in Google Flow. Clips where she talks, joined
 
 **04.109 sounds under her voice and a warm pad, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -87,7 +87,7 @@ Picture 2uses picture 1 as its reference: “the same woman, same outfit, same r
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -123,7 +123,7 @@ A voice match between the clips scored 0.91 to 0.95: the same voice, so nothing 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE PICTURE  
 
@@ -161,7 +161,7 @@ Upscale these 720p clips to 1920x1080: an AI upscaler on every frame, blended 60
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE CUT  
 
@@ -197,7 +197,7 @@ Cut the pauses out of this take. Put every cut inside a silence measured from th
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE LOOK  
 
@@ -229,7 +229,7 @@ hook: People think a good edit -> takes hours names: Daniel Reyes, Host | Mila H
 
 *THE LOOK*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE OPEN  
 
@@ -263,7 +263,7 @@ Open on the wide: a white band drops in behind both of them (matte them in front
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE WORDS  
 
@@ -305,7 +305,7 @@ An orange band with SOFTWARE in it, two folder cards for the hook and how you sh
 
 *THE PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SCENES  
 
@@ -348,11 +348,11 @@ paper scene the title
 *THE WALL: 640+*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0022.webp)
+![Embedded image from page 10](assets/image-0022.webp)
 
 Her own videos: 18 more Flow pictures from her close-up, at home, on the street, in a car.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -371,7 +371,7 @@ The speech band of the effects ducks 10 dB while she talks; on a word only the l
 **THE SOUND MAP: 109 SOUNDS AND A WARM PAD IN 39 S**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **CUTS**  
 
@@ -391,7 +391,7 @@ The speech band of the effects ducks 10 dB while she talks; on a word only the l
 
 **VOICE**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  STORYBOARD + QA  
 
@@ -423,7 +423,7 @@ Every keyword on its word, every scene cut inside a pause.
 
 All 96 words heard in the final mix; 1852 frames at 48 fps, −14 LUFS.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

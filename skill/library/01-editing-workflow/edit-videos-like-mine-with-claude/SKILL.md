@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -21,13 +21,13 @@ vector_figure_crops: 1
 One talking reel, taken apart step by step. Use it on any topic you like.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.jpeg)
+![Embedded image from page 1](assets/image-0003.jpeg)
 
 
 ![The method  ·  5 prompts  ·  A final check](assets/image-0004.webp)
@@ -41,7 +41,7 @@ One talking reel, taken apart step by step. Use it on any topic you like.
 
 *ONE LINE, ONE OBJECT*
 
-### الصفحة 2
+### Page 2
 
 #### THE WHOLE TRICK  
 
@@ -95,12 +95,12 @@ Pages are torn off until one says TODAY.
 
 Eight bars grow on a sheet of paper.
 
-### الصفحة 3
+### Page 3
 
 #### WHAT YOU NEED  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0012.webp)
+![Embedded image from page 3](assets/image-0012.webp)
 
 1. **Someone who talks You and a phone are enough. Our host is generated: one picture, then short clips made from it.**
 
@@ -116,7 +116,7 @@ Eight bars grow on a sheet of paper.
 
 You don’t needan editing program, a template or a big camera. Patience with the details matters more.
 
-### الصفحة 4
+### Page 4
 
 #### FOUR PARTS, 82 WORDS  
 
@@ -150,7 +150,7 @@ Something they can do today. Stop right after it.
 
 No object in a line?Rewrite the line. “It takes discipline” shows nothing. “The deal you make with your alarm clock” shows a clock.
 
-### الصفحة 5
+### Page 5
 
 #### LET CLAUDE WRITE IT  
 
@@ -185,7 +185,7 @@ Then make a table with one row per line: what I say / the one object on screen /
 
 Stumble twice over the same word and it has to go. Then ask for three other versions of part 1.
 
-### الصفحة 6
+### Page 6
 
 #### LEAVE ROOM FOR THE WORDS  
 
@@ -219,7 +219,7 @@ Keep the light on the same side in every picture. Then the objects look like one
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### CUT ONLY IN SILENCE  
 
@@ -245,7 +245,7 @@ Here are my clips: [file names]. The script: [paste it]. Find the start and end 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 
 ![ONE BIG WORD AT A TIME](assets/image-0014.jpeg)
@@ -268,13 +268,13 @@ On the beat Each word shows up when you say it, not before.
 *How a word comes in*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.jpeg)
+![Embedded image from page 8](assets/image-0016.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.jpeg)
+![Embedded image from page 8](assets/image-0017.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.jpeg)
+![Embedded image from page 8](assets/image-0018.jpeg)
 
 It grows from small and blurred to sharp, in well under half a second. Nothing just appears.  
 
@@ -284,7 +284,7 @@ words over your mouth or eyes
 
 a word that leaves before people read it
 
-### الصفحة 9
+### Page 9
 
 
 ![THE OBJECT OPENS THE NEXT SCENE](assets/image-0021.jpeg)
@@ -293,50 +293,50 @@ a word that leaves before people read it
 *THE OBJECT OPENS THE NEXT SCENE*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0019.jpeg)
+![Embedded image from page 9](assets/image-0019.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.jpeg)
+![Embedded image from page 9](assets/image-0020.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0022.jpeg)
+![Embedded image from page 9](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.jpeg)
+![Embedded image from page 9](assets/image-0023.jpeg)
 
 The shoe steps over the camera.You only see the sole.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.jpeg)
+![Embedded image from page 9](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.jpeg)
+![Embedded image from page 9](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 A window is pulled down.Behind the glass it’s raining already.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.jpeg)
+![Embedded image from page 9](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.jpeg)
+![Embedded image from page 9](assets/image-0033.jpeg)
 
 We fly through the O of TODAY.He’s waiting on the other side.  
 
@@ -352,14 +352,14 @@ Plants: a big leaf passes close in front.
 
 Travel: a train door slides shut.
 
-### الصفحة 10
+### Page 10
 
 #### EVERY SOUND NEEDS A PICTURE  
 
 We used 35 sounds in 26 seconds. If you can’t point at the thing that makes a sound, leave it out.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **Passing by**  
 
@@ -385,7 +385,7 @@ One song, cut on the beat.Ours starts quietly, the full band comes in at the tur
 
 Quick test: close your eyes and listen. Then watch it on mute. Both should make sense.
 
-### الصفحة 11
+### Page 11
 
 #### NOW LET IT BUILD  
 
@@ -423,7 +423,7 @@ First show me one still picture per scene and wait for my OK. Then render the wh
 
 Ten pictures take Claude a moment, a full video much longer. Change colors, sizes and objects now, before the long render.
 
-### الصفحة 12
+### Page 12
 
 #### SAY WHAT YOU SEE  
 

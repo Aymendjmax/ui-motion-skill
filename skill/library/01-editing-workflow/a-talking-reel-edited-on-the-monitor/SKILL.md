@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: an invented editor, four short talking c
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: an invented editor, four short talking c
 
 04. **All of it on a monitor in a 3D room. 92 sounds and a warm bed, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE LOOK  
 
@@ -91,7 +91,7 @@ Photorealistic vertical 9:16 frame at night. A slim, slender woman in her late 2
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -102,7 +102,7 @@ She only needs to move her lips where she is on screen. The graphic pages get a 
 ONE VOICE, TWO SOURCES: 4 TALKING CLIPS, 3 VOICE-OVER LINES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 scenes  
 
@@ -129,7 +129,7 @@ The slim woman in the fitted black turtleneck on the office chair says, with sma
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -157,7 +157,7 @@ Make one narrator voice. Read the voice-over lines in it, three takes each, and 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FRAMING  
 
@@ -201,7 +201,7 @@ Every clip is one locked shot. Zooming in on the sentence breaks makes it look l
 
 A 3.5 % push inside every framing, a 0.22 s settle after each cut, the picture and the voice on one time map so the lips stay on the words.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE DEPTH  
 
@@ -238,7 +238,7 @@ The new picture sat her head higher, so TOOL and MIDDLE hid behind her hair. Bot
 Each word lands on its spoken time: grows from 72 %, a blur that clears,
 0.5 s.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PAGES  
 
@@ -274,7 +274,7 @@ Frosted cards with a soft rim, a light beam, slow dust. Coral for what matters, 
 
 Each change slides the old scene up and the new one in, 0.26 s, with vertical motion blur.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -306,7 +306,7 @@ A Blender room, rendered as three light passes: navy fluted wall, a cool blue li
 
 Every frame, the screen’s average colour lights the room through the second pass, so the wall glows warmer when the edit turns coral.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE COMP  
 
@@ -332,20 +332,20 @@ The first comp lit the room at 0.55: a bright royal-blue wall and a pale desk. A
 
 Dimmer towards the far edge, a lifted black level, the lamp reflected along one side, a faint moiré, a soft glow round the panel.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE EDITOR  
 
 #### Our editor, on that screen.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0021.webp)
+![Embedded image from page 11](assets/image-0021.webp)
 
 01. **Built, not captured**
 
 A Claude chat with the brief and the reply, the scene grid made of real frames, the voice waveform with live meters, the program monitor, an inspector for the text layer.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -354,7 +354,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 92 SOUNDS AND A WARM BED IN 36.3 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **MOVES**  
 
@@ -405,7 +405,7 @@ end
 
 ##### 2177 frames at 60 fps, −14 LUFS, true peak −1.5 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

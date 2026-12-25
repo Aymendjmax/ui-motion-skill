@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture of a host, five talking c
 *THE EDIT INSIDE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: one AI picture of a host, five talking c
 
 04. **The edit plays on a monitor in a 3D room, 224 sounds over a 112 BPM bed, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CHARACTER  
 
@@ -93,7 +93,7 @@ Photorealistic vertical 9:16 frame from a bright, clean agency talk video shot o
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE CLIPS  
 
@@ -119,7 +119,7 @@ Not only on the raw clip: a frame of the monitor in the final render next to the
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE CLOCK  
 
@@ -153,7 +153,7 @@ Every take plays at 1.08x. A pause keeps 0.16 s and runs the rest at 3.4x. Pause
 
 The voice starts 0.12 s before the first detected word, with a 20 ms fade. Without it the soft S of “Skip” was cut and the mix said “Get the studio”.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE SCENES  
 
@@ -164,7 +164,7 @@ Every scene shows the one thing she is saying, and every cut sits a few hundredt
 13. **SCENES IN** 28.6 S: HER SHOTS, GRAPHIC PAGES, AN END CARD
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **SCENES**  
 
@@ -204,7 +204,7 @@ Plan one scene per idea in my script, every cut just before its word. Whip, zoom
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  LINE 1  
 
@@ -240,7 +240,7 @@ On “hiding behind your logo” a grey placeholder logo rolls in over her face.
 
 HELLO, BUSINESS, OWNERS sit in the space above her, one after another.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  LINE 2  
 
@@ -282,7 +282,7 @@ Line 2: push in on “the truth” with the background going soft behind me. The
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  LINES 3 + 4  
 
@@ -318,7 +318,7 @@ WHAT BUILDS bends over her head and TRUST lands big below.
 
 On “Skip the studio and the crew” an indigo field opens behind her: her and the chair are cut out every frame, so the tags drop in between, get struck and fly off.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  LINE 4  
 
@@ -354,7 +354,7 @@ A card with a stopwatch whose hand sweeps a full minute while “one honest minu
 
 “Beat any polished ad” runs as two rings of type around her head, one behind her and one in front, turning in opposite directions.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  LINE 5 + END  
 
@@ -390,7 +390,7 @@ Back on her: likes, a new follower and comments pop up around her, ATTENTION on 
 
 “Your face is YOUR BEST LOGO”, three small steps and “Show up. Get seen.” No offer, no link.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE FRAME  
 
@@ -426,7 +426,7 @@ A Blender room (a deep indigo wall, sun through the windows, light oak) rendered
 
 The first second sits inside the player, then the camera pulls out to the room with a little motion blur.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -435,7 +435,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 224 SOUNDS OVER A 112 BPM HOUSE BED IN D  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **WHOOSH**  
 
@@ -469,7 +469,7 @@ dark bands: the graphic pages (plucks in the bed)   ·   keys: ticks and typing
 
 ##### 1717 frames at 60 fps, −14 LUFS, true peak −1.8 dBTP; closed lips in every still of this guide.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

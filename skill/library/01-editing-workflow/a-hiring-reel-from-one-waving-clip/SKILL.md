@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture of a woman in an espresso
 *The prompt*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one AI picture of a woman in an espresso
 *IT OPENS ON THE PROMPT IT CLOSES ON ITS TIMELINE*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One AI picture, one 8-second clip of her waving. She never speaks.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one AI picture of a woman in an espresso
 
 04. **Every transition slowed with a speed curve. 141 soft sounds, no voice.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAST  
 
@@ -67,7 +67,7 @@ Everything starts from one picture made with an AI image model. The whole room i
 *THE PICTURE THE CLIP MADE FROM IT*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE
@@ -81,7 +81,7 @@ Same face everywhere.Her standing photo for the FOUNDER card was made from this 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIP  
 
@@ -96,7 +96,7 @@ One 8-second video from the picture: she smiles, waves at the camera, lowers her
 *THE WAVE CALM AGAIN, HANDS IN HER LAP*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0006.webp)
+![Embedded image from page 4](assets/image-0006.webp)
 
 
 #### PROMPT — THE VIDEO
@@ -110,7 +110,7 @@ Static locked-off camera, no zoom. The woman smiles at the camera, lifts her rig
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE CLIP  
 
@@ -152,7 +152,7 @@ Before cutting, map every second of my clip: where her hands move, where she is 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -194,7 +194,7 @@ Extend the wall above her in every frame (grow it from a clean band of the wall,
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -234,7 +234,7 @@ COLOUR amber 198, 122, 24 from pale gold; cream small words; white pills
 
 CARDS her standing photo, two studio shots, a creator, a portrait: all generated
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE CAMERA  
 
@@ -272,7 +272,7 @@ Then a video of it.The same picture as the start frame: the reels spin, the ligh
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PACE  
 
@@ -312,14 +312,14 @@ The transitions are too fast. Keep the edit, but play every transition slower wi
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE FRAME  
 
 #### Open on the prompt, end on the timeline.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0017.webp)
+![Embedded image from page 10](assets/image-0017.webp)
 
 
 ![terminal timeline Founder Studio Camera Claude](assets/image-0018.webp)
@@ -353,7 +353,7 @@ Her clip is attached as a chip, the prompt types itself, three ticks, and the re
 
 At the end the edit shrinks above its real shots, titles and waveform, and replays at 3.9x with a playhead.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -376,7 +376,7 @@ THE SOUND MAP: 141 SOUNDS AND A SOFT BED IN 18.2 S
 terminal the edit timeline  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **MOVES**  
 
@@ -392,7 +392,7 @@ terminal the edit timeline
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -428,7 +428,7 @@ No glow or cut-out effect on a fast-moving hand.
 
 1093 frames at 60 fps, −14 LUFS, phone copy about 5 MB.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

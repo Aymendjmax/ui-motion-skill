@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: our 3D mascot hops off a billboard insid
 *ONE CHARACTER REFERENCE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,16 +42,16 @@ How the reel you just watched was made: our 3D mascot hops off a billboard insid
 *01*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.webp)
+![Embedded image from page 2](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.webp)
+![Embedded image from page 2](assets/image-0007.webp)
 
 Our mascot hops off a 3D billboard, walks out of the post’s video, over the caption, and turns his tablet round to show an edit and “Comment CLAUDE”.  
 
@@ -61,7 +61,7 @@ Our mascot hops off a 3D billboard, walks out of the post’s video, over the ca
 
 **04.475 frames at 60 fps, −14 LUFS. The city behind him never moves, the tablet screen sits still.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE STILL  
 
@@ -103,7 +103,7 @@ Use the image with the red border as the only character reference, do not draw t
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE START FRAME  
 
@@ -133,7 +133,7 @@ Edit the uploaded photo and change only one detail: the mascot tilts his head cl
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE VIDEO  
 
@@ -191,7 +191,7 @@ Make a vertical video from this photo as the first frame. The camera does not mo
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE POST  
 
@@ -227,7 +227,7 @@ Header, picture, buttons, likes, caption and comments are drawn in code, so ever
 
 In the first try he landed right on the edge and was out at once. With the edge lower he lands, walks, then steps out.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE MATTE  
 
@@ -267,7 +267,7 @@ Cut the mascot and his tablet out of this clip with SAM2, a key every 12 frames 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  STEPPING OUT  
 
@@ -313,7 +313,7 @@ Put the clip in the video window of the post. Inside the window draw the whole f
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  TIMING  
 
@@ -346,7 +346,7 @@ At 1.3x the clip jumps 2, then 3 frames, and the walk stutters. Mix the two near
 
 “Show the edit sooner.”That was the note on the first cut. With the faster walks the screen now shows at 5.4 s instead of 6.3, and the reel is 7.9 s instead of 8.7.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  STEADY  
 
@@ -378,7 +378,7 @@ first cut, up to 3.8 px final, up to 0.18 px
 
 “The camera shakes. Everything must be solid.”We had steadied his swaying head by moving the whole frame, so the city swung on every step. Now the frame only gets a fixed zoom. The sway comes off his layer alone, as a lean around his feet, and an empty plate of the city fills the few pixels he uncovers.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE TABLET  
 
@@ -418,7 +418,7 @@ Track the four corners of the green tablet screen. When it faces the camera, smo
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -427,7 +427,7 @@ STEP 10 / 11  ·  THE SOUND
 136 BPM, ONE GROOVE: THE DROP WHEN HE STEPS OUT, AGAIN ON THE SCREEN  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **billboard plaza out of the post the screen**  
 
@@ -475,7 +475,7 @@ Score this at 136 BPM half-time trap in C minor, one groove that never restarts:
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -505,7 +505,7 @@ Head, headphones and antenna in one piece in every frame.
 
 Measure the body, not the tip.To find his sway we first followed the top of the head, and the antenna made that number jump every frame. The centre of the top half of his body is steady.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

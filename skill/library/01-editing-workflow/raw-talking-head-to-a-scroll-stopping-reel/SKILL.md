@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One clean clip from a 4K video — her voice only, no music.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Our fonts, colours and sound.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -78,7 +78,7 @@ Write a Python script: from this 4K video cut [start]–[end] to 1080×1920 with
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -106,7 +106,7 @@ INVESTED comments fly out of a phone, the focus racks onto them
 
 LOSE a follower count falling: 12,480 → 8,164
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -140,7 +140,7 @@ A short electric crackle on each flash, quiet under her first word.
 
 *SETTLED*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -163,12 +163,12 @@ As they land, blur and dim the footage — the messages are the only sharp thing
 A soft band of light crosses each card as it lands; older ones step back.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -191,12 +191,12 @@ Three tilted cards fly in; each label fades up on the word it belongs to.
 Fade and rise a few pixels — no overshoot, no flying in from the side.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -222,7 +222,7 @@ Cut hits about 3 dB under the voice. Trim every tail under 0.3 s.
 
 Add a licensed track in the app. Export 1080×1920 at the source’s frame rate, −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -244,7 +244,7 @@ Under 30 s, ends on the strongest word.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

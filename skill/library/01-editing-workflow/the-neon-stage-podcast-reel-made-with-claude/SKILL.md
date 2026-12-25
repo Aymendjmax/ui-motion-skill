@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 36-second podcast clip: an AI host, a measured camera, neon stage scenes and B-roll on every line. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 36-second podcast clip: an AI host, a measured camera, neon stage scenes and B
 
 **04.860 frames, 80 sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW + VEO  
 
@@ -116,7 +116,7 @@ Use the picture as the first frame. He talks to a host off camera to the left, n
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -196,7 +196,7 @@ Write my new lines on [topic]: one per line of the edit, each with exactly the s
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  VOICE  
 
@@ -215,7 +215,7 @@ account A account B, converted to A’s voice a join, in a pause
 ROOM TONE IN EACH PAUSE, DB UNDER THE WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 0:01.7 −7 → −36  
 
@@ -245,7 +245,7 @@ Place my takes with no time-stretch: every phrase at 1.0×, only the pauses chan
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  CAMERA  
 
@@ -289,7 +289,7 @@ Measure the camera move of every host shot frame by frame and fit it to a smooth
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  PICTURE  
 
@@ -331,7 +331,7 @@ Where my pause is longer than the take’s pause, never hold a frame: fill it wi
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  ZOOM-OUT  
 
@@ -375,7 +375,7 @@ Zoom out from this exact photo: keep everything already in it the same and only 
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  B-ROLL  
 
@@ -431,7 +431,7 @@ For every B-roll moment, show what the words say: a camcorder screen for ‘ever
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  TYPE  
 
@@ -477,7 +477,7 @@ On the stage scenes, put the key word of each line in a glowing amber serif and 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -488,7 +488,7 @@ STEP 09 / 10  ·  SOUND
 80 SOUNDS, 33 LIBRARY SOUNDS USED AT MOST 3× EACH  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **B-roll host B-roll B-roll stage host B-roll stage**  
 
@@ -536,7 +536,7 @@ Give every visual event its own sound that fits the topic: a shutter on a flash,
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -585,7 +585,7 @@ true peak −0.4 dB
 
 ##### Host stills and thumbnails: mouth closed, eyes open.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

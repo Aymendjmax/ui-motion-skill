@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,12 +21,12 @@ ETHERON STUDIO  ·  FREE GUIDE
 How a finished edit was taken out of its before/after card, sharpened and given a new colour and its own sound, with the prompts to run it with Claude.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -39,7 +39,7 @@ How a finished edit was taken out of its before/after card, sharpened and given 
 *THE EDIT THE BEFORE / AFTER*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **The edit taken out of its card and made twice as sharp.**
 
@@ -49,7 +49,7 @@ How a finished edit was taken out of its before/after card, sharpened and given 
 
 04. **A storyboard as the before, on a 3D monitor with a slow push-in.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE PICTURE  
 
@@ -75,7 +75,7 @@ Here is my before/after video. List the formats available and take the sharpest.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE PICTURE  
 
@@ -109,7 +109,7 @@ If the file runs on in black after the last cut, end the video on that cut.
 
 *PURE WHITE PAGE*
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE PICTURE  
 
@@ -147,7 +147,7 @@ STAYS the Google logo, the bills and the grass are never touched
 
 *…CHANGES WITH IT*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE PICTURE  
 
@@ -156,10 +156,10 @@ STEP 04 / 09  ·  THE PICTURE
 Real-ESRGAN at 4×, blended with a plain Lanczos upscale (70 / 30) so skin doesn’t turn to plastic, then scaled down to 1080 × 1920. Type and edges get crisp. Faces stay as soft as the source.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 
 ![THE CARD’S PIXELS](assets/image-0013.webp)
@@ -177,7 +177,7 @@ THE CARD’S PIXELS
 
 **UPSCALED**
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE PICTURE  
 
@@ -186,11 +186,11 @@ STEP 05 / 09  ·  THE PICTURE
 Nothing is rebuilt, so nothing drifts: the wipes with their red edge, the negative flash cuts, the sliding pills and the falling bills all land on the same frame.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0015.webp)
+![Embedded image from page 7](assets/image-0015.webp)
 
 Then measure it.Scale your frame back down, compare it with the original: here the difference averages 2 levels out of 255.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE SOUND  
 
@@ -216,7 +216,7 @@ DETAILS 20–26 dB under the voice; no pops, no bubbles
 
 ##### Nothing on the words themselves. One master at −14 LUFS. No music: add yours in the app.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE BEFORE / AFTER  
 
@@ -246,7 +246,7 @@ Strokes draw on at each scene start and boil every few frames.
 
 *FINAL EDIT*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE BEFORE / AFTER  
 
@@ -280,7 +280,7 @@ The call to action sits on its own top layer and the crop is anchored to the top
 
 *AFTER 3 SECONDS*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -302,7 +302,7 @@ Your cover frame: mouth closed, every caption finished.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a new host from one picture, three talki
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a new host from one picture, three talki
 
 04. **The raw clip plays in the Source panel the whole time. 80 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE LOOK  
 
@@ -91,7 +91,7 @@ Photorealistic vertical 9:16 frame from a cinematic podcast interview, daytime. 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -102,7 +102,7 @@ Three sentences, three 8-second clips from the same start picture. Before any ed
 THE LIP CHECK (CLIP 1): LIPS OPEN WHERE THE VOICE IS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 lip gap (MediaPipe)
 voice energy
@@ -128,7 +128,7 @@ The slim man in the fitted charcoal sweater in the cognac armchair says, with on
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE HOOK  
 
@@ -173,7 +173,7 @@ pull-out, motion blur
 0.85 s the camera eases out to the room, with five sub-frames of motion
 blur.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE CUT-OUT  
 
@@ -209,7 +209,7 @@ Where the chair meets him it runs 4 px in under his soft edge; never out into th
 
 Feedback: “keep the chair in view the whole time”. The tightest framing is now 1.30x: armrests and seat always in.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TRANSITIONS  
 
@@ -236,7 +236,7 @@ STEP 05 / 10  ·  TRANSITIONS
 **WHERE THE TRANSITIONS SIT**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 **S1 S2 S3**  
 
@@ -262,7 +262,7 @@ RGB split up to 20 px, bands shoved sideways, a few posterised blocks, scanlines
 
 A drifting noise field from one edge, deep red to amber; white-hot for 1–2 frames only. The first try held white for 0.2 s and read as an empty screen.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE RHYTHM  
 
@@ -307,7 +307,7 @@ picture and voice skip together, so the lips stay on.
 
 Every jump is a new framing (tight, wide, tight) and its pill lands on the cut.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGES  
 
@@ -347,7 +347,7 @@ Six of our own edits land as cards, a lime bar rises above his head: THE BAR.
 
 9/10, PERFECTIONISM, small GROUP, STEPS: drawn between the frame and his matte.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE EDITOR  
 
@@ -360,7 +360,7 @@ STEP 08 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0021.webp)
+![Embedded image from page 10](assets/image-0021.webp)
 
 01. **Raw vs edit, one screen**
 
@@ -370,7 +370,7 @@ Bottom left plays the untouched clip at the same moment: no zoom, no graphics. T
 
 Above the monitor, about 40 px from its top edge: “Comment CLAUDE for the full guide”. Nothing else is written on the frame.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE ROOM  
 
@@ -402,7 +402,7 @@ A Blender room as three light passes: a deep olive fluted wall, a warm white bia
 
 Each frame, the screen’s average colour lights the room through the second pass, so every film burn flashes across the wall.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -411,7 +411,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 80 SOUNDS AND A BED IN E MINOR, 18.0 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **GLITCH**  
 
@@ -443,7 +443,7 @@ Every word heard: speech-to-text on the final mix finds all of them, in order; e
 
 ##### 1078 frames at 60 fps, −14 LUFS, true peak −1.3 dBTP; every face in this guide has closed lips.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

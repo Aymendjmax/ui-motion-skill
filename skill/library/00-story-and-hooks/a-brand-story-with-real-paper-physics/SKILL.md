@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -21,10 +21,10 @@ ETHERON STUDIO  ·  FREE GUIDE
 How the reel you just watched was made: a 1951 watch brand that never existed, a 3D camera through two photos, papers that fly, bend and land, and a sound for every move. No footage, no After Effects. With the prompts.  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.webp)
+![Embedded image from page 1](assets/image-0001.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![PHOTO 1, MID-FLIGHT](assets/image-0003.webp)
@@ -32,17 +32,17 @@ How the reel you just watched was made: a 1951 watch brand that never existed, a
 
 *PHOTO 1, MID-FLIGHT*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 16 seconds. A brand that never existed.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
 ![THE WALL](assets/image-0006.webp)
@@ -70,7 +70,7 @@ HALDORF, a made-up Swiss watch brand from April 1951, told in six spoken lines: 
 
 **04.979 frames at 60 fps, −14 LUFS. The same file made five trial looks, shown in step 10.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  SCRIPT + VOICE  
 
@@ -81,7 +81,7 @@ Six short lines, written first. Each one is generated three or four times with a
 SIX SPOKEN LINES, ELEVEN PICTURE BEATS ON THEIR WORDS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **1 2 3 4 5 6**  
 
@@ -144,17 +144,17 @@ Write a six-line founder story for a made-up 1951 watch brand, under 15 seconds 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  FLOW  
 
 #### Eleven photos, one empty wall.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0009.webp)
+![Embedded image from page 4](assets/image-0009.webp)
 
 
 ![THE WALL](assets/image-0010.webp)
@@ -169,16 +169,16 @@ STEP 02 / 11  ·  FLOW
 *THE BENCH*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0011.webp)
+![Embedded image from page 4](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0012.webp)
+![Embedded image from page 4](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0014.webp)
+![Embedded image from page 4](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0015.webp)
+![Embedded image from page 4](assets/image-0015.webp)
 
 
 ![FOUNDER 1](assets/image-0016.webp)
@@ -216,7 +216,7 @@ Landscape 16:9. Straight-on photo of the back wall of a 1950s watchmaker’s bas
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  3D  
 
@@ -225,7 +225,7 @@ STEP 03 / 11  ·  3D
 THE CAMERA FROM THE SIDE: WALL ON THE RIGHT, BENCH BELOW  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-02.webp)
+![Vector figure from page 5](assets/diagram-page-005-02.webp)
 
 top-down  
 
@@ -279,7 +279,7 @@ Eleven position keys and nine angle keys run through PCHIP, which never overshoo
 
 Blur per pixel comes from the true distance to the plane. The lens opens in the tilt, so the bench rises out of soft focus.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  PAPERS  
 
@@ -317,23 +317,23 @@ Every cell is shaded by its angle to the lamp. A soft shadow falls on the wall o
 
 Two traps.The back showed when the front should: the face is picked from the sign of the projected area. Fast papers went see-through in the motion blur, because the sub-frames were stacked on top of each other. Now the out-of-focus set is decided once per frame and the sub-frames are added up per sheet.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  FLIGHT  
 
 #### Throw, flip, slap, breathe.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0026.webp)
+![Embedded image from page 7](assets/image-0026.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0027.webp)
+![Embedded image from page 7](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0028.webp)
+![Embedded image from page 7](assets/image-0028.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0029.webp)
+![Embedded image from page 7](assets/image-0029.webp)
 
 
 ![1.84 S](assets/image-0030.webp)
@@ -398,23 +398,23 @@ It slaps on, tape lands on its top edge 0.13 s later, the bottom flaps and settl
 
 slow draft keeps the corners moving.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  DESK  
 
 #### The bench: a sheet, tape, letters.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0034.webp)
+![Embedded image from page 8](assets/image-0034.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0035.webp)
+![Embedded image from page 8](assets/image-0035.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0036.webp)
+![Embedded image from page 8](assets/image-0036.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0037.webp)
+![Embedded image from page 8](assets/image-0037.webp)
 
 
 ![FALLING](assets/image-0022.webp)
@@ -470,23 +470,23 @@ Drop my drafting sheet onto the bench like a falling leaf: sway, rock, a glide o
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE BURST  
 
 #### Dive, flash, six storefronts.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0041.webp)
+![Embedded image from page 9](assets/image-0041.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0042.webp)
+![Embedded image from page 9](assets/image-0042.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0043.webp)
+![Embedded image from page 9](assets/image-0043.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0044.webp)
+![Embedded image from page 9](assets/image-0044.webp)
 
 
 ![DIVE](assets/image-0045.webp)
@@ -562,7 +562,7 @@ A white ramp, a light sweep across the glass, then the letters of HALDORF rise o
 
 one.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE ROOM  
 
@@ -620,7 +620,7 @@ In Blender, render a 16-inch laptop on a dark desk at night, low and close, bulb
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  SOUND  
 
@@ -629,7 +629,7 @@ STEP 09 / 11  ·  SOUND
 70. **SOUND EFFECTS ON THE** PICTURE, THE SCORE UNDERNEATH
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 flash watch  
 
@@ -672,20 +672,20 @@ Score my edit at 128 BPM from the flash, with a watch tick as the hi-hat. Then g
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  TRIALS  
 
 #### Five looks, one file.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0057.webp)
+![Embedded image from page 12](assets/image-0057.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0058.webp)
+![Embedded image from page 12](assets/image-0058.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0059.webp)
+![Embedded image from page 12](assets/image-0059.webp)
 
 
 ![GREEN](assets/image-0060.webp)
@@ -730,10 +730,10 @@ STEP 10 / 11  ·  TRIALS
 *01. A palette per trial*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0066.webp)
+![Embedded image from page 12](assets/image-0066.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0068.webp)
+![Embedded image from page 12](assets/image-0068.webp)
 
 One small file holds a palette per look: wall, watch, letters, drafting sheet, label tape,  
 
@@ -749,7 +749,7 @@ the brick texture and the lamp’s warm light are kept. No new images.
 
 Two fixes.The higher cameras lifted the bulbs behind the text, so they were lowered by 14–20 cm. Navy letters vanished on the blue blueprint, so that look got white letters.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -785,7 +785,7 @@ Compare every frame of the render with the next and list every jump that isn’t
 
 ```
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

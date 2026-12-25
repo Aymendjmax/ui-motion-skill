@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 *REFERENCE YOURS: YOUR LOOK*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A clean take, pulled out of the before/after itself.**
 
@@ -54,7 +54,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 04. **A cleaned voice and 98 sounds, the big ones in his pauses.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 09  ·  THE SOURCE  
 
@@ -106,7 +106,7 @@ This before/after shows the raw and the edit side by side. Crop both cards. Matc
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 09  ·  THE SOURCE  
 
@@ -138,7 +138,7 @@ Build a clean plate of the room: per pixel, the median of frames where card and 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 09  ·  THE LOOK  
 
@@ -184,7 +184,7 @@ Cut me out with a matte at full resolution, plus a fixed mask for the desk, book
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 09  ·  THE LOOK  
 
@@ -236,7 +236,7 @@ Keep every scene, size, position and timing of this edit. Change only the look: 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 09  ·  THE LOOK  
 
@@ -272,7 +272,7 @@ A background remover kept only the phone. SAM2, with a few clicks on the fingers
 
 Your own app screen in Python: the score counts 0 → 748, GOOD types in. Sharp at any size.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 09  ·  THE MOTION  
 
@@ -302,7 +302,7 @@ Tiles, pills and the phone come up from below and overshoot a little. The DENIED
 
 The send arrow flies through six keyframes on a smooth curve, then taps.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 09  ·  THE SOUND  
 
@@ -319,7 +319,7 @@ Lows under the words, bright sounds where he breathes, effects ducked under his 
 THE SOUND MAP: 98 SOUNDS IN 15.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **LOWS**  
 
@@ -341,7 +341,7 @@ Split the voice from this audio and remove clicks and noise in the pauses. Put o
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 09  ·  THE BEFORE / AFTER  
 
@@ -371,7 +371,7 @@ Storyboard behind, edit in front, the edit’s sound.
 
 *FINAL EDIT*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 09  ·  PICTURE + SOUND  
 
@@ -390,10 +390,10 @@ STEP 09 / 09  ·  PICTURE + SOUND
 *ONE FRAME PER SCENE, CHECKED BY EYE*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0012.webp)
+![Embedded image from page 11](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0014.webp)
+![Embedded image from page 11](assets/image-0014.webp)
 
 Yours over the reference: every word lands on the same frame.  
 
@@ -407,7 +407,7 @@ Exact frame count (457), audio in sync, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 12
+### Page 12
 
 **RUN IT ALL WITH CLAUDE**  
 

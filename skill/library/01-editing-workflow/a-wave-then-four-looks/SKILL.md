@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,14 +25,14 @@ ETHERON STUDIO  ·  FREE GUIDE
 *TWO OF THE LOOKS, AS RENDERED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.webp)
+![Embedded image from page 1](assets/image-0003.webp)
 
 How the 11-second Look Lab reel was made: a wave on a rug, a cut to her laptop, and our own app where Claude restyles one take four times. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ On the screen runs our own app. Claude builds a look kit, the cursor clicks thro
 
 03. **No voice: a trap beat and a sound for every click. 654 frames at 60 fps, −14 LUFS, the CTA pill from the first frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE PLAN  
 
@@ -87,7 +87,7 @@ cut on the drop, 1.50 s
 shots  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **Palette Type Captions Looks**  
 
@@ -126,7 +126,7 @@ Plan an 11-second reel with no voice: 1.5 s of a woman waving from a rug next to
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  FLOW  
 
@@ -174,7 +174,7 @@ Vertical 9:16 photo from standing height, looking down at a slim woman sitting c
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  EDIT A STILL  
 
@@ -214,7 +214,7 @@ Edit the uploaded photo with the thick red border, using it as the only referenc
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  VEO  
 
@@ -268,7 +268,7 @@ In the laptop clip a finger rose oddly while she typed. Only the stretch with on
 
 resting on the trackpad is used, played forward and back so it never runs out.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  MATTE  
 
@@ -314,7 +314,7 @@ Make an 8 second video from the uploaded image. Static camera. She talks straigh
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  LOOKS  
 
@@ -394,14 +394,14 @@ Give this cut-out talking head four looks. Each one: a background gradient, a co
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  LOOK LAB  
 
 #### Our app, clicked by a script.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.webp)
+![Embedded image from page 9](assets/image-0031.webp)
 
 
 ![PALETTE](assets/image-0032.webp)
@@ -439,7 +439,7 @@ A list of times and targets. The cursor arcs to each one 0.6 s early, presses, a
 
 card lights up. A new look sweeps in from the right in 0.42 s.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  GREEN SCREEN  
 
@@ -481,7 +481,7 @@ Only green is replaced, so fingers stay in front. The green edge is cleaned, and
 
 of the screen’s colour glows on the keys.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  EDIT  
 
@@ -525,7 +525,7 @@ with a slight handheld sway.
 
 A sharpness pop at 1.8 s.The frame check caught it: the first render switched the zoom blur off in one step, and the picture snapped sharp 0.3 s after the cut. Now the blur fades out together with the push.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  SOUND  
 
@@ -534,7 +534,7 @@ STEP 10 / 11  ·  SOUND
 ONE GROOVE AT 136 BPM, A SOUND ON EVERY MOVE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 beats  
 
@@ -559,7 +559,7 @@ The drums stop one beat before the Looks tab and drop again as the grid lands.
 
 A trackpad click on every click, ticks as cards land, a swish and a sparkle for each look, a soft tone for “12 reels restyled”.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -583,7 +583,7 @@ In the room she sits, seen from the front and above: face, lap and laptop in one
 
 The CTA pill is on screen from the first frame to the last.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

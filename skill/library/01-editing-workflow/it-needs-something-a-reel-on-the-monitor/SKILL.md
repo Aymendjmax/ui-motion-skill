@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a new host from one picture, three talki
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a new host from one picture, three talki
 
 04. **The raw clip plays in the Source panel the whole time. 61 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE LOOK  
 
@@ -91,7 +91,7 @@ Photorealistic vertical 9:16 frame from a cinematic studio talk video, evening. 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -102,7 +102,7 @@ Three sentences, three 8-second clips from the same picture. Before any editing,
 THE LIP CHECK (CLIP 1): LIPS OPEN WHERE THE VOICE IS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 lip gap (MediaPipe)
 voice energy
@@ -128,7 +128,7 @@ The slim woman in the fitted black turtleneck sitting on the tall walnut bar sto
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE HOOK  
 
@@ -173,7 +173,7 @@ pull-out, motion blur
 
 Feedback: “after the glitch she stutters a little”. The first cut shook to a new random offset every 2 frames and cut the framing mid pull-out. Now: one damped bounce, and the framing eases out with the camera.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE CUT-OUT  
 
@@ -209,7 +209,7 @@ The tightest framing still shows the seat; every framing keeps the stool in the 
 
 Big words sit at y 250–310 of 1280. The first try put them at 350–440 and her head covered them.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  TRANSITIONS  
 
@@ -236,7 +236,7 @@ STEP 05 / 10  ·  TRANSITIONS
 **WHERE THE TRANSITIONS SIT**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 c1 v1 c2 c3 v2  
 
@@ -264,7 +264,7 @@ Gold, wine and cream blocks in clusters cover the cut for 0.3 s; each new shot s
 
 Deep red to amber from one edge. v1 held it near white for four frames; now she stays visible through the fire.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE RHYTHM  
 
@@ -300,7 +300,7 @@ Each one is a new framing plus a pixel or glitch transition, and a word lands on
 
 Talking runs 6–7 % faster; other silences keep 0.3 s and the rest runs 3.2x.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PAGES  
 
@@ -336,7 +336,7 @@ On “a hook that stops the scroll” three of our own edits fly up the right si
 
 A gold arch behind her, EDIT in wine, a watch-time line that stays high: 92 %.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE PAYOFF  
 
@@ -372,7 +372,7 @@ Close on her: “it needs” ... and “something.” slams in from 1.6x.
 
 A burn into the end card: “That something?”, the Claude spark, “an edit made with Claude”, etheron studio.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE EDITOR  
 
@@ -385,7 +385,7 @@ STEP 09 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0024.webp)
+![Embedded image from page 11](assets/image-0024.webp)
 
 01. **Raw vs edit, one screen**
 
@@ -399,7 +399,7 @@ Just above the monitor: “Comment CLAUDE for the full guide”. Nothing else.
 
 A Blender room: warm plaster, moonlight through a six-pane window, a mushroom lamp, a candle, dark walnut. The screen’s colour lights it every frame.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -408,7 +408,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 61 SOUNDS AND A 100 BPM BED IN E MINOR, 24.2 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **GLITCH**  
 
@@ -442,7 +442,7 @@ Every word heard: speech-to-text on the final mix finds all of them, in order (o
 
 ##### 1451 frames at 60 fps, −14 LUFS, true peak −1.6 dBTP; every face in this guide has closed lips.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

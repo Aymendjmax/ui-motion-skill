@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — STORYBOARD AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A real-estate talking head, a new picture every few seconds.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A hand-drawn storyboard of every scene as the before.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -85,7 +85,7 @@ businesses, off-plan
 26.2–30.2 S
 split carousel — mature areas, competition, supply
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -115,7 +115,7 @@ Every label, card and ring uses the same blue (#007EFF).
 
 *PLACE*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -124,7 +124,7 @@ Every label, card and ring uses the same blue (#007EFF).
 “One of the strongest real estate markets” is a claim — show it rising. A green line draws up over the skylinewhile he says it, with a glow on its tip. The words sit in the clear sky above the towers, the key words biggest.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0007.webp)
+![Embedded image from page 5](assets/image-0007.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -136,7 +136,7 @@ In this transcript, mark every claim about growth or numbers. For each, suggest 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -170,7 +170,7 @@ One word at a time in a dark pill where the two halves meet.
 
 *FOUR CARDS*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -193,9 +193,9 @@ Each new point whips the row left — fast out, slow in, a little motion blur.
 The last card peeks in on the left under a light veil.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -225,7 +225,7 @@ Over the street shot the same words blur in with the picture.
 
 *ONE WORD*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -259,7 +259,7 @@ Each card draws itself at its scene’s start — so it plays next to the edit.
 
 *SC 07 — B-ROLL*
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -281,7 +281,7 @@ Every storyboard card matches its scene.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

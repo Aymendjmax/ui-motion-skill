@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A single stool shot, condensed type and a cream page with a batch prompt. Here's
 *Archive take*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A single stool shot, condensed type and a cream page with a batch prompt. Here's
 *BURNOUT BEHIND HIM CLOSING FRAME*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Kai is a clip from a previous trial set; nothing new was paid for.**
 
@@ -50,7 +50,7 @@ A single stool shot, condensed type and a cream page with a batch prompt. Here's
 
 03. **Organic house at 112 BPM drives it, second fastest of the set.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE CLIP  
 
@@ -65,11 +65,11 @@ He sits on an oak stool against a terracotta wall with a paper lantern. That tak
 *FROM THE ARCHIVE ON SCREEN*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 Silent on purpose.He only smiles and settles, so the reel can run on music alone without a mouth moving out of sync.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE MATTE  
 
@@ -82,7 +82,7 @@ STEP 02 / 08  ·  THE MATTE
 *SOURCE FRAME CUT-OUT*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 01. **Interpolation**
 
@@ -102,7 +102,7 @@ Bring this clip to 60 fps and 1080 x 1920. Then make a matte of him for each fra
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE WORDS  
 
@@ -115,7 +115,7 @@ STEP 03 / 08  ·  THE WORDS
 *FIVE REELS*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.webp)
+![Embedded image from page 5](assets/image-0010.webp)
 
 
 ![ZERO BURNOUT](assets/image-0011.webp)
@@ -139,7 +139,7 @@ TYPE Barlow Condensed Black, Playfair Display Italic
 
 COLOUR warm white #FFF3E6 on terracotta; gold #F6C66B for lines
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE WORDS  
 
@@ -152,7 +152,7 @@ STEP 04 / 08  ·  THE WORDS
 *HEAD LINE + WORD BOX MARKS, LINE, DOT*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 01. **Placement from data**
 
@@ -162,7 +162,7 @@ His matte puts the head top near y 433 of 1920; the word centre goes just below 
 
 The glowing paper lantern is toned down inside the text band, and a dark halo sits behind the letters.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE PAGE  
 
@@ -186,7 +186,7 @@ Unlike the others, his page is light: cream paper, near-black words and a teal i
 
 Turn these 5 clips into 5 finished reels
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE PAGE  
 
@@ -206,7 +206,7 @@ On a light page the button is deep teal and its arrow white, the reverse of the 
 
 A teal line fills under the card, the percentage runs out, and the check lands with a small overshoot.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE WORDS  
 
@@ -219,7 +219,7 @@ STEP 07 / 08  ·  THE WORDS
 *DONE*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0018.webp)
+![Embedded image from page 9](assets/image-0018.webp)
 
 
 ![PILL](assets/image-0019.webp)
@@ -243,7 +243,7 @@ SMARTER is cut into letters from the whole word image, so spacing stays exact wh
 
 *OUR PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -254,7 +254,7 @@ A firm kick, claps and plucked chords. Filtered at first, the groove opens on th
 ALL 51 SOUNDS, BY KIND  ·  ORGANIC HOUSE KIT, 112 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 push push  
 
@@ -288,7 +288,7 @@ No word covers his face, at any frame.
 
 Final mix at −14 LUFS.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

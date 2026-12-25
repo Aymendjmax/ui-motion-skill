@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / rebuild and restyle
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — THE INTERVIEW AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Her shots re-cut from the 4K original — sharper than the reel.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Our own sound effects. No music in the file.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -76,7 +76,7 @@ Here's the transcript of a reel. Pick the 3 most unusual sentences and write sea
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -115,7 +115,7 @@ Below: the transcript of a reel with timestamps, and the transcript of the full 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -132,13 +132,13 @@ For every shot, find the same frame in the original and copy theframing: the cro
 *THE REEL — 720P THE SOURCE — 4K*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 TERMINAL — ONE SHOT, SAME FRAMING  
 
 ffmpeg -ss 114.27 -i interview_4k.webm -t 1.5 \ -vf "crop=1200:2133:1610:12,scale=1080:1920" shot_01.mp4
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -159,18 +159,18 @@ BRANDS SKIMS, PRIME, PayPal set as type — never the logo file
 MOTION same entry frames, our own easing  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0007.webp)
+![Embedded image from page 6](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -200,7 +200,7 @@ TERMINAL — VIDEO INPAINTING
 
 git clone https://github.com/sczhou/ProPainter python inference_propainter.py --video clip/ --mask masks/
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -226,7 +226,7 @@ Add a licensed track in the app when you post.
 
 1080×1920, 30 fps, about −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -248,7 +248,7 @@ Every graphic readable in one second.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

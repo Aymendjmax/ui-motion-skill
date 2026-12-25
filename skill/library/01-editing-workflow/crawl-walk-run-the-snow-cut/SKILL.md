@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one AI picture of a man in an olive over
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -65,7 +65,7 @@ One Nano Banana picture of a man in an olive overshirt on the hood of a silver c
 
 **04.298 sounds over our own 90 BPM lo-fi bed, −14 LUFS. Posted next to its storyboard.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 12  ·  THE CHARACTER  
 
@@ -97,7 +97,7 @@ Photorealistic vertical 9:16 frame from a cinematic retro film-look talk video, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 12  ·  THE CLIPS  
 
@@ -139,7 +139,7 @@ Every Veo clip invents its own take on the voice. Chatterbox voice conversion tu
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 12  ·  THE CLOCK  
 
@@ -150,7 +150,7 @@ Speech-to-text times all 108 words. Picture and voice share one time map per tak
 5. **TAKES: 32.3 S OF TALK AS RECORDED, 28.7 S ON THE REEL**
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 line 1  
 
@@ -186,7 +186,7 @@ Time every word of my clips. One time map per take for picture and voice: 1.05x,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 12  ·  THE SCENES  
 
@@ -197,7 +197,7 @@ Every cut sits a few hundredths before a spoken word. Seven scenes keep him on c
 20. **SCENES IN** 31.5 S: HIM ON CAMERA, PAGES IN CODE, EVERY CUT ON A WORD
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 **2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20**  
 
@@ -241,7 +241,7 @@ Plan 20 scenes on my words: cut 0.04–0.12 s before a word, my shots between pa
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 12  ·  THE PICTURES  
 
@@ -285,7 +285,7 @@ Each prompt repeats the outfit, closed shoes and “mouth closed”.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 12  ·  THE TYPE  
 
@@ -329,7 +329,7 @@ LINES Inter Tight 500
 
 ACCENT Instrument Serif Italic, one word per scene
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 12  ·  THE DESKTOP  
 
@@ -376,7 +376,7 @@ Draw a late-90s window in code (bevel, gradient title bar). Type my words into i
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 12  ·  THE PAGES  
 
@@ -412,7 +412,7 @@ The building picture has an empty gold-framed board. The poster is drawn in code
 
 The black-and-white handshake is cut out once; cream circles grow behind the two heads. The mat is drawn in code too: a grid, eight prints, one word at a time.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 12  ·  THE CUTS  
 
@@ -458,7 +458,7 @@ Between scenes: whips with motion blur, a cream silhouette flash with a photo-fl
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 12  ·  THE VERSIONS  
 
@@ -467,19 +467,19 @@ STEP 10 / 12  ·  THE VERSIONS
 This reel is one of a set: the same 20 scenes with a new person, place, lines and B-roll in each. Every line keeps its word count, so each scene still lands on the same word.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0024.webp)
+![Embedded image from page 12](assets/image-0024.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0025.webp)
+![Embedded image from page 12](assets/image-0025.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0026.webp)
+![Embedded image from page 12](assets/image-0026.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0027.webp)
+![Embedded image from page 12](assets/image-0027.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0028.webp)
+![Embedded image from page 12](assets/image-0028.webp)
 
 
 ![DESERT · 33.2 S](assets/image-0029.webp)
@@ -529,7 +529,7 @@ Four more versions of this edit: new person, place and B-roll each. Swap words i
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 12  ·  THE SOUND  
 
@@ -538,7 +538,7 @@ STEP 11 / 12  ·  THE SOUND
 **THE SOUND MAP: 298 SOUNDS OVER A 90 BPM LO-FI BED**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 **WHOOSH**  
 
@@ -574,7 +574,7 @@ dark bands: him on camera   ·   keys: one click per typed letter
 
 An effect that peaks on a word loses 3 dB and its low end; music and effects dip 9–10 dB in the voice band while the voice is on.
 
-### الصفحة 14
+### Page 14
 
 STEP 12 / 12  ·  STORYBOARD + QA  
 
@@ -612,7 +612,7 @@ Speech-to-text on the final mix reads every line word for word.
 
 Closed shoes in every picture; closed lips in every still of this guide.
 
-### الصفحة 15
+### Page 15
 
 **RUN IT ALL WITH CLAUDE**  
 

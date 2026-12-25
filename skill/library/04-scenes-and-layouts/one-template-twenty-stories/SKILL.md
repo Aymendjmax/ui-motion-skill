@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Creator learning & habits / creator practice
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How five versions of one reel were made in a single evening: four mini edits in 
 *TRIAL 1 OF 5*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -75,7 +75,7 @@ Five versions of one 2 x 2 reel. Each has four new mini stories: a grandmaster, 
 
 **04.7.2–8.2 s, 60 fps, −14 LUFS, zero jumps in QA in all five.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CONFIG  
 
@@ -86,7 +86,7 @@ The first version was one hand-built reel. To make five more, every choice moved
 **TRIAL PAGE PANELS TYPE MUSIC**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **B A**  
 
@@ -196,7 +196,7 @@ Turn this reel's code into a template. Move every word, colour, font, photo, the
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE WRITING  
 
@@ -236,7 +236,7 @@ Write 5 new sets of 4 mini stories in the same shapes as these. A: an old master
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  FLOW  
 
@@ -340,7 +340,7 @@ Portrait 9:16. Full-body fashion photo of a slim model with a platinum pixie cut
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE TEMPLATES  
 
@@ -349,19 +349,19 @@ STEP 04 / 10  ·  THE TEMPLATES
 The same panel template in all five trials, at the same beat:  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0020.jpeg)
+![Embedded image from page 6](assets/image-0020.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0021.jpeg)
+![Embedded image from page 6](assets/image-0021.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0022.jpeg)
+![Embedded image from page 6](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0023.jpeg)
+![Embedded image from page 6](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0024.jpeg)
+![Embedded image from page 6](assets/image-0024.jpeg)
 
 
 ![B · LOOKBOOK](assets/image-0025.jpeg)
@@ -370,16 +370,16 @@ The same panel template in all five trials, at the same beat:
 *B · LOOKBOOK*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0026.jpeg)
+![Embedded image from page 6](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0027.jpeg)
+![Embedded image from page 6](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0028.jpeg)
+![Embedded image from page 6](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0029.jpeg)
+![Embedded image from page 6](assets/image-0029.jpeg)
 
 C · THE TWIST  
 
@@ -395,7 +395,7 @@ Every line is measured before it is drawn and shrunk to fit its width, so “you
 
 unforgettable.” fits where “quiet edge.” did.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  READABILITY  
 
@@ -439,7 +439,7 @@ The cut-out of the person is drawn on top again, so only the top of the head cov
 
 the letters.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE FRAME  
 
@@ -493,7 +493,7 @@ never the same.
 
 first frame to the last. The round badge flips to the left or right end.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE TEMPO  
 
@@ -545,7 +545,7 @@ Express every time in the reel as a number of beats at the version's BPM: the dr
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE MUSIC  
 
@@ -566,7 +566,7 @@ TRIAL 5 string · 124 BPM · Bm – G – D – A
 TRIAL 4: 58 SOUND MOMENTS, EACH WRITTEN BY THE MOVE THAT MAKES IT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-02.webp)
+![Vector figure from page 10](assets/diagram-page-010-02.webp)
 
 whoosh  
 
@@ -598,7 +598,7 @@ Whooshes, pops and the logo hit are tuned to the trial's key, so they sit inside
 
 music.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  LOUDNESS  
 
@@ -649,7 +649,7 @@ plain limiter, -2.4 dB ceiling with the frame-one fix
 TRIAL 3, THE FIRST 50 MS AFTER AAC ENCODING  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 0 dBFS: bars that hit it are clipped (red)  
 
@@ -671,7 +671,7 @@ Encode the mix to AAC, measure its true peak and where it happens. If it is in t
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE  
 
@@ -699,7 +699,7 @@ Big changes may happen only on the drop and on planned cuts; the chart shows the
 
 All five: 60 fps, −14 LUFS, true peak −1.4 dBTP or lower on the phone copies.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 13-second reel in a Claude window: eight posters, one narrator, crimson and bone, and a sound on every move. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 13-second reel in a Claude window: eight posters, one narrator, crimson and bo
 
 **04.784 frames at 60 fps, 24 sounds on things you see, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  FLOW  
 
@@ -122,7 +122,7 @@ Pick the one whose edges key cleanly; hair and cables are the hard part.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  SCRIPT  
 
@@ -190,7 +190,7 @@ Write my new lines on [topic], one per line of the edit, each about as long when
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  LOOK  
 
@@ -260,7 +260,7 @@ Recolour the room to deep teal: keep each pixel’s brightness, swap its colour,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  POSTERS  
 
@@ -318,7 +318,7 @@ Put each photo where the layout needs its subject, cut out on green and graded b
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  VOICE  
 
@@ -362,7 +362,7 @@ Cut my takes only where they are silent: the quietest 20 ms in the pause, at lea
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SYNC  
 
@@ -408,7 +408,7 @@ Place every voice piece so its first word lands on its own poster, fitted agains
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  BRIGHTNESS  
 
@@ -450,7 +450,7 @@ photo shows.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  MATTE  
 
@@ -496,7 +496,7 @@ Give the portrait a person matte (run the matting model on the still a few times
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -507,7 +507,7 @@ STEP 09 / 10  ·  SOUND
 24 SOUNDS, ONE FAMILY, NO LIBRARY SOUND USED TWICE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **gramophone headphones speaker recordist street record player console + tape listener**  
 
@@ -553,7 +553,7 @@ Give every move its own sound from one family that fits the topic: a needle drop
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -600,7 +600,7 @@ true peak −1.1 dB
 
 ##### No photo edges in the black, no hidden layers.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

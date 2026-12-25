@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Ten seconds, one old clip and a page with a prompt card. Here is how this hook r
 *The old clip*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ Ten seconds, one old clip and a page with a prompt card. Here is how this hook r
 *TWO WORDS BEHIND HIM THE PILL AT THE END*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Marcus comes from a clip made a few days ago for another reel: no new credits.**
 
@@ -50,7 +50,7 @@ Ten seconds, one old clip and a page with a prompt card. Here is how this hook r
 
 03. **A glass sound kit at 100 BPM opens up when the page arrives.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE CLIP  
 
@@ -65,11 +65,11 @@ Nothing new was generated. The clip came from an earlier project, and it was pic
 *THE CLIP AS IT CAME IN THE REEL*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 Why silent matters.There is no voice in this reel. A moving mouth with no sound looks broken, so clips where the lips move were ruled out first.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE MATTE  
 
@@ -82,7 +82,7 @@ STEP 02 / 08  ·  THE MATTE
 *A FRAME OF THE CLIP HIS CUT-OUT*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 01. **From 24 to 60 fps**
 
@@ -102,7 +102,7 @@ Take this 8-second clip, scale it to 1080 x 1920 and interpolate it to 60 fps. T
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE WORDS  
 
@@ -140,7 +140,7 @@ TYPE Satoshi Black for the big words, Instrument Serif Italic for the small line
 
 COLOUR ice white #EEF3FF on slate blue; amber #FFB547 for lines and dots
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE WORDS  
 
@@ -153,7 +153,7 @@ STEP 04 / 08  ·  THE WORDS
 *HEAD TOP (LINE) AND WORD BOX CORNER MARKS, DOT, SWOOSH*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 01. **The word hides behind hair**
 
@@ -163,7 +163,7 @@ His head top is measured from the matte and the word lands just under it, so his
 
 The white globe behind him looked as if it sat in front of the white letters. Bright spots inside the text band are pulled down, and a soft dark halo backs every big word.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE PAGE  
 
@@ -187,7 +187,7 @@ At 4.3 seconds the whole shot pushes left with motion blur, and a dark navy page
 
 Make my first second impossible to skip
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE PAGE  
 
@@ -207,7 +207,7 @@ The button shrinks a little when pressed, and a ring ripples out from it.
 
 A thin amber bar fills under the card while the label counts up in percent, then flips to Done.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE WORDS  
 
@@ -245,7 +245,7 @@ From 8.3 seconds a dark pill reads Edited by Claude and Comment CLAUDE for the f
 
 *OUR PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -256,7 +256,7 @@ Bright keys over a soft kick at 100 BPM, filtered until the page arrives. Every 
 ALL 52 SOUNDS, BY KIND  ·  GLASS KIT, 100 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 push push  
 
@@ -290,7 +290,7 @@ No letter ever crosses his face.
 
 −14 LUFS, peaks under −1.5 dB for the phone.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

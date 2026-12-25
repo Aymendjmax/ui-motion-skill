@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One clip from a 4K podcast — every pause cut out.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Her voice and sound effects only — no music.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -78,7 +78,7 @@ Here is the transcript of a podcast episode with word timings. Find the 25–30 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -118,7 +118,7 @@ On “the worst”, zoom in on the host’s face.
 
 *PUNCH*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -141,12 +141,12 @@ Small white caption, the keyword in serif italic on a blue box.
 On the party B-roll, a chip pops for each question as she asks it.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0009.webp)
+![Embedded image from page 5](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.webp)
+![Embedded image from page 5](assets/image-0010.webp)
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -174,7 +174,7 @@ DEAD ENDS lines run into a wall
 
 THREE QUESTIONS cards 01, 02, 03 on one page
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -197,12 +197,12 @@ Earlier cards dim when a new one comes; she returns in between.
 At the end all three light up with a check mark.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -228,7 +228,7 @@ Whips and air whooshes, 3–5 dB under the voice.
 
 Voice + effects to −14 LUFS with a limiter. Music goes on in the app.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -250,7 +250,7 @@ No word clipped at a cut — transcribe the edit again.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

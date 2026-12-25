@@ -12,14 +12,14 @@ vector_figure_crops: 2
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
 #### Nine lines, ninefilm shots  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 A 30-second reel that plays like a short film: one woman, one calm voice, and a new picture for every line she says.  
 
@@ -36,34 +36,34 @@ Framed for the phone, with captions
 **ready to paste**  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0003.jpeg)
+![Embedded image from page 1](assets/image-0003.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0004.jpeg)
+![Embedded image from page 1](assets/image-0004.jpeg)
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0005.jpeg)
+![Embedded image from page 1](assets/image-0005.jpeg)
 
-### الصفحة 2
+### Page 2
 
 #### A film, not a talking head  
 
 She never talks into the camera. Her voice runs over the pictures, and the pictures change with what she says.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.jpeg)
+![Embedded image from page 2](assets/image-0006.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.jpeg)
+![Embedded image from page 2](assets/image-0007.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0008.jpeg)
+![Embedded image from page 2](assets/image-0008.jpeg)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0009.jpeg)
+![Embedded image from page 2](assets/image-0009.jpeg)
 
 One line, one picture.Nine sentences, nine places. Each picture shows what the sentence means.  
 
@@ -73,7 +73,7 @@ Two colors.Deep teal and warm mustard come back in every shot, from the wall to 
 
 No lip sync needed.Her mouth stays closed, so any shot can go under any word.
 
-### الصفحة 3
+### Page 3
 
 
 ![Beforeyou start](assets/image-0010.jpeg)
@@ -109,62 +109,62 @@ A free tool that makes in-between frames. It slows a short calm moment down with
 
 It works in a folder on your computer: it cuts, draws, mixes and checks the video for you.
 
-### الصفحة 4
+### Page 4
 
 #### One line, one picture  
 
 Write the picture next to the sentence before you make anything. Our nine lines:  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0012.jpeg)
+![Embedded image from page 4](assets/image-0012.jpeg)
 
 0.3 s
 Nothing is ever finished, Leo.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0013.jpeg)
+![Embedded image from page 4](assets/image-0013.jpeg)
 
 3.0 s
 You either show it, or it stays an idea.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0014.jpeg)
+![Embedded image from page 4](assets/image-0014.jpeg)
 
 6.5 s
 If you wait for the perfect moment, you usually never start.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0015.jpeg)
+![Embedded image from page 4](assets/image-0015.jpeg)
 
 12.6 s
 One posted video teaches you more than a hundred drafts.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0016.jpeg)
+![Embedded image from page 4](assets/image-0016.jpeg)
 
 16.6 s
 Then you make the next one.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0017.jpeg)
+![Embedded image from page 4](assets/image-0017.jpeg)
 
 18.6 s
 But what if nobody watches?  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0018.jpeg)
+![Embedded image from page 4](assets/image-0018.jpeg)
 
 21.5 s
 Not one comment under the video?  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0019.jpeg)
+![Embedded image from page 4](assets/image-0019.jpeg)
 
 24.0 s
 Tomorrow, you post again.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0020.jpeg)
+![Embedded image from page 4](assets/image-0020.jpeg)
 
 26.4 s
 That is how you really grow.  
@@ -183,7 +183,7 @@ Mark one long pause in the middle, where a picture can breathe for two seconds.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 
 ![One facein every room](assets/image-0021.jpeg)
@@ -192,16 +192,16 @@ Mark one long pause in the middle, where a picture can breathe for two seconds.
 *One facein every room*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0022.jpeg)
+![Embedded image from page 5](assets/image-0022.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0023.jpeg)
+![Embedded image from page 5](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0024.jpeg)
+![Embedded image from page 5](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0025.jpeg)
+![Embedded image from page 5](assets/image-0025.jpeg)
 
 Describe her the same way every time.Copy one block of words into every prompt: hair, eyes, earrings, the top.  
 
@@ -219,7 +219,7 @@ Soft warm light from the left, the other half of her face in shadow. Behind her,
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### One photo, six looks  
 
@@ -279,7 +279,7 @@ Every object stays at the same place and size. No text, no numbers, no scale bar
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Green for whatmoves  
 
@@ -292,7 +292,7 @@ When something has to walk, spin or appear twice, make it on a flat green backgr
 *Three of her, placed in an empty pool hall*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0033.jpeg)
+![Embedded image from page 7](assets/image-0033.jpeg)
 
 
 ![From above, turned in code on a floor of pages](assets/image-0034.jpeg)
@@ -301,7 +301,7 @@ When something has to walk, spin or appear twice, make it on a flat green backgr
 *From above, turned in code on a floor of pages*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0035.jpeg)
+![Embedded image from page 7](assets/image-0035.jpeg)
 
 No shadow on the green.Claude adds a soft shadow later, in the right direction.  
 
@@ -321,7 +321,7 @@ Heads and feet fully inside the frame. No shadow on the background, no text.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Same place, new moment  
 
@@ -334,7 +334,7 @@ Change one thing and keep everything else. Then a slow fade between the two look
 *night same photo, sunrise*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0037.jpeg)
+![Embedded image from page 8](assets/image-0037.jpeg)
 
 
 ![the eye](assets/image-0038.jpeg)
@@ -372,23 +372,23 @@ No text.
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Eight seconds, keep the calm  
 
 Each moving shot is one 8-second Veo clip that starts on a still. You rarely need all eight seconds.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0041.jpeg)
+![Embedded image from page 9](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0042.jpeg)
+![Embedded image from page 9](assets/image-0042.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0043.jpeg)
+![Embedded image from page 9](assets/image-0043.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0044.jpeg)
+![Embedded image from page 9](assets/image-0044.jpeg)
 
 Our armchair shot.In the clip she lifts her arm onto the backrest. On the small screen it looked unclear, so we cut it. We kept 1.5 calm seconds and stretched them to 3 with RIFE, which invents the frames in between.  
 
@@ -412,14 +412,14 @@ Locked camera, no zoom, no cuts, no text. Silent, no voice, no music.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### The voicecomes first  
 
 We made the voice with Veo too: four takes of her speaking, and we kept only the sound. Then every picture got its place from it.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **take 1 take 2 take 3 take 4**  
 
@@ -450,7 +450,7 @@ Save where every line starts and ends, then read the words back and compare them
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### The wordhits the picture  
 
@@ -560,7 +560,7 @@ Then give me a table: the key word of each line, the second it starts, the pictu
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### A turnwithout bumps  
 
@@ -583,16 +583,16 @@ From above, she turns with the chair. In our first try the speed jumped, and the
 *degrees per frame, over 30 frames*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0054.jpeg)
+![Embedded image from page 12](assets/image-0054.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0056.jpeg)
+![Embedded image from page 12](assets/image-0056.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0057.jpeg)
+![Embedded image from page 12](assets/image-0057.jpeg)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0058.jpeg)
+![Embedded image from page 12](assets/image-0058.jpeg)
 
 She lands still turningat about the speed of the empty chair before, then slows down. Never faster again.  
 
@@ -612,7 +612,7 @@ Add motion blur: mix as many small steps per frame as the fastest edge moves in 
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Changes witha reason  
 
@@ -623,67 +623,67 @@ Add motion blur: mix as many small steps per frame as the fastest edge moves in 
 *Every change between shots means something. Four of them:*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0059.jpeg)
+![Embedded image from page 13](assets/image-0059.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0060.jpeg)
+![Embedded image from page 13](assets/image-0060.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0062.jpeg)
+![Embedded image from page 13](assets/image-0062.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0063.jpeg)
+![Embedded image from page 13](assets/image-0063.jpeg)
 
 Tiles open on her face: the drafts give way to her.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0064.jpeg)
+![Embedded image from page 13](assets/image-0064.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0065.jpeg)
+![Embedded image from page 13](assets/image-0065.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0066.jpeg)
+![Embedded image from page 13](assets/image-0066.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0067.jpeg)
+![Embedded image from page 13](assets/image-0067.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0068.jpeg)
+![Embedded image from page 13](assets/image-0068.jpeg)
 
 A white flash on “idea”, then the picture blooms back.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0069.jpeg)
+![Embedded image from page 13](assets/image-0069.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0070.jpeg)
+![Embedded image from page 13](assets/image-0070.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0071.jpeg)
+![Embedded image from page 13](assets/image-0071.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0072.jpeg)
+![Embedded image from page 13](assets/image-0072.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0073.jpeg)
+![Embedded image from page 13](assets/image-0073.jpeg)
 
 The hourglass breaks into tiles, her shadow steps out, the hall fills in.  
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0074.jpeg)
+![Embedded image from page 13](assets/image-0074.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0075.jpeg)
+![Embedded image from page 13](assets/image-0075.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0076.jpeg)
+![Embedded image from page 13](assets/image-0076.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0077.jpeg)
+![Embedded image from page 13](assets/image-0077.jpeg)
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0078.jpeg)
+![Embedded image from page 13](assets/image-0078.jpeg)
 
 The word on the eye turns into a strip of tape on the desk.  
 
@@ -706,7 +706,7 @@ Show me each one before and after, 5 frames in a row.
 
 ```
 
-### الصفحة 14
+### Page 14
 
 
 ![Small cardstell the story](assets/image-0079.jpeg)
@@ -715,7 +715,7 @@ Show me each one before and after, 5 frames in a row.
 *Small cardstell the story*
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0080.jpeg)
+![Embedded image from page 14](assets/image-0080.jpeg)
 
 A post’s life, around her.Posted, day 47, 0 comments, uploading, draft 12. Seven cards land 3 to 4 frames apart, the speech bubble right on “comment”.  
 
@@ -733,14 +733,14 @@ Rounded, in[#E3A72F]and[#0E2A2E], with a soft shadow. Each one flies in over 0.4
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### 174 sounds, each on a move  
 
 Something you can see happens on every sound. Most are quiet, and they all duck under the voice.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 15](assets/diagram-page-015-02.webp)
+![Vector figure from page 15](assets/diagram-page-015-02.webp)
 
 **Changes**  
 
@@ -778,23 +778,23 @@ Under every spoken line, keep all effects at least[8]dB below the voice. Final l
 
 ```
 
-### الصفحة 16
+### Page 16
 
 #### The filmon a phone page  
 
 The film is wide. On a phone it sits as a card on a colored page, with the captions above it and the call to action below.  
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0081.jpeg)
+![Embedded image from page 16](assets/image-0081.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0082.jpeg)
+![Embedded image from page 16](assets/image-0082.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0083.jpeg)
+![Embedded image from page 16](assets/image-0083.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0084.jpeg)
+![Embedded image from page 16](assets/image-0084.jpeg)
 
 2 to 4 words at a time.22 short phrases for 61 words.  
 
@@ -823,7 +823,7 @@ Show me 4 frames before you render it all.
 
 ```
 
-### الصفحة 17
+### Page 17
 
 #### Let Claudecheck itself  
 

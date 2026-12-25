@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,7 +32,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 13-second reel: Claude Code on a laptop and three app promos playing side by side, every move timed to the frame, a sound on each one. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ A 13-second reel: Claude Code on a laptop and three app promos playing side by s
 
 **04.780 frames, 41 hits from 32 sounds, Comment “CLAUDE” on every frame.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  LAYOUT  
 
@@ -79,7 +79,7 @@ STEP 01 / 10  ·  LAYOUT
 Before anything is drawn, the layout becomes numbers: where the panel sits, how big each card is, which one is big and on which frame it hands over.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.jpeg)
+![Embedded image from page 3](assets/image-0007.jpeg)
 
 THE PANEL AT 1 S: GATEPASS IS BIG, THE OTHER TWO PLAY DIMMED  
 
@@ -108,7 +108,7 @@ Measure the panel and the three cards frame by frame at 60 fps: position, size, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  FILMS  
 
@@ -154,7 +154,7 @@ Build each app film as vector UI in Python at 60 fps: phone, cards, icons and he
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCRIPT  
 
@@ -214,7 +214,7 @@ New topic: [topic]. Write one headline for each headline of the films, with the 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  LOOK  
 
@@ -274,7 +274,7 @@ Give each app one colour: coral, teal, amber. Make the panel cream, keep the tit
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  FLOW  
 
@@ -318,7 +318,7 @@ The cover is square for the player; the lounge is 9:16 with the dark sky on top.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  ROOM  
 
@@ -362,7 +362,7 @@ Swap the room: an airport lounge at blue hour behind a glass wall, a plain airli
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  TERMINAL  
 
@@ -408,7 +408,7 @@ Draw a Claude Code session on the laptop screen: my prompt, the files it writes,
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  MOTION  
 
@@ -461,7 +461,7 @@ Fit every measured move to a smooth curve. Print the speed per frame and check f
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  SOUND  
 
@@ -472,7 +472,7 @@ STEP 09 / 10  ·  SOUND
 41. **HITS FROM** 32 SOUNDS, NONE USED MORE THAN 2×
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **Gatepass Pack Smart Strolla**  
 
@@ -520,7 +520,7 @@ Cut the track so its drop lands on [frame]. Then give every visual event its own
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  QA  
 
@@ -567,7 +567,7 @@ The terminal stays sharp on the new screen.
 
 No sound file more than twice.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

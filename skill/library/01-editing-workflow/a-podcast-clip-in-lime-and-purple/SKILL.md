@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the before/after you just watched was built, step by step. With the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -55,7 +55,7 @@ How the before/after you just watched was built, step by step. With the prompts 
 
 **04.33 sounds on a trap bed, one per move.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SOURCE  
 
@@ -74,7 +74,7 @@ Neon reads on grey and black. A bright set would fight every colour.
 The full episode, not a clip of it. The style punches in later; 4K keeps it sharp.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0005.webp)
+![Embedded image from page 3](assets/image-0005.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -86,7 +86,7 @@ Find a podcast in 4K with a dark set where the guest gives concrete numbers abou
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CUT  
 
@@ -120,7 +120,7 @@ Join these two answers: [times]. Cut every pause and stumble inside a silence me
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE LOOK  
 
@@ -154,7 +154,7 @@ THE EDIT, PART BY PART
 
 *PURPLE ACT*
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE OPEN  
 
@@ -173,7 +173,7 @@ A 3D coin, rendered once in Blender at 72 angles, spins in and settles beside hi
 On “small businesses” it breaks into shards, with sparks and a short flash.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
 ![THE COIN, SIX OF ITS 72 ANGLES](assets/image-0009.webp)
@@ -189,7 +189,7 @@ On “small businesses” it breaks into shards, with sparks and a short flash.
 
 **THE PIXEL OPEN**
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE NUMBERS  
 
@@ -235,7 +235,7 @@ A slow push in, the room goes grey and soft, the number in lime.
 
 *THE PUSH IN*
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PRICE  
 
@@ -275,7 +275,7 @@ When he says the price, show a dark pill that counts from the first number to th
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE PURPLE ACT  
 
@@ -321,7 +321,7 @@ An AI call screen with a live waveform, a wobbly purple neon loop around it.
 
 *THE ACT ON PAPER*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SOUND  
 
@@ -342,7 +342,7 @@ The bed drops out just before purple, then a hit. It comes up on the end card.
 THE SOUND MAP: 33 SOUNDS ON A TRAP BED, 38 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 **MOVES**  
 
@@ -354,7 +354,7 @@ THE SOUND MAP: 33 SOUNDS ON A TRAP BED, 38 S
 
 **VOICE**
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE BEFORE / AFTER  
 
@@ -388,7 +388,7 @@ Each card draws itself at its scene’s start, so the two play side by side.
 
 *FINAL EDIT*
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -407,7 +407,7 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY GRAPHIC, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0024.webp)
+![Embedded image from page 12](assets/image-0024.webp)
 
 Every graphic lands on its word, checked against the word times.  
 
@@ -421,7 +421,7 @@ Exact frame count (1887), 50 fps, −14 LUFS.
 
 Claude measures sound, but it can’t hear it. Watch it once on your phone, sound on, and send your notes.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A candle-lit portrait clip from an earlier reel, rebuilt into a ten-second story
 *Earlier footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ A candle-lit portrait clip from an earlier reel, rebuilt into a ten-second story
 *THE EDIT BEHIND HER FINAL FRAME*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Sofia's clip already existed, so the edit cost zero generations.**
 
@@ -50,7 +50,7 @@ A candle-lit portrait clip from an earlier reel, rebuilt into a ten-second story
 
 03. **A dreamy half-time kit at 84 BPM fills the silence.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE CLIP  
 
@@ -65,11 +65,11 @@ Her shot on a pink velvet pouf, candles at her feet, came from another trial. Sh
 *ORIGINAL TAKE USED HERE*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 A rule worth keeping: no voice in the edit means no talking in the clip. Three other candidates were dropped because their lips moved.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE MATTE  
 
@@ -82,7 +82,7 @@ STEP 02 / 08  ·  THE MATTE
 *BEFORE HER MATTE, FRAME 72*
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 01. **More frames than it was born with**
 
@@ -102,7 +102,7 @@ Interpolate this clip to 60 fps at 1080 x 1920. Cut her out in every frame, keep
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE WORDS  
 
@@ -140,7 +140,7 @@ TYPE Big Shoulders Display Black with Instrument Serif Italic
 
 COLOUR blush #FFE6EF on plum; rose #FF7AA8 for the swoosh and dots
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE WORDS  
 
@@ -153,7 +153,7 @@ STEP 04 / 08  ·  THE WORDS
 *MEASURED HEAD LINE, WORD BOX BRACKETS AND A ROSE DOT*
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0013.webp)
+![Embedded image from page 6](assets/image-0013.webp)
 
 01. **Her head sets the height**
 
@@ -163,7 +163,7 @@ The highest row of her matte gives the line; the big words are centred just unde
 
 Bright flames inside the word band are dimmed slightly, so the letters never look pasted under a light.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE PAGE  
 
@@ -172,7 +172,7 @@ STEP 05 / 08  ·  THE PAGE
 A sideways push with blur takes us off her. Raw clip in. lands first; Story is the one word set in rose italic.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.webp)
+![Embedded image from page 7](assets/image-0014.webp)
 
 RAW CLIP IN. STORY OUT.  
 
@@ -186,7 +186,7 @@ RAW CLIP IN. STORY OUT.
 
 Find the story hiding in this footage
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE PAGE  
 
@@ -206,7 +206,7 @@ The rose button is pressed, a ring opens around it and fades.
 
 Editing climbs from 0 to 100 percent in under half a second, before Done replaces it.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE WORDS  
 
@@ -244,7 +244,7 @@ Thin four-point stars twinkle beside the word and turn slowly, the last flourish
 
 *OUR PILL*
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -255,7 +255,7 @@ A wide pad and soft keys at 84 BPM with a half-time feel. The low-pass opens ful
 ALL 51 SOUNDS, BY KIND  ·  DREAMY KIT, 84 BPM  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 push push  
 
@@ -289,7 +289,7 @@ Every letter sits behind hair or beside her, never on her face.
 
 Mix lands at −14 LUFS.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

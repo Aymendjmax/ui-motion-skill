@@ -1,10 +1,10 @@
-# لا ترسم الكلام، مثّله
-لكل جملة اسأل: لو أُطفئ الصوت والنص، ما الذي يُفهِم الفكرة؟
-| المعنى | تمثيل (أمثلة على طريقة التفكير) |
+# Don't draw the words, stage them
+For each line ask: with sound and text off, what makes the idea understood?
+| Meaning | Staging (examples of the thinking) |
 |---|---|
-| كل واحد يعمل وحده | أشخاص متباعدون، ثم مطر رسائل متعارضة |
-| بطء وتعطّل | كتابة تتمطط، أيقونة إيقاف |
-| الأدوات لا تتعاون | شعارات مكدسة متلاصقة بلا ترابط |
-| التوحيد | عناصر متفرقة تدور في مدار واحد ثم تدخل لوحة واحدة |
+| Everyone works alone | people far apart, then a rain of conflicting messages |
+| Slow and stuck | stretched typing, a pause symbol |
+| Tools don't cooperate | logos crammed together with no link |
+| Unification | scattered items join one orbit, then enter one board |
 
-**ممنوع** أن يكون المشهد: عنوان + بطاقات + أيقونات عامة. اخترع التمثيل من عالم منتج المستخدم.
+A scene of **title + cards + generic icons is forbidden**. Invent the staging from the world of the user's product.

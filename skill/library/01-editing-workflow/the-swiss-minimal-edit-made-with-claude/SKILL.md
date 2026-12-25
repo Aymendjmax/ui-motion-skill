@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -34,7 +34,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 35-second before/after: one AI host, a black-and-white product page, icons drawn in code, B-roll on the words and our own sound. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -74,7 +74,7 @@ A Before card and an After card on a light page, labelled Raw footage and Opus 5
 
 **04.1051 frames at 30 fps and 65 sounds of our own, each one on something you see.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  FLOW + VEO  
 
@@ -120,7 +120,7 @@ Use the picture as the first frame. He talks with calm open hands at both sides 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  LAYOUT  
 
@@ -131,7 +131,7 @@ A light page with soft leaf shadows: a small Before card with the raw take and a
 35 SECONDS: SEVEN TAKES UNDER ELEVEN SCENES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **VOICE**  
 
@@ -167,7 +167,7 @@ Build a 9:16 page: my light background, a small Before card left and a big After
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  SCRIPT  
 
@@ -217,7 +217,7 @@ Rewrite my script on a new topic with the same sentence shapes: each new group o
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  VOICE  
 
@@ -261,7 +261,7 @@ Fit my new takes into the old timing: each new group of words starts where the o
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  LIP SYNC  
 
@@ -309,14 +309,14 @@ Find every word that starts with b, m or p. Measure where the lips open on it an
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  CAPTIONS  
 
 #### Captions that land.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0010.jpeg)
+![Embedded image from page 8](assets/image-0010.jpeg)
 
 
 ![›](assets/image-0011.jpeg)
@@ -412,7 +412,7 @@ Animate the captions on the host: small words fade in word by word, the key word
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  PRODUCT  
 
@@ -496,14 +496,14 @@ Make a dark product page with my own product photo in black and white. Type the 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  ICONS  
 
 #### Icons drawn in code.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0028.jpeg)
+![Embedded image from page 10](assets/image-0028.jpeg)
 
 
 ![›](assets/image-0029.jpeg)
@@ -599,7 +599,7 @@ Draw the icons in code, no downloaded logos: a dark rounded tile with a coral >_
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  B-ROLL  
 
@@ -669,7 +669,7 @@ Split the After card: a licensed stock clip on top that shows what I am saying, 
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  SOUND  
 
@@ -678,7 +678,7 @@ STEP 10 / 11  ·  SOUND
 65 SOUNDS, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **take 1 take 2 take 3 take 4 take 5 take 6 take 7**  
 
@@ -722,7 +722,7 @@ Put my own sounds on what happens on screen: a low hit on each entrance, a whoos
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -731,7 +731,7 @@ STEP 11 / 11  ·  QA
 HOW FAR EACH HIT, WHOOSH AND POP POKES OUT OF VOICE + MUSIC (DB)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-03.webp)
+![Vector figure from page 13](assets/diagram-page-013-03.webp)
 
 +10  
 
@@ -755,7 +755,7 @@ Lips and voice of the new takes agree within 25 ms on b, m and p.
 
 Every still in this guide holds a closed-mouth frame of the same take.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

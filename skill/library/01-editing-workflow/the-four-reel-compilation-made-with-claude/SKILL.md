@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -26,7 +26,7 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 Four of your own reels playing at once, one card in the middle, one beat under it. 7.6 seconds, built in Python. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -64,7 +64,7 @@ Four of your own reels playing at once, one card in the middle, one beat under i
 
 04. **Our own trap beat at 140 BPM, the drop on the first cut of the cooking reel.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 06  ·  PICK  
 
@@ -96,7 +96,7 @@ Pick four of my finished reels for a 2×2 grid. They must look different from ea
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 06  ·  RE-RENDER  
 
@@ -136,7 +136,7 @@ Render the first 7.6 s of each reel again from its own project, with the title a
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 06  ·  LAYOUT  
 
@@ -194,7 +194,7 @@ Build a 1080×1920 frame: a light rounded panel, four rounded 432×768 tiles wit
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 06  ·  TIME  
 
@@ -258,7 +258,7 @@ For every 60 fps output frame, take from each tile the source frame it shows at 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 06  ·  MUSIC  
 
@@ -294,7 +294,7 @@ Write a short trap beat at 140 BPM in A minor: a filtered bell intro, then 808, 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 06  ·  QA  
 
@@ -337,7 +337,7 @@ peak −1.1 dB, our own music
 
 ##### Every reel at its own speed, nothing stretched.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

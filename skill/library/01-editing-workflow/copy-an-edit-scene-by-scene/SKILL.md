@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — THE PODCAST AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Every podcast shot re-cut from the full 4K episode.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Our fonts, colours and sound. No music in the file.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -76,7 +76,7 @@ Here's the transcript of a podcast reel. Who is speaking, which show is it from,
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -109,7 +109,7 @@ photo
 20.6–22.7 S
 two family photos — captions in pills
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -126,13 +126,13 @@ Cut the voice from the episode in the pauses, then check every cutword by word�
 *THE REEL — 594 PX THE EPISODE — 4K*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.webp)
+![Embedded image from page 5](assets/image-0006.webp)
 
 TERMINAL — ONE SHOT, SAME FRAMING  
 
 ffmpeg -ss 2187.45 -i episode_4k.webm -t 3.54 \ -vf "crop=1215:2160:1100:0,scale=1080:1920" shot_14.mp4
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -158,7 +158,7 @@ The photo slides and zooms under their text, so every pixel is visible in some f
 
 *3 Our scene on top*
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -177,18 +177,18 @@ ARCH cream line → lilac, drawn behind her with a cut-out
 MOTION same entry frames, our own easing  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0010.webp)
+![Embedded image from page 7](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0013.webp)
+![Embedded image from page 7](assets/image-0013.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -214,7 +214,7 @@ Add a licensed track in the app when you post.
 
 1080×1920, the source’s 23.976 fps, about −14 LUFS.
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -236,7 +236,7 @@ No music in the file.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

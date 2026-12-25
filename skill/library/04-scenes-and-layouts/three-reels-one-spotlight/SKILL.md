@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
@@ -25,13 +25,13 @@ vector_figure_crops: 1
 *spotlight on the posters spotlight on four reels*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 Thirteen seconds that show off reels you already made. Three of them play side by side, one at a time steps forward, and a laptop below types the plan.  
 
 9 prompts 13 seconds 8 of our reels
 
-### الصفحة 2
+### Page 2
 
 #### 13 seconds, three cards  
 
@@ -83,15 +83,15 @@ The handovers sit at 4.08 s and 8.42 sand take under half a second each.
 
 **handovers**
 
-### الصفحة 3
+### Page 3
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.jpeg)
+![Embedded image from page 3](assets/image-0006.jpeg)
 
 #### What you need  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0007.webp)
+![Embedded image from page 3](assets/image-0007.webp)
 
 1. **Reels you already finished**
 
@@ -113,7 +113,7 @@ Key taps, whooshes, a pop or two, a chime, and a beat with a clear drop that you
 
 It writes the Python that lays out, moves and mixes every frame.
 
-### الصفحة 4
+### Page 4
 
 #### Pick only finishedreels  
 
@@ -151,7 +151,7 @@ Look through my folder[Finished reels]. Use only final versions. For each one, r
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### A room of your own  
 
@@ -189,7 +189,7 @@ Make me a room in Blender for a 9:16 reel: [dark green painted slats on black fe
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### One card at a time  
 
@@ -239,7 +239,7 @@ Three cards sit side by side on the panel. One at a time is in the spotlight: it
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Posters that push in  
 
@@ -292,7 +292,7 @@ In the middle card, show six moments of[130]frames from[my poster reels]. Join t
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### No frame jumps  
 
@@ -305,7 +305,7 @@ A script compares every frame with the next one in small squares and lists every
 *the push, mid-move the last scroll*
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0023.jpeg)
+![Embedded image from page 8](assets/image-0023.jpeg)
 
 Found and fixed: the poster pushes (twice), and the terminal’s last scroll, which started at full speed. It now eases in and out over 14 frames.  
 
@@ -321,7 +321,7 @@ Write a check that compares every frame of my video with the next one in [64]-pi
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A terminal, drawn in code  
 
@@ -365,17 +365,17 @@ Draw a terminal for the laptop screen, frame by frame. It types “[Cut a 13 s r
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### The call, on every frame  
 
 There is no other headline. The only words above the screen ask for the comment, from the first frame to the last.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0028.jpeg)
+![Embedded image from page 10](assets/image-0028.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0029.jpeg)
+![Embedded image from page 10](assets/image-0029.jpeg)
 
 
 ![the grid’s own badge each reel keeps its pill](assets/image-0030.jpeg)
@@ -397,7 +397,7 @@ Above the panel put only my call: “[Comment “CLAUDE”]” in white with the
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### A sound for every move  
 
@@ -406,7 +406,7 @@ Above the panel put only my call: “[Comment “CLAUDE”]” in white with the
 **808 drop**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-01.webp)
+![Vector figure from page 11](assets/diagram-page-011-01.webp)
 
 **Keys 7**  
 
@@ -442,7 +442,7 @@ Make the sound. Sounds: the folder[sounds]. Beat: [beat.wav], started where its 
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Now all of it  
 
@@ -467,7 +467,7 @@ Render a small version first and run the frame check before you show it to me.
 
 Honest note: our first two renders weren’t the final one either. Every fix in this guide really happened.
 
-### الصفحة 13
+### Page 13
 
 
 ![Before youpost it](assets/image-0031.jpeg)
@@ -476,7 +476,7 @@ Honest note: our first two renders weren’t the final one either. Every fix in 
 *Before youpost it*
 
 
-![صورة مضمّنة من الصفحة 13](assets/image-0032.webp)
+![Embedded image from page 13](assets/image-0032.webp)
 
 Only finished reels?No drafts, no versions you turned down.  
 

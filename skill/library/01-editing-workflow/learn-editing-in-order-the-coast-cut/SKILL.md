@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The same reel with another face, and not one new clip: a still of Maya from an e
 *THE EDIT INSIDE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ The same reel with another face, and not one new clip: a still of Maya from an e
 
 **04.147 sounds, −14 LUFS. The first words rebuilt at natural speed after a viewer’s note.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CHARACTER  
 
@@ -93,7 +93,7 @@ Photorealistic vertical 9:16 frame from a cinematic retro film-look talk video, 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  LIVEPORTRAIT  
 
@@ -131,7 +131,7 @@ On the big monitor the takes run at 24 fps. The small Source panel gets 12 fps, 
 
 A stopped process inside a loop lets the loop run on. One old run ate the CPU for 35 minutes and overwrote a finished file.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE VOICE  
 
@@ -163,7 +163,7 @@ the same voice, no lips on screen
 
 Speech-to-text reading every word right is not enough. Compare each word’s length with a natural take: stretching or squeezing more than about 12% drags.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE SCENES  
 
@@ -174,7 +174,7 @@ Every scene shows the one thing being said, and every cut sits a few hundredths 
 12. **SCENES IN** 26.3 S: HER ON CAMERA, B-ROLL, PAGES, AN END CARD
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **SCENES**  
 
@@ -222,7 +222,7 @@ Plan one scene per idea in my script, every cut just before its word. Whip, zoom
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  LINE 1  
 
@@ -258,7 +258,7 @@ On “you keep saying” a whip lands on B-roll of the old desk: maybe / NEXT YE
 
 On “video” the camera pushes in a little, then holds.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  LINE 2  
 
@@ -304,7 +304,7 @@ Line 2: a dark page, TRUTH IS with rings rippling out. Then two month calendars,
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  LINE 3  
 
@@ -340,7 +340,7 @@ A silhouette flash cuts to “nothing to do with”, TALENT slams onto a gradien
 
 A frame of the monitor in the final render next to the take at the same clip time, on nine words: the pose and the mouth must match.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  LINE 4  
 
@@ -376,7 +376,7 @@ A whip to mustard paper: two polaroids from the B-roll pin in, TRANSITIONS today
 
 Four fake tutorial cards (10 HACKS, SECRET LUT, VIRAL EDIT, 1-CLICK FIX) float round a big red play button.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  LINE 5 + END  
 
@@ -412,7 +412,7 @@ you’ll be editing FOR REAL lands over the last B-roll, “sooner than you thin
 
 “Learn it IN ORDER”, three small icons and “Start today.” No offer, no link.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE LOOK  
 
@@ -448,7 +448,7 @@ The accent pair, the page colour, the paper and the editor UI all come from one 
 
 The four B-roll shots are Maya’s own (at an old desk, on the floor among tapes, at a wall of stills, filming on the cliff). The bed moves to D minor at 96 BPM, so the cut feels new.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  SOUND + QA  
 
@@ -457,7 +457,7 @@ STEP 11 / 11  ·  SOUND + QA
 THE SOUND MAP: 147 SOUNDS OVER A 96 BPM BED IN D MINOR  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-02.webp)
+![Vector figure from page 13](assets/diagram-page-013-02.webp)
 
 **WHOOSH**  
 
@@ -491,7 +491,7 @@ dark bands: the graphic pages   ·   keys: the year dial, ticks and typing
 
 ##### 1581 frames at 60 fps, −14 LUFS, true peak −1.8 dBTP; closed lips in every still of this guide.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

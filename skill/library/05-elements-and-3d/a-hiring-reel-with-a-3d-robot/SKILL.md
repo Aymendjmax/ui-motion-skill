@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: two silent 4-second AI clips of a woman,
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: two silent 4-second AI clips of a woman,
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Two 4-second AI clips of a woman in an armchair. She never says a word.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: two silent 4-second AI clips of a woman,
 
 04. **Pixel, ring and card transitions. 182 sounds over a quiet bed.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CLIPS  
 
@@ -67,7 +67,7 @@ She was made with an AI video model: one picture first, then two short videos fr
 *CLIP 1: SHE SMILES CLIP 2: SHE TALKS WITH HER HANDS*
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.webp)
+![Embedded image from page 3](assets/image-0006.webp)
 
 
 #### PROMPT — THE PICTURE
@@ -91,7 +91,7 @@ Static shot. She sits relaxed, smiles warmly at the camera, natural blinks. No d
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE STORY  
 
@@ -100,7 +100,7 @@ STEP 02 / 10  ·  THE STORY
 The brief is a hiring post: who she is, what the studio does, who they want. Every scene has one job and a title that lands on it.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **Name Owner Studio Robot Claude**  
 
@@ -158,7 +158,7 @@ Cut my two clips into a 9.5-second hiring reel at 60 fps: My name is [name], OWN
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE EDIT  
 
@@ -200,7 +200,7 @@ My clip is too tight at the top. Remove the curtain rod and extend the plain wal
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE EDIT  
 
@@ -240,7 +240,7 @@ COLOUR violet 118, 66, 230 into lilac, white pills, ink for small words
 
 CARDS her own frame as a photo card, two stock shots, the robot card with a glint
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE ROBOT  
 
@@ -282,7 +282,7 @@ In Blender from Python, build a cute white robot: glossy shell, black glass viso
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE ROBOT  
 
@@ -291,7 +291,7 @@ STEP 06 / 10  ·  THE ROBOT
 **ONE PRESS LIST DRIVES THE FINGERS AND THE SOUND**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 **LEFT HAND**  
 
@@ -329,7 +329,7 @@ A seeded list of key presses per hand moves the fingers: a quick dip on each pre
 
 A second render keeps only the eyes (everything else is a holdout). Blurred twice and added on top, it gives the LEDs a glow that a single render would blow out.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE SKY  
 
@@ -387,7 +387,7 @@ Composite the robot above the clouds: a lilac sky clip behind, a soft green hill
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE CUTS  
 
@@ -439,7 +439,7 @@ Transitions with both shots visible: open on a hologram of her that resolves in 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -462,7 +462,7 @@ THE SOUND MAP: 182 SOUNDS AND A QUIET BED IN 9.5 S
 Name Owner Studio Robot Claude  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **MOVES**  
 
@@ -480,7 +480,7 @@ Name Owner Studio Robot Claude
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -499,10 +499,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY TRANSITION, CHECKED FRAME BY FRAME*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0030.webp)
+![Embedded image from page 12](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0031.webp)
+![Embedded image from page 12](assets/image-0031.webp)
 
 No title over her face; her name and OWNER stay behind her head in every frame.  
 
@@ -516,7 +516,7 @@ Key clicks match the robot’s fingers.
 
 The frame strips caught a studio title that overlapped another, clouds over the keyboard, a visor reflection that read as a mouth and eyes that blew out white. Each one was fixed in the next round.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

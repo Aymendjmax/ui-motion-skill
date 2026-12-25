@@ -23,8 +23,5 @@ ffmpeg, Python 3 (`pip install pillow requests playwright && playwright install 
 ## Install
 Copy `skill/` into your agent's skills folder as `ui-motion-video`.
 
----
-**بالعربية:** سكيل يعمل كممنتج موشن: يدرس مادتك، يتفق معك على كل مشهد بصور مشروحة، ثم ينفذه بالكود مشهدًا مشهدًا. ابدأ من `skill/SKILL.md`.
-
 ## Before going public
 `skill/library/` holds third-party material, and it stays in Git history even if deleted. Never flip this repository to public. Run `./make_public.sh ../public-copy` and publish that new folder.

@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Brand & commercial content / business and commercials
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ A bright 8-second promo: a woman from Flow in a blush dress, glass cards, a chro
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ A bright 8-second promo: a woman from Flow in a blush dress, glass cards, a chro
 
 04. **A 120 BPM score plus UI sounds, −14 LUFS, no voice.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -72,7 +72,7 @@ Show the win, then the cost: bookings pour in, regulars fade, promos dig deeper,
 FOUR SCENES IN EIGHT SECONDS, AND EVERY TEXT BEAT  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **woman counter orb close**  
 
@@ -129,7 +129,7 @@ Write an 8-second promo for [my business] in four scenes: the good news, the hid
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE WOMAN (GOOGLE FLOW)  
 
@@ -175,7 +175,7 @@ Image, portrait 9:16, photorealistic: a slim redhead with freckles, fitted blush
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  CUT-OUT + 60 FPS  
 
@@ -219,7 +219,7 @@ Interpolate my clip to 60 fps, cut the person out with RVM (one matte per frame)
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 01 + 02  
 
@@ -255,7 +255,7 @@ Title, card and the comets running round its edge are drawn first, then she goes
 
 28, 19, 11, 6, 2, 0: each value rolls up out of a blur, one every 0.17 s; small values turn the accent colour.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE ORB  
 
@@ -293,7 +293,7 @@ Render a polished chrome ball in numpy, forest green tones: reflect a studio wit
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  SCENE 03  
 
@@ -329,7 +329,7 @@ Eight glass cards (Promo, Code, Flash, Deal…) pop round the orb 35 ms apart an
 
 At 5.33 s the scene turns grey and inverted with accent glitch bars and a sideways jolt, flickers once, and the drums stop.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  SCENE 04  
 
@@ -357,7 +357,7 @@ Her gesture comes early in this clip, so the close starts at 4.5 s: arm out on �
 
 The orb blurs out and a 0.1 s dissolve brings her in, so the cut has no single-frame jump.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  WINDOW + ROOM  
 
@@ -366,7 +366,7 @@ STEP 08 / 10  ·  WINDOW + ROOM
 A bright room needed a light Claude window. The white bezel also showed under the title, so the title moved up 44 px.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0020.webp)
+![Embedded image from page 10](assets/image-0020.webp)
 
 OUR CLAUDE WINDOW, DRAWN IN CODE: CHAT LEFT (“FOREST AND BLUSH, SMOOTH MOTION.”), PREVIEW RIGHT  
 
@@ -388,7 +388,7 @@ OUR CLAUDE WINDOW, DRAWN IN CODE: CHAT LEFT (“FOREST AND BLUSH, SMOOTH MOTION.
 
 *04 ON THE MONITOR*
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE LOOKS  
 
@@ -446,7 +446,7 @@ Make 4 more versions of this promo. Keep the text, timing and sound. For each: a
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -455,7 +455,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 102 SOUNDS OVER A 120 BPM SCORE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **WHOOSH**  
 
@@ -495,7 +495,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 480 FRAMES
 
 ##### Her hands checked in every Veo frame we use; the cut-out checked in cyan.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

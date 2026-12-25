@@ -1,13 +1,13 @@
-# العمق وبناء اللقطة
-كل لقطة غير نصية فيها **3 مستويات على الأقل**:
-- خلفي: توهج أو شكل ضخم مقصوص، ضبابي، أبطأ حركة.
-- أوسط: البطل، حاد، أعلى تباين.
-- أمامي: عنصر أو اثنان أكبر من الإطار جزئيًا، ضبابيان، أسرع حركة.
+# Depth and composition
+Every non-text shot has **at least 3 planes**:
+- Back: glow or huge cropped shape, blurred, slowest.
+- Middle: the hero, sharp, highest contrast.
+- Front: one or two items partly leaving the frame, blurred, fastest.
 
-- البطل كبير فعلًا (40–80% من العرض في لقطات الواجهة). العناصر الصغيرة المتناثرة حول وسط فارغ علامة هواة.
-- نوّع أحجام اللقطات: قريبة جدًا (جزء من واجهة) ثم متوسطة ثم واسعة. لا لقطتين متتاليتين بالحجم نفسه.
-- اسمح بالخروج من حدود الإطار. عدم تماثل مقصود، ومسافات بيضاء حقيقية.
-- الأجسام لها وزن: ظل بعنصر واتجاه ضوء واحد.
+- The hero is truly large (40-80% of width in UI shots). Small items scattered around an empty center look amateur.
+- Vary shot size: very close (part of a UI), medium, wide. Never two in a row at the same size.
+- Let things break the frame. Deliberate asymmetry and real white space.
+- Bodies have weight: shadows from one light direction.
 
-## الحركة الحية
-ترقّب صغير قبل الفعل الكبير، وتجاوز خفيف عند الوصول للعناصر المرحة، **وتتابع**: الحاوية ثم محتواها ثم ظلها بفوارق 2–4 إطارات. لا يتحرك كل شيء معًا ولا يتوقف معًا.
+## Living motion
+A small anticipation before a big action, slight overshoot for playful items, and **follow-through**: container, then content, then shadow, 2-4 frames apart. Not everything moves or stops together.

@@ -12,14 +12,14 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
 #### A laptop reel witha live timer strip  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 Claude builds a reel on a laptop screen. The strip above the keys counts along.  
 
@@ -29,29 +29,29 @@ It’s a 3D room, a drawn screen and one clock for all of it.
 
 **ready to paste**
 
-### الصفحة 2
+### Page 2
 
 #### Four moodsof one strip  
 
 The strip replaces the top row of keys. It has a status, a timer and the voice of the reel as little bars.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0002.jpeg)
+![Embedded image from page 2](assets/image-0002.jpeg)
 
 Ready Nothing has started. The timer waits at zero.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.jpeg)
+![Embedded image from page 2](assets/image-0003.jpeg)
 
 Building Amber. The bars grow in while Claude writes, and the timer races ahead.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.jpeg)
+![Embedded image from page 2](assets/image-0004.jpeg)
 
 Built Green, with a tick. Then everything runs back to zero.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.jpeg)
+![Embedded image from page 2](assets/image-0005.jpeg)
 
 Playing Teal. Now the timer runs at real speed, and the bars fill as the voice speaks.  
 
@@ -89,7 +89,7 @@ Playing Teal. Now the timer runs at real speed, and the bars fill as the voice s
 
 **sounds**
 
-### الصفحة 3
+### Page 3
 
 #### What youneed  
 
@@ -119,7 +119,7 @@ Decide them first. The camera has to leave room for the title from the first fra
 
 How to use the prompts.Paste them in order, one at a time. Change what’s in [brackets]. Look at the stills before you go on to the next one.
 
-### الصفحة 4
+### Page 4
 
 #### Buildthe room once  
 
@@ -169,7 +169,7 @@ Show me a small test first.
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Drawthe editor  
 
@@ -199,14 +199,14 @@ Lay it on the laptop with the four screen corners from[room.json]. Warp it strai
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Nowthe strip  
 
 It works like a second, very thin screen. Same trick: draw it flat, then lay it on its four corners.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0005.jpeg)
+![Embedded image from page 6](assets/image-0005.jpeg)
 
 
 ![flat on top, and on the laptop below](assets/image-0014.jpeg)
@@ -241,7 +241,7 @@ Lay it on the strip’s corners from[room.json], with the same lens blur as the 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### One clockfor both  
 
@@ -283,7 +283,7 @@ Then check it: at[20]random moments, does the timer on the strip show the same f
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Leave roomfor the app  
 
@@ -329,14 +329,14 @@ If one fails, change the zoom or the aim, never the title. Give me the worst fra
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### Rain, keys, one click  
 
 65 sounds, and most of them come before the Play click. After that, the reel speaks for itself.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-01.webp)
+![Vector figure from page 9](assets/diagram-page-009-01.webp)
 
 **keys**  
 
@@ -388,7 +388,7 @@ Finish at −14 LUFS, peak under −1 dB. List every sound with its time.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 
 ![End onone line](assets/image-0017.jpeg)
@@ -420,7 +420,7 @@ Make the word[Claude] [orange, #F7853D], here and in my title [Comment “CLAUDE
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Change one wordlater  
 
@@ -468,7 +468,7 @@ Then compare both files and show me a picture of the difference. Only the word m
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Measurebefore you post  
 

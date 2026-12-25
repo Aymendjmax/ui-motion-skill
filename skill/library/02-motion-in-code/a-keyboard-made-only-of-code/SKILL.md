@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Motion design & graphics / code and screen design
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the 10-second keyboard reel was made: 68 keycaps rain into place, the keys t
 *EVERY KEYCAP IS CODE: RINGS OF POINTS*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -64,7 +64,7 @@ Blender driven by one Python file (Cycles on the GPU), the text overlay and ever
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE SCENE  
 
@@ -73,7 +73,7 @@ STEP 01 / 10  ·  THE SCENE
 Nothing was modeled by hand. Claude wrote one Python file that Blender runs without opening its window. It builds every part, animates it and renders the frames.  
 
 
-![صورة مضمّنة من الصفحة 3](assets/image-0006.jpeg)
+![Embedded image from page 3](assets/image-0006.jpeg)
 
 FRAME 597, STRAIGHT OUT OF BLENDER: CASE, PLATE, 68 KEYS, EVERY LEGEND  
 
@@ -97,7 +97,7 @@ Write one Blender Python script (blender -b -P kb.py) that builds a 65 % mechani
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE KEYCAP  
 
@@ -139,14 +139,14 @@ Build each keycap from rings of rounded rectangles: sculpted rows (own height + 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE LEGENDS  
 
 #### Letters that sit on the plastic.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0008.jpeg)
+![Embedded image from page 5](assets/image-0008.jpeg)
 
 “RETURN” FOLLOWS THE CURVE OF THE DISH, 0.06 MM ABOVE THE SURFACE  
 
@@ -164,7 +164,7 @@ key coral later is one number on a keyframe.
 
 The trap: holes in the letter e.The first font drew its “e” with overlapping outlines, and Blender fills overlaps as holes. The legends looked broken. IBM Plex Sans fixed it. Look at a few letters up close before you render 600 frames.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE LIGHT  
 
@@ -204,7 +204,7 @@ WASH
 
 The first render was white.We started near 95 W, a normal value for a room. On a 30 cm set that burns everything out. Cutting every light about ten times gave the picture you see. If frame one clips, lower the watts before you change anything else.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE RAIN  
 
@@ -242,19 +242,19 @@ run, and Blender, the overlay and the sound run separately, so we used crc32. Ev
 
 script agrees on every key.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE TYPING  
 
 #### It types by itself.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.jpeg)
+![Embedded image from page 8](assets/image-0015.jpeg)
 
 THE GLASS PROMPT BAR TYPES ON THE SAME FRAME THE KEY GOES DOWN  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.jpeg)
+![Embedded image from page 8](assets/image-0016.jpeg)
 
 A TYPED KEY VS THE SLOWED ENTER, FROM THE SCRIPT'S PRESS CURVE  
 
@@ -270,7 +270,7 @@ Blender, the overlay and the sound read the same timing file. The key, the lette
 
 bar and the thock land on the same frame.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CAMERA  
 
@@ -302,7 +302,7 @@ A plain look-at spins when the camera points straight down. Ours blends its “u
 
 the sky to the back of the keyboard as it tilts, so the end frame stays still.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  ENTER  
 
@@ -338,7 +338,7 @@ From Enter a ripple runs at 0.42 m/s and lifts each key up to 4.2 mm. Far keys l
 
 so it fades out at the edges.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE NAME  
 
@@ -380,7 +380,7 @@ A#, D, G.
 
 into the big end card.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -410,7 +410,7 @@ Cycles took about 9 s a frame. The GPU driver crashed three times in 600 frames,
 
 loop restarted Blender and skipped the frames already on disk.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

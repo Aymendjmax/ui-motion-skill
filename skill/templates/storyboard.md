@@ -1,8 +1,8 @@
-# خطة المشاهد
-المعالجة: … | الهوك المختار: …
-## مشهد N (من–إلى)
-- الجملة، الطاقة 1–5، التمثيل البصري:
-- البطل والمستويات الثلاثة، حجم اللقطة:
-- يأتي من ← يسلّم إلى:
-- دخول / حركة / خروج / نص:
-- الصورة المشروحة: boards/sN.png — الحالة: مقترح | متفق | منفذ
+# Storyboard
+Treatment: … | Chosen hook: …
+## Scene N (from-to)
+- Line, energy 1-5, visual staging:
+- Hero and three planes, shot size:
+- Comes from → hands to:
+- Enter / motion / exit / text:
+- Board: boards/sN.png — status: proposed | agreed | built

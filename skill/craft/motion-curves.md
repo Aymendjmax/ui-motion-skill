@@ -1,14 +1,14 @@
-# منحنيات الحركة
-| الحالة | المنحنى | المدة @30fps |
+# Motion curves
+| Case | Curve | Frames @30fps |
 |---|---|---|
-| دخول عنصر | expoOut / quintOut | 8–16 |
-| دخول نص | cubicOut / expoOut | 3–12 |
-| انزلاق من A إلى B | cubicInOut / quartInOut | 10–17 |
-| خروج | cubicIn (يتسارع) | 5–8 |
-| ظهور مرح (مؤشر، شارة) | spring | 9–12 |
-| انهيار شكل | squeezeSnap: ترقّب ← قطع ← استقرار | 16–20 |
-| مسار بعدة محطات | monoSpline (بلا تجاوز ولا توقف) | أي |
+| Element entrance | expoOut / quintOut | 8-16 |
+| Text entrance | cubicOut / expoOut | 3-12 |
+| Slide A to B | cubicInOut / quartInOut | 10-17 |
+| Exit | cubicIn (accelerates) | 5-8 |
+| Playful pop (cursor, badge) | spring | 9-12 |
+| Shape collapse | squeezeSnap: anticipate, snap, settle | 16-20 |
+| Multi-stop path | monoSpline (no overshoot, no stalls) | any |
 
-- الخطي للدوران والانجراف المستمر فقط.
-- تتابع العناصر المتشابهة: فارق 2–3 إطارات.
-- لا تسلسل منحنيين يتوقف الأول فيهما عند الصفر ثم يبدأ الثاني؛ اجمعهما أو داخلهما.
+- Linear only for rotation and continuous drift.
+- Stagger similar items by 2-3 frames.
+- Don't chain a curve that stops at zero into one that starts from it; merge or overlap them.

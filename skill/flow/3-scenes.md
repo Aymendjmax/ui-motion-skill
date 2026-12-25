@@ -1,12 +1,12 @@
-# المشاهد
-اقرأ `mindset/` كاملًا أولًا.
-1. **معالجة:** الإحساس، الرسالة، القوس، و3 هوكات. ← اختيار العميل.
-2. **تقسيم** حسب المدة والكلمات، في `templates/storyboard.md`.
-3. **صورة مكتملة لكل مشهد:** ارسمه في `web/scene-player.html` بحالته التي تظهر فيها كل عناصره، وصوّر الإطار، ثم:
+# Scenes
+Read all of `mindset/` first.
+1. **Treatment:** feeling, message, arc and 3 hooks. The client picks.
+2. **Split** by length and words in `templates/storyboard.md`.
+3. **A completed still per scene:** draw it in `web/scene-player.html` with every element present, export the frame, then:
    `python scripts/annotate.py scene1.png keys.json --out project/boards/s1.png`
-   المفاتيح: سهم = مسار دخول أو حركة، إطار = عنصر كبير، رقم = ترتيب. لون لكل نوع: دخول أخضر، حركة أزرق، خروج أحمر، نص أصفر. الشرح أسفل الصورة.
-4. إن طلب توضيحًا فأعطه مشغلًا للعنصر أو المشهد.
-5. **تجربة التوقيت (أنيماتيك):** الصور الثابتة مع الصوت، لفحص الإيقاع.
-6. تعديلات ← تحديث `storyboard.md` ← موافقة على الكل.
+   Keys: arrow = entrance or motion path, frame = large element, number = order. Colors: enter green, move blue, exit red, text yellow. Legend under the image.
+4. If asked, give a player for the element or scene.
+5. **Animatic:** the stills timed to the voice, to test rhythm.
+6. Apply changes → update `storyboard.md` → approval of all.
 
-إن لم تكن اللقطة جميلة وهي ساكنة فلن تنقذها الحركة.
+If a shot is not beautiful as a still, motion will not save it.

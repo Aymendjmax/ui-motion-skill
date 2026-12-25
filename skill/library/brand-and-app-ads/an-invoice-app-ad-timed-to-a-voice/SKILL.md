@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ An ad for an invoice app we made up, voiced line by line and played back on a st
 *The empty room*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ An ad for an invoice app we made up, voiced line by line and played back on a st
 *OPENING ON THE MONITOR PAID, ON THE CARD*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Nine spoken lines take an invoice from unpaid in the inbox to $12,400 paid, without a brand name.**
 
@@ -50,7 +50,7 @@ An ad for an invoice app we made up, voiced line by line and played back on a st
 
 03. **Same studio set as trial one, relit: blue-grey wall, walnut desk, a green glow behind the monitor.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 08  ·  THE SCRIPT  
 
@@ -88,7 +88,7 @@ Write nine voice-over lines for an app that chases unpaid invoices. Keep the rol
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 08  ·  THE VOICE  
 
@@ -116,7 +116,7 @@ After the Introducing line the gap grows from 0.36 to 0.86 s, so the click on th
 
 Why the extra half second.In the first render the Send click fell on the narrator's last word. The voice now leaves room after that one line, and the press waits for Whisper's end time of the word.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 08  ·  THE SCENES  
 
@@ -178,7 +178,7 @@ JOINS A white flash into the stat, pushes for the paper scenes, a whip into the 
 
 TYPE Manrope ExtraBold for the big words, General Sans for the narration lines
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 08  ·  THE CARD  
 
@@ -212,14 +212,14 @@ The cursor reaches Send only once the line has ended; the button turns green wit
 
 The tile said DUE.In the first render the big result tile showed an invoice marked DUE right under $12,400 paid. A spec field now picks which tile gets enlarged, so the result shows a paid invoice.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 08  ·  THE ROOM  
 
 #### Relit, not rebuilt.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0016.webp)
+![Embedded image from page 7](assets/image-0016.webp)
 
 RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL  
 
@@ -237,7 +237,7 @@ RENDERED ONCE, IN WHITE: ROOM LIGHTS  ·  MONITOR SPILL  ·  LAPTOP SPILL
 
 Colours from the spec.The Blender script reads its wall, desk, bias light and side light colours from the spec, so one script renders a different room for every ad: cool slate and a green glow here.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 08  ·  THE MONITOR  
 
@@ -263,7 +263,7 @@ The voice-over track draws the narrator's real waveform, and the music track sho
 
 *THE LAPTOP: CLAUDE CODE WRITING THE AD'S SCENES*
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 08  ·  THE CAMERA  
 
@@ -315,7 +315,7 @@ A push from 1x to 2x feels as even as one from 2x to 4x, because the zoom is eas
 
 Past a set camera speed, five sub-frames are averaged into one; holds stay sharp.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 08  ·  THE SOUND  
 
@@ -326,7 +326,7 @@ The trial-one score, a whole tone up and slowed to 100 BPM. About a hundred effe
 ALL 103 SOUND EFFECTS, BY KIND  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 10](assets/diagram-page-010-01.webp)
+![Vector figure from page 10](assets/diagram-page-010-01.webp)
 
 music drops out end card  
 
@@ -356,7 +356,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 1625 FRAMES (0-255)
 
 ##### Every line transcribed again from the final mix and checked against the script.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

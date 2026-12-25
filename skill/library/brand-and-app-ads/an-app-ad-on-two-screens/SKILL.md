@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Brand & commercial content / apps and saas
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a 23-second commercial drawn in code, a 
 *THE LIGHT SIGNS THE HEADPHONES*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,16 +42,16 @@ How the reel you just watched was made: a 23-second commercial drawn in code, a 
 *01*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0005.webp)
+![Embedded image from page 2](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0006.webp)
+![Embedded image from page 2](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0007.webp)
+![Embedded image from page 2](assets/image-0007.webp)
 
 An ad for a music app we made up: logo, a phone search, cards in orbit, a tap on Play, sound waves, a product shot the light signs, two taglines and the wordmark.  
 
@@ -61,7 +61,7 @@ An ad for a music app we made up: logo, a phone search, cards in orbit, a tap on
 
 **04.1392 frames at 60 fps, −14 LUFS. Two free images, zero video credits.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE STRUCTURE  
 
@@ -72,7 +72,7 @@ Start from the order of the beats, not the look: reveal, need, search, choice, t
 THE SPOT ON ONE LINE: 12 SCENES, 8 VOICE LINES, THE DROP AT 8.55 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 **spark wordmark cards track + tap waves hero + mark tagline 1 tagline 2 wordmark end**  
 
@@ -110,7 +110,7 @@ Here is a product ad I like [video]. Break it into beats: time, what we see, the
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE VOICE  
 
@@ -152,7 +152,7 @@ The typing starts on “search”, the tap lands on “tap”, the light reaches
 
 Test the brand name blind.Two takes of “Encore.” came back as “Unincor” and “I’m core” once the speech model got no hint. Pick the take it hears right with no help, because that is what a listener gets.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE SPOT  
 
@@ -244,7 +244,7 @@ Draw a 16:9 ad in skia, one function per scene, on my beat list: light streaks m
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE APP  
 
@@ -276,7 +276,7 @@ Each frame the app is drawn on its own phone canvas, then mapped onto a turning 
 
 Each key says which point of the phone sits where on screen. Search bar, then the cover, then the Play button.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  REPLACING A SCENE  
 
@@ -316,7 +316,7 @@ Replace the map scene with the song playing: zoom into the Play button, let its 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE HERO  
 
@@ -360,7 +360,7 @@ Landscape 16:9 studio product photograph: premium over-ear wireless headphones i
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE ROOM  
 
@@ -406,7 +406,7 @@ In Blender, build a dark desk at night: a slatted walnut wall, a walnut desk, a 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  RELIGHTING  
 
@@ -450,14 +450,14 @@ Render the room once per monitor patch (4 x 2) and once for the laptop screen, e
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE SECOND SCREEN  
 
 #### The laptop plays the edit.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0034.webp)
+![Embedded image from page 11](assets/image-0034.webp)
 
 01. **Its own editor, not a screenshot**
 
@@ -471,7 +471,7 @@ The viewer shows the frame that is on the monitor. The clips are the real scenes
 
 At phone size you read only shapes: the playhead, the coloured clips, the waveform. Those carry it.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -480,7 +480,7 @@ STEP 10 / 11  ·  THE SOUND
 120 BPM, ONE GROOVE THAT NEVER RESTARTS, THE BEAT DROPS WHEN THE SONG PLAYS  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 picture  
 
@@ -544,7 +544,7 @@ Score this spot at 120 BPM in A minor, one groove that never restarts. Soft unde
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -574,7 +574,7 @@ Space your keys.The first render had one jolt at 3.95 s. Two phone keys sat
 0.01 s apart, so the phone turned 22° in one frame. Moving one key to 4.3 s
 fixed it.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

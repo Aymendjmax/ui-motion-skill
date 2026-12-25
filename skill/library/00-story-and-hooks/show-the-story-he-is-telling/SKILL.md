@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / brand and personal stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A solo 4K talk, cut down to one story.**
 
@@ -52,7 +52,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **His voice and quiet sound effects — no music.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -79,7 +79,7 @@ in/out per piece, which side remarks to drop, every pause over
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -120,7 +120,7 @@ Two heartbeats, an ECG line drawn behind him — spikes where the room shows.
 
 *FINAL*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -152,7 +152,7 @@ the quote on ink, Steven in a ring
 
 MORE POWERFUL a 3D scale tips to the mug
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -175,15 +175,15 @@ A dot on his temple, a line out sideways, then up to a glass card.
 Each word fades and rises in on its frame; the hero word in serif italic.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -217,7 +217,7 @@ A gradient line draws under the number once it lands. Nothing else moves.
 
 *ROLL*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -251,7 +251,7 @@ The trophy side sits low, then on “more powerful” it swings over, overshoots
 
 *AFTER IT*
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -277,7 +277,7 @@ A quiet rising air while it rolls, a soft chime when it lands.
 
 His voice carries the words. One master at −14 LUFS; music goes on in the app.
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -299,7 +299,7 @@ No word clipped at a cut — transcribe the edit again.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

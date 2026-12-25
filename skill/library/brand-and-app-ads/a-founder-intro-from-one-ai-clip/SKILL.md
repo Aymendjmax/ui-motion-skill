@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: one 8-second clip from Google Flow, stre
 *The reel in the player*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: one 8-second clip from Google Flow, stre
 *THE REEL IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One 8-second clip from Google Flow, slowed to 10.2 s at 60 fps.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: one 8-second clip from Google Flow, stre
 
 04. **A Claude window on a monitor in a dark room; 52 sounds on the moves.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  GOOGLE FLOW  
 
@@ -90,7 +90,7 @@ ERROR “Something went wrong”: check these settings before the prompt.
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE FOOTAGE  
 
@@ -99,7 +99,7 @@ STEP 02 / 10  ·  THE FOOTAGE
 **HALF A SECOND OF THE REEL**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 190 frames · 7.9 s · 24 fps  
 
@@ -133,7 +133,7 @@ Slow this 8 s clip to 10.23 s at 60 fps with motion interpolation (ffmpeg minter
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE FOOTAGE  
 
@@ -167,7 +167,7 @@ The plain band of wall above the arch is mirrored upwards, again and again, for 
 
 The frame moves down 208 px, the floor at the bottom goes. Her matte gets 208 empty rows on top, the head numbers +208.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE GRAPHICS  
 
@@ -209,7 +209,7 @@ Cut her out with RVM at full size. From the matte, get the top of her head and i
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE EDIT  
 
@@ -248,7 +248,7 @@ STEP 05 / 10  ·  THE EDIT
 BEATS  ·  ZOOM ON HER, FRAME BY FRAME  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 **A  Name B  Role C  Premium D  Cards E  Clip**  
 
@@ -268,7 +268,7 @@ Close for her name, PREMIUM and CLIP, wide for the role and the cards. Inside ea
 
 A light ribbon at 1.2 s, a blur pulse at 2.4, a light line at 4.4, a violet leak at 6.83. The cut hides under each one.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  YOUR NOTE  
 
@@ -277,16 +277,16 @@ STEP 06 / 10  ·  YOUR NOTE
 The note on the first version: “The entrances need to be a bit slower and smoother, the transitions, everything.”  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.webp)
+![Embedded image from page 8](assets/image-0017.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0018.webp)
+![Embedded image from page 8](assets/image-0018.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0020.webp)
+![Embedded image from page 8](assets/image-0020.webp)
 
 **V1**  
 
@@ -319,7 +319,7 @@ The note on the first version: “The entrances need to be a bit slower and smoo
 HOW FAR IN, OVER TIME  ·  DASHED V1, LINE V2  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-03.webp)
+![Vector figure from page 8](assets/diagram-page-008-03.webp)
 
 A TITLE (THE NAME)  
 
@@ -343,7 +343,7 @@ Every title and card now takes 0.45–0.55 s instead of 0.2: fast start, long gl
 
 Exits ease out over 0.35–0.45 s. The framing changes at each cut became a 0.5 s smooth zoom (the dashed line on the previous page is v1).
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE DETAILS  
 
@@ -356,10 +356,10 @@ STEP 07 / 10  ·  THE DETAILS
 *BRAND CARDS (PEXELS)  ·  HER CARD (HER OWN CLIP)*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.webp)
+![Embedded image from page 9](assets/image-0026.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.webp)
+![Embedded image from page 9](assets/image-0027.webp)
 
 
 ![PHONE POSTS: FRAMES FROM OUR OWN REELS](assets/image-0028.webp)
@@ -368,10 +368,10 @@ STEP 07 / 10  ·  THE DETAILS
 *PHONE POSTS: FRAMES FROM OUR OWN REELS*
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.webp)
+![Embedded image from page 9](assets/image-0029.webp)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.webp)
+![Embedded image from page 9](assets/image-0030.webp)
 
 01. **One violet everywhere**
 
@@ -381,14 +381,14 @@ RGB 106, 61, 240 for text, card borders, pills, the curve and the leak; a darker
 
 Portrait cards 268 × 345 and 258 × 330, her card 240 × 305, measured on one straightened frame. Only the pictures are new.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  WINDOW + ROOM  
 
 #### The window, the room.  
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0031.webp)
+![Embedded image from page 10](assets/image-0031.webp)
 
 
 ![LED](assets/image-0032.webp)
@@ -414,7 +414,7 @@ Blender renders the room once per light: LED, ambient, rim, screen. The colours 
 
 The screen’s drift is measured from the reference frame by frame and smoothed. The wall moves 80 % of it, so there is depth.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -449,7 +449,7 @@ leak
 phones  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-04.webp)
+![Vector figure from page 11](assets/diagram-page-011-04.webp)
 
 **TAPS**  
 
@@ -463,7 +463,7 @@ phones
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -482,10 +482,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY BEAT, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0036.webp)
+![Embedded image from page 12](assets/image-0036.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0037.webp)
+![Embedded image from page 12](assets/image-0037.webp)
 
 Each entrance strip compared frame by frame, v1 against v2.  
 
@@ -497,7 +497,7 @@ Stills only with her mouth closed and her eyes open.
 
 v1 matched the reference’s timing to the frame, and it still felt rushed. Watch it on your phone, sound on, and say what feels off. That one note made v2.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

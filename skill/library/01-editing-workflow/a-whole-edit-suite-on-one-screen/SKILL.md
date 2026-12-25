@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a creator who was never filmed, three ta
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a creator who was never filmed, three ta
 
 04. **The monitor shows a whole editor drawn in code, live, with a laptop in front. 87 sounds, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  THE CAST  
 
@@ -99,7 +99,7 @@ Pick the closer framing.Output 2 sits nearer to the camera, so her face reads ev
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  THE TAKES  
 
@@ -129,7 +129,7 @@ The slim South Asian woman with long glossy dark wavy hair and small gold hoop e
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  THE TAKES  
 
@@ -175,7 +175,7 @@ Lips close exactly where the voice stops, in all three clips.
 
 Picture and voice share one time map, so squeezing a pause never moves the lips off the words.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  THE EDIT  
 
@@ -211,7 +211,7 @@ Each letter rises from below 0.045 s after the last one, with a little overshoot
 
 On “tastes bland” the camera eases in to 1.17 in 0.3 s instead of cutting, and BLAND fades from cream into teal.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  THE EDIT  
 
@@ -257,7 +257,7 @@ A cream calendar on white.The usual cut-out ate the calendar’s cream page, so 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  THE CARDS  
 
@@ -301,14 +301,14 @@ A big gradient number scales in, the small italic word wipes on, the card word r
 
 The line sweeps down after card 1 and up after card 2, so the two returns never feel copied.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  THE SCREEN  
 
 #### The whole editor, drawn in code.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0020.webp)
+![Embedded image from page 9](assets/image-0020.webp)
 
 01. **Real data, not decoration**
 
@@ -332,7 +332,7 @@ Draw a full editor at 2560 x 1440 around my edit: media pool, source, an agent l
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  THE ROOM  
 
@@ -368,7 +368,7 @@ The editor is drawn at exactly the size of the screen in the room, 2560 x 1440, 
 
 Cool moonlight through window panes on the wall, a warm saffron lamp low on the left, a teal glow behind the monitor. The screens light the room frame by frame.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  THE ROOM  
 
@@ -404,7 +404,7 @@ While the camera is in close, the player is drawn straight from the 720 x 1280 e
 
 “Comment CLAUDE for the full guide” sits just above the monitor; while the camera is tight, the editor’s top bar dims under it.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  THE SOUND  
 
@@ -415,7 +415,7 @@ In the reel we studied, the music falls away about a second before each card and
 THE SOUND MAP: 87 SOUNDS ON A 96 BPM BED, 16.1 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **STUDIED**  
 
@@ -449,7 +449,7 @@ A run of tiny air zips as the letters rise and a low lock when they land, a pop 
 
 Every word stays at least 7.6 dB above the effects and the music, and loudness is measured after the limiter, until −14 LUFS.
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  PICTURE + SOUND  
 
@@ -485,7 +485,7 @@ Compare every frame of the render with the next and list the biggest jumps. Any 
 
 ```
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

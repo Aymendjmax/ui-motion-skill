@@ -12,14 +12,14 @@ vector_figure_crops: 1
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio  ·  Claude guide**  
 
 #### A keyboard that opens four edits  
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0001.jpeg)
+![Embedded image from page 1](assets/image-0001.jpeg)
 
 Type six letters. Press Enter. Your reels fly out of the laptop.  
 
@@ -29,7 +29,7 @@ Claude built it from one still picture of a laptop and four finished videos.
 
 **ready to paste**
 
-### الصفحة 2
+### Page 2
 
 #### 13 seconds, four moves  
 
@@ -85,7 +85,7 @@ Land They fly out of the screen, take a quarter each and circle the title.
 
 The title is there from the first frame to the last. Only its place changes: above the laptop first, then in the middle.
 
-### الصفحة 3
+### Page 3
 
 #### What youneed  
 
@@ -115,7 +115,7 @@ Key presses, a few whooshes, a low hit, a riser and a track with a clear beat.
 
 How to use the prompts.Paste them in order, one at a time. Change what’s in [brackets]. Look at the stills before you go on to the next one.
 
-### الصفحة 4
+### Page 4
 
 #### Put it allon the beat  
 
@@ -170,14 +170,14 @@ A move starts[0.2]s before its beat and takes[0.7 to 1]s. Draw me the plan as a 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### One stilllaptop  
 
 The laptop is rendered once. Everything you see moving later, the light on the keys, the screen, the camera, is added on top of this one picture.  
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0006.jpeg)
+![Embedded image from page 5](assets/image-0006.jpeg)
 
 
 ![the render, brighter every key’s place, worked out from the scene](assets/image-0007.jpeg)
@@ -207,7 +207,7 @@ Save to[room.json], in pixels: the four corners of the screen, the four corners 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Lettersmade of light  
 
@@ -253,7 +253,7 @@ Show me three stills: the first letter, the whole word, and two seconds after En
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### Enterturns off the rest  
 
@@ -284,7 +284,7 @@ The light starts at Enter and runs over the keyboard. Behind it, everything that
 *the wave, drawn flat the shadow map*
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0014.jpeg)
+![Embedded image from page 7](assets/image-0014.jpeg)
 
 The wave is only distance.Each key knows how far it is from Enter. When the wave gets there, the key flashes and then goes dim.  
 
@@ -315,20 +315,20 @@ Show me stills at 0, 0.1, 0.3, 0.6 and 1.5 s after Enter.
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### Turnwithout a new render  
 
 First the camera looks down at the keys. After Enter it turns up to the screen. It’s still the same single picture.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.jpeg)
+![Embedded image from page 8](assets/image-0015.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0016.jpeg)
+![Embedded image from page 8](assets/image-0016.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0017.jpeg)
+![Embedded image from page 8](assets/image-0017.jpeg)
 
 **orange: before, white: after looking at the keys looking at the screen**  
 
@@ -354,7 +354,7 @@ Check every frame: does the view stay inside the render? Print the smallest marg
 
 ```
 
-### الصفحة 9
+### Page 9
 
 #### A ringof your reels  
 
@@ -406,7 +406,7 @@ Use the original files at full quality. Show me the ring at each step.
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Outof the screen  
 
@@ -468,17 +468,17 @@ Add motion blur. Show me[8]frames of the flight in a row.
 
 ```
 
-### الصفحة 11
+### Page 11
 
 #### Aroundthe title  
 
 Four videos at once can look like a wall. So they change places every four beats, and the title stays still in the middle.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0024.jpeg)
+![Embedded image from page 11](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0025.jpeg)
+![Embedded image from page 11](assets/image-0025.jpeg)
 
 **the title**  
 
@@ -511,14 +511,14 @@ The card grows[5]percent on a hit and settles at once. Check that nothing import
 
 ```
 
-### الصفحة 12
+### Page 12
 
 #### Every hithas a picture  
 
 31 sounds over one trap beat. None of them is there just for decoration: each one belongs to something you see.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **keys**  
 
@@ -560,7 +560,7 @@ No sound without something in the picture. Finish at −14 LUFS with the peak un
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### Look forthe jump  
 

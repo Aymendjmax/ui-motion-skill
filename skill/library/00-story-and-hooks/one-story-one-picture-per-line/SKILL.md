@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / photo and image stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One clean clip from a 4K video — her voice only, no music.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **A hook in front of the before/after.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 07**  
 
@@ -78,7 +78,7 @@ Here is the transcript of a 20-minute video with timestamps. Find the 25–30 s 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 07**  
 
@@ -106,7 +106,7 @@ LOCKDOWN a montage of pages, the word highlighted
 
 TRY IT a finger presses REC
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 07**  
 
@@ -140,7 +140,7 @@ She says “I have always loved YouTube” — the opener is the story.
 
 *OPEN*
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 07**  
 
@@ -163,15 +163,15 @@ Twelve pages in two seconds, with motion blur and two quick jolts.
 Plus a soft glitch every third page and a low boom on the first.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0008.webp)
+![Embedded image from page 6](assets/image-0008.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 07**  
 
@@ -194,12 +194,12 @@ A finger presses record: STBY turns into a red REC on her word.
 A marker stroke per month, a camera click on REC.  
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0011.webp)
+![Embedded image from page 7](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 7](assets/image-0012.webp)
+![Embedded image from page 7](assets/image-0012.webp)
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 07**  
 
@@ -222,15 +222,15 @@ The card fills the screen with a flash, then shrinks into the after card.
 The hook’s last frame is the before/after’s first.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0013.webp)
+![Embedded image from page 8](assets/image-0013.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0014.webp)
+![Embedded image from page 8](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.webp)
+![Embedded image from page 8](assets/image-0015.webp)
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 07**  
 
@@ -252,7 +252,7 @@ The hook joins the before/after without a jump.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,7 +27,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 *THE COMMAND, TYPED*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
 
 ![THE SKILL AT WORK](assets/image-0003.webp)
@@ -35,7 +35,7 @@ How the reel you just watched was made: the Claude app on a phone, one short com
 
 *THE SKILL AT WORK*
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -70,7 +70,7 @@ One AI clip of one woman. The app and all six effects drawn in Python with skia,
 
 **03**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 07  ·  THE INTERFACE  
 
@@ -104,7 +104,7 @@ A slash and two letters bring up the matching skill with a one-line description.
 
 The clip and a coral /skill chip land top right, “Using the neon-trace skill…” shimmers below, and the panel sharpens out of a pixel mosaic.
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 07  ·  THE FOOTAGE  
 
@@ -140,7 +140,7 @@ All three clips are motion-interpolated and scaled to 1080x1920, so the pushes a
 
 One matte, three effects.A matting model cuts her out on every frame. The neon line follows its edge, and some comment bubbles slide behind her.
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 07  ·  EFFECTS 1-2  
 
@@ -174,7 +174,7 @@ Four moments print as polaroids and drop onto a pile, one per eighth note. The l
 
 Hits go on full screen.Each effect starts small in the chat panel and only fills the screen in the second bar. Every key moment goes there, never inside the small panel.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 07  ·  EFFECTS 3-4  
 
@@ -208,7 +208,7 @@ The frame pulls back into a 3x3 grid of colour grades: warm, teal, mono, film, g
 
 Show the options, then decide.Nine looks side by side read in a split second, and the dive into one makes the choice feel deliberate.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 07  ·  EFFECTS 5-6  
 
@@ -242,14 +242,14 @@ A hard punch-in on the beat, a red LIVE pill, a JUST IN bar with “This reel to
 
 Behind is better than on top.A bubble that slips behind her shoulder tells the eye the effect lives in her room, not pasted over the video.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 07  ·  THE MUSIC  
 
 #### A real song, every cut on its bar.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0019.webp)
+![Embedded image from page 8](assets/image-0019.webp)
 
 THE 25.9 S OF THE SONG: 15 BARS, AN EFFECT EVERY 2 BARS  
 
@@ -270,7 +270,7 @@ FRAMES in-between frames are blended, so the slow-down never stutters
 
 Four songs were tried. Three had swearing in the hook, one opened on a soft sung intro. The one that opens on the beat won.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 07  ·  THE ENDING + SOUND  
 
@@ -312,7 +312,7 @@ the title swaps to Comment “CLAUDE” / for the full guide
 
 Key clicks, the send pop, a shimmer while loading, a whoosh on each zoom, camera flashes, paper slaps, ticks on each hop, all 11 dB under the song. −14 LUFS.
 
-### الصفحة 10
+### Page 10
 
 **RUN IT ALL WITH CLAUDE**  
 

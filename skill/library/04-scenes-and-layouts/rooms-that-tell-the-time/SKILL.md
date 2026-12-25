@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: two silent 360p AI clips of a man, three
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: two silent 360p AI clips of a man, three
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **Two 8-second Google Flow clips, only in 360p. He never says a word.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: two silent 360p AI clips of a man, three
 
 04. **A sunlit room around the monitor. A morning groove and 217 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CLIPS  
 
@@ -94,7 +94,7 @@ Low-res clip?Real-ESRGAN (x4) blended 62 % with a plain resize keeps skin textur
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE STORY  
 
@@ -103,7 +103,7 @@ STEP 02 / 10  ·  THE STORY
 The brief is one line: I log off at noon and earn the same. Three rules, each in a room of its own, and nothing stays longer than 3.4 seconds.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 **12:00 20h three Study 1 Busy Meet 2 Roof 3 Off**  
 
@@ -156,7 +156,7 @@ Cut my two clips into a 20-second story reel at 60 fps: I log off at noon, same 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE EDIT  
 
@@ -192,7 +192,7 @@ Scene 1: 06:00 rises behind his head in Bodoni Moda, then the hours roll up to 1
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE 3D SETS  
 
@@ -234,7 +234,7 @@ In Blender from Python, build three rooms: a concrete study with a walnut desk, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CLOCKS  
 
@@ -280,7 +280,7 @@ Render a UV pass of each clock face and each screen. In Python, draw a railway d
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -320,7 +320,7 @@ COLOUR signal yellow 255, 204, 26, near-black ink, concrete grey
 
 ENTER grow out of a blur on a quint ease; nothing fades out before a cut
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE CUTS  
 
@@ -384,7 +384,7 @@ Transitions: every cut 0.4 s with both shots on screen. Push left, up and down, 
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -432,7 +432,7 @@ Build a room around my monitor: a concrete wall, a walnut desk, a yellow arm lam
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -455,7 +455,7 @@ THE SOUND MAP: 217 SOUNDS AND A GROOVE IN 19.5 S
 **S1 S2 S3 S4 S5 S6 S7 S8**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-02.webp)
+![Vector figure from page 11](assets/diagram-page-011-02.webp)
 
 **MOVES**  
 
@@ -473,7 +473,7 @@ THE SOUND MAP: 217 SOUNDS AND A GROOVE IN 19.5 S
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -492,10 +492,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0030.webp)
+![Embedded image from page 12](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0031.webp)
+![Embedded image from page 12](assets/image-0031.webp)
 
 No word over his face; the big numbers stay behind his head in every frame.  
 
@@ -509,7 +509,7 @@ The clock hands land on the hour; the seconds hand never jumps.
 
 The contact sheets caught three things: a study camera that froze under the wipe, a seconds hand that jumped, and cuts that read as blur. Each one was fixed in the next round.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

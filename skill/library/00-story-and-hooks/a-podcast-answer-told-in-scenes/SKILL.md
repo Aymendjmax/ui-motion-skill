@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Raw footage*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -44,7 +44,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *BEFORE — RAW FOOTAGE AFTER — THE EDIT*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **One answer from a 4K podcast — every pause cut out.**
 
@@ -54,7 +54,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Her voice and sound effects only — no music.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 08**  
 
@@ -78,7 +78,7 @@ Here is a podcast transcript with word timings. Find the 25–30 s where she mak
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 08**  
 
@@ -118,7 +118,7 @@ A file card slides in: name, former Secret Service agent. VETTED stamps on it.
 
 *NAME CARD*
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 08**  
 
@@ -150,7 +150,7 @@ THEIR → YOUR DRAMA a page that rewrites itself
 
 BLEED INTO YOURS red dye in clear water
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 08**  
 
@@ -173,15 +173,15 @@ Messages slide in one every half second — never three pops at once.
 Blur the street behind the guard so no shop sign competes.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0009.webp)
+![Embedded image from page 6](assets/image-0009.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0010.webp)
+![Embedded image from page 6](assets/image-0010.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 08**  
 
@@ -215,7 +215,7 @@ The last card stays at the left edge, the next fades in at the right, both veile
 
 *SETTLED*
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 08**  
 
@@ -238,12 +238,12 @@ Five frames per screen, one slow zoom through all of them — no shaking.
 A red line crosses out “their” slowly, “your” stamps on, a box sweeps over “drama”.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0014.webp)
+![Embedded image from page 8](assets/image-0014.webp)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0015.webp)
+![Embedded image from page 8](assets/image-0015.webp)
 
-### الصفحة 9
+### Page 9
 
 **STEP 07 / 08**  
 
@@ -269,7 +269,7 @@ A water drop as the dye hits, a low swell under “yours”.
 
 Loudest effect about 4 dB under the voice, −14 LUFS. Music goes on in the app.
 
-### الصفحة 10
+### Page 10
 
 **STEP 08 / 08**  
 
@@ -291,7 +291,7 @@ No word clipped at a cut — transcribe the edit again.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 11
+### Page 11
 
 **RUN IT ALL WITH CLAUDE**  
 

@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -32,14 +32,14 @@ ETHERON STUDIO  ·  FREE GUIDE
 
 A 35-second reel that shows its own making: the sketch on top, the finished edit in the middle and a moving timeline below. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
 #### 35 seconds. Three panels, one talk.  
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0003.jpeg)
+![Embedded image from page 2](assets/image-0003.jpeg)
 
 
 ![0:11 THE TV](assets/image-0004.jpeg)
@@ -69,7 +69,7 @@ A 35-second reel that shows its own making: the sketch on top, the finished edit
 
 **04.1047 frames at 30 fps and 53 sounds of our own, no sound more than 3 times.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  FLOW + VEO  
 
@@ -109,7 +109,7 @@ Use the picture as the first frame. She talks to the host off camera with small 
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  LAYOUT  
 
@@ -159,7 +159,7 @@ Build a 9:16 frame from three panels that show the same frame: a pencil sketch o
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  SCRIPT  
 
@@ -221,7 +221,7 @@ Rewrite my script on a new topic with the same sentence shapes, each line about 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  VOICE  
 
@@ -230,7 +230,7 @@ STEP 04 / 11  ·  VOICE
 HOW FAST EVERY SQUEEZED BIT OF VOICE PLAYS (VOICED PARTS)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-01.webp)
+![Vector figure from page 6](assets/diagram-page-006-01.webp)
 
 **n1 n2a n2b n3 n4 n5 n6 m7**  
 
@@ -266,7 +266,7 @@ Fit each take into its slot. Spread every fast part over the pauses next to it, 
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  LIP SYNC  
 
@@ -275,7 +275,7 @@ STEP 05 / 11  ·  LIP SYNC
 HOW FAR THE SOUND MAY MOVE FROM THE LIPS, SCENE BY SCENE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-02.webp)
+![Vector figure from page 7](assets/diagram-page-007-02.webp)
 
 hidden hidden hidden  
 
@@ -309,17 +309,17 @@ When you squeeze the voice, keep it within 0.05 s of the lips where the face is 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  CAPTIONS  
 
 #### Violet captions.  
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0009.jpeg)
+![Embedded image from page 8](assets/image-0009.jpeg)
 
 
-![صورة مضمّنة من الصفحة 8](assets/image-0003.jpeg)
+![Embedded image from page 8](assets/image-0003.jpeg)
 
 
 ![PEOPLE TO TRUST ME, IN A PILL](assets/image-0010.jpeg)
@@ -357,14 +357,14 @@ Caption the key words: small sans lead-in words, then the key word in a big seri
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  SCENES  
 
 #### Paper scenes on the words.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0012.jpeg)
+![Embedded image from page 9](assets/image-0012.jpeg)
 
 
 ![WORDS AROUND HER](assets/image-0013.jpeg)
@@ -432,7 +432,7 @@ On these words switch to a full-frame paper scene: a counter over a grid of my p
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  SKETCH  
 
@@ -484,14 +484,14 @@ Draw the top panel as a pencil sketch of the same frame. Put a grey box labelled
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  UI + CTA  
 
 #### A timeline and the call.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0023.jpeg)
+![Embedded image from page 11](assets/image-0023.jpeg)
 
 “Write Comment CLAUDE for the full guide instead of ‘grab’. And cut the end card, just end on Comment CLAUDE.”The second line now says what you get, and the reel ends on the call itself.  
 
@@ -517,7 +517,7 @@ Draw an editing timeline under the edit: layer bars that light up with their ele
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  SOUND  
 
@@ -526,7 +526,7 @@ STEP 10 / 11  ·  SOUND
 53 SOUNDS, EACH ON SOMETHING YOU SEE  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 **n1 n2a n2b n3 n4 n5 n6 m7**  
 
@@ -572,7 +572,7 @@ Put a sound from my own library on every visual event, picked by the band and le
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -616,7 +616,7 @@ peak −1.3 dB
 
 ##### Every still in this guide is a closed-mouth frame.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

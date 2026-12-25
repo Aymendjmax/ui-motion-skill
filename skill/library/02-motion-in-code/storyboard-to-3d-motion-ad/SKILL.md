@@ -12,7 +12,7 @@ vector_figure_crops: 0
 
 > Motion design & graphics / animation and 3d
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ The exact workflow behind the before/after you just watched — and the prompts 
 *Storyboard*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -57,7 +57,7 @@ The exact workflow behind the before/after you just watched — and the prompts 
 
 04. **Own fonts, licensed photos, original sound.**
 
-### الصفحة 3
+### Page 3
 
 **STEP 01 / 06**  
 
@@ -87,7 +87,7 @@ Here are frames of a motion ad, one every 0.5 s. Write a shot list: scene, start
 
 ```
 
-### الصفحة 4
+### Page 4
 
 **STEP 02 / 06**  
 
@@ -98,16 +98,16 @@ Here are frames of a motion ad, one every 0.5 s. Write a shot list: scene, start
 Sketch each scene on paper first: the layout, arrows for what moves, a note for camera and sound. Thenplay the sketches at the real timings— a storyboard animatic. If it works as a sketch, it will work animated.  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0005.webp)
+![Embedded image from page 4](assets/image-0005.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0006.webp)
+![Embedded image from page 4](assets/image-0006.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0007.webp)
+![Embedded image from page 4](assets/image-0007.webp)
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0008.webp)
+![Embedded image from page 4](assets/image-0008.webp)
 
 
 #### PROMPT — COPY INTO CLAUDE
@@ -119,7 +119,7 @@ Turn this shot list into storyboard panels. For each scene: what’s on screen, 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 **STEP 03 / 06**  
 
@@ -134,7 +134,7 @@ Keep the rhythm, change everything you’d otherwise borrow. New fonts, photos y
 *FONTS Outfit · Instrument Serif · Fraunces (free for commercial use)*
 
 
-![صورة مضمّنة من الصفحة 5](assets/image-0010.webp)
+![Embedded image from page 5](assets/image-0010.webp)
 
 PHOTOS licensed interiors (Unsplash) instead of characters  
 
@@ -150,7 +150,7 @@ I'm remaking a motion ad in my own style. Suggest 3 font pairings with the same 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 **STEP 04 / 06**  
 
@@ -159,10 +159,10 @@ I'm remaking a motion ad in my own style. Suggest 3 font pairings with the same 
 Extrude the logo from its SVG, set the headline as 3D type and render on a transparent background. Usethe same camera numbersfor your 2D layers, so the 3D and the flat graphics move as one.  
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0011.webp)
+![Embedded image from page 6](assets/image-0011.webp)
 
 
-![صورة مضمّنة من الصفحة 6](assets/image-0012.webp)
+![Embedded image from page 6](assets/image-0012.webp)
 
 TERMINAL — RENDER WITHOUT OPENING BLENDER  
 
@@ -178,7 +178,7 @@ Write a Blender Python script: extrude this SVG logo 0.1 deep with a small bevel
 
 ```
 
-### الصفحة 7
+### Page 7
 
 **STEP 05 / 06**  
 
@@ -204,7 +204,7 @@ Whoosh on moves, pop on landings, a key click per letter, boom on reveals.
 
 A simple synth bed, ducked under big hits. Export at about −14 LUFS.
 
-### الصفحة 8
+### Page 8
 
 **STEP 06 / 06**  
 
@@ -226,7 +226,7 @@ Every move has a sound.
 
 Then watch it once on your phone, sound on — the way your audience will.
 
-### الصفحة 9
+### Page 9
 
 **RUN IT ALL WITH CLAUDE**  
 

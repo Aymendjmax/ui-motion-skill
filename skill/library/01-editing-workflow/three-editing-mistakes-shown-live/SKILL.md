@@ -12,7 +12,7 @@ vector_figure_crops: 2
 
 > Video editing & reels / short form reels
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a new host from one picture, four talkin
 *THE START PICTURE*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ How the reel you just watched was made: a new host from one picture, four talkin
 
 04. **All of it on a monitor in a warm 3D room. 99 sounds and a bed, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE LOOK  
 
@@ -91,7 +91,7 @@ Photorealistic vertical 9:16 frame from a cinematic podcast video. A slim, slend
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE CLIPS  
 
@@ -102,7 +102,7 @@ She only needs her lips where she is on screen. The number pages get a narrator,
 ONE VOICE, TWO SOURCES: 4 TALKING CLIPS, 3 VOICE-OVER LINES  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 4](assets/diagram-page-004-01.webp)
+![Vector figure from page 4](assets/diagram-page-004-01.webp)
 
 scenes  
 
@@ -129,7 +129,7 @@ The start picture is the only image in its Flow project, so every clip starts fr
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE VOICE  
 
@@ -161,7 +161,7 @@ Before editing, check each talking clip: mouth opening per frame against the voi
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FRAMING  
 
@@ -205,7 +205,7 @@ Every clip is one locked shot. Zooming in on the sentence breaks makes it look l
 
 A 3.5 % push inside every framing, a short settle after each cut, picture and voice on one time map so the lips stay on the words.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE DEPTH  
 
@@ -241,7 +241,7 @@ The first italic drew its l like an f: “lost.” read as “fost.”. A cleare
 
 Each word grows in on its spoken time: from 72 %, a blur that clears, 0.5 s.
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE PAGES  
 
@@ -277,7 +277,7 @@ Cream paper, fine grain, a terracotta glow in one corner, two dashed guides drif
 
 Each change slides the old scene up and the new one in, with vertical motion blur.
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE DEMO  
 
@@ -313,7 +313,7 @@ A vignette, edge blur with a soft bloom, the red and blue channels pulled 5 px a
 
 A low swell, a soft air, a glitch, a crackle, a stutter.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE ROOM  
 
@@ -345,7 +345,7 @@ A Blender room as three light passes: dark walnut slats, a terracotta glow behin
 
 Each frame, the screen’s average colour lights the room through the second pass, so the cream pages warm the wall.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE EDITOR  
 
@@ -358,7 +358,7 @@ STEP 09 / 10  ·  THE EDITOR
 *THE EDITOR THE FULL FRAME*
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0023.webp)
+![Embedded image from page 11](assets/image-0023.webp)
 
 01. **Built, not captured**
 
@@ -368,7 +368,7 @@ A Claude chat with the brief, the scene grid made of real frames, the voice wave
 
 “Opus 5.5 cooked this” sits about 40 px above the monitor’s top edge, so it belongs to the scene instead of floating.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -377,7 +377,7 @@ STEP 10 / 10  ·  SOUND + QA
 THE SOUND MAP: 99 SOUNDS AND A WARM BED IN 42.3 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-02.webp)
+![Vector figure from page 12](assets/diagram-page-012-02.webp)
 
 **MOVES**  
 
@@ -432,7 +432,7 @@ Every word heard: speech-to-text on the final mix finds all of them, in order; e
 
 ##### 2535 frames at 60 fps, −14 LUFS, true peak −1.4 dBTP.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

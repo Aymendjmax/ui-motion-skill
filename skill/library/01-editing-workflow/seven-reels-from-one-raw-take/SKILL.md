@@ -12,7 +12,7 @@ vector_figure_crops: 4
 
 > Video editing & reels / raw to finished edits
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -25,11 +25,11 @@ ETHERON STUDIO  ·  FREE GUIDE
 *SEVEN REELS FAN OUT BEHIND HER*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.jpeg)
+![Embedded image from page 1](assets/image-0002.jpeg)
 
 The exact steps from the video: one raw take, Claude finds the hooks, cuts the pauses and writes the captions. Then how the reel itself was made, with every graphic behind her and every move on the beat. With the prompts.
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -79,7 +79,7 @@ One talking head, two AI takes, and a graphic for every line: a raw card, seven 
 
 **03.694 frames at 60 fps, −14 LUFS. The raw take and the edit play side by side as a before/after.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 11  ·  WORKFLOW  
 
@@ -117,7 +117,7 @@ Here is one raw take, take_01.mov. Transcribe it with word times. Find 7 lines t
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 11  ·  FOOTAGE  
 
@@ -169,7 +169,7 @@ Animate this still for 8 seconds. She talks straight to camera, calm and warm. H
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 11  ·  V1 → V2  
 
@@ -217,7 +217,7 @@ card.
 
 A trap score with a drop on the first cut, not a bed 17 LU under her voice.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 11  ·  MATTE  
 
@@ -267,7 +267,7 @@ Run Robust Video Matting on both takes and save her alpha for every frame. Put t
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 11  ·  STORY  
 
@@ -276,7 +276,7 @@ STEP 05 / 11  ·  STORY
 FOUR LINES, FOUR GRAPHICS, NOTHING ON SCREEN WITHOUT A JOB  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 7](assets/diagram-page-007-01.webp)
+![Vector figure from page 7](assets/diagram-page-007-01.webp)
 
 0 s
 11.6 s  
@@ -341,7 +341,7 @@ Here is my script with word times. For every line, give me one graphic that show
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 11  ·  GRID  
 
@@ -350,7 +350,7 @@ STEP 06 / 11  ·  GRID
 140 BPM, THE GRID STARTS ON THE FIRST CUT (3.85 S), NOT ON 0  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 **intro drop break re-drop**  
 
@@ -398,7 +398,7 @@ Use one 140 BPM grid that starts on the first jump cut. Snap every entrance to a
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 11  ·  MORPH  
 
@@ -448,7 +448,7 @@ The timeline is masked by her matte from the start of the move, so it never ghos
 
 her face.
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 11  ·  PAUSES  
 
@@ -504,14 +504,14 @@ Draw my raw take as a timeline with its waveform and thumbnails. Light the real 
 
 ```
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 11  ·  CTA  
 
 #### The comment becomes the card.  
 
 
-![صورة مضمّنة من الصفحة 11](assets/image-0032.jpeg)
+![Embedded image from page 11](assets/image-0032.jpeg)
 
 
 ![9.57 S · CLAUDE TYPED, ONE KEY PER 1/16](assets/image-0033.jpeg)
@@ -557,7 +557,7 @@ The comment fades out in the first 0.10 s of the move. The card’s text starts 
 
 at 0.07 s, so the box is never blank.
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 11  ·  SOUND  
 
@@ -566,7 +566,7 @@ STEP 10 / 11  ·  SOUND
 86. **SOUNDS IN FIVE** FAMILIES, EACH LEVELLED ON ITS OWN
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-03.webp)
+![Vector figure from page 12](assets/diagram-page-012-03.webp)
 
 whoosh 11  
 
@@ -602,7 +602,7 @@ Level every sound on its own: measure its loudest 50 ms and set it a fixed numbe
 
 ```
 
-### الصفحة 13
+### Page 13
 
 STEP 11 / 11  ·  QA  
 
@@ -611,7 +611,7 @@ STEP 11 / 11  ·  QA
 VOICE OVER THE EFFECTS, EVERY WORD (300 HZ-4 KHZ, WORST 20 MS)  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-04.webp)
+![Vector figure from page 13](assets/diagram-page-013-04.webp)
 
 40  
 
@@ -637,7 +637,7 @@ Every frame jump is a planned move or one of the three jump cuts.
 
 Three fixes from QA: the timeline over her face, an empty white card, a lone “1” before the cards.
 
-### الصفحة 14
+### Page 14
 
 **RUN IT ALL WITH CLAUDE**  
 

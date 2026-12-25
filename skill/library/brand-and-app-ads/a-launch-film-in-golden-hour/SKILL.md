@@ -12,7 +12,7 @@ vector_figure_crops: 1
 
 > Visual storytelling / scene based stories
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ Coral cards on a white monitor, low sun across a clay wall, a light editor aroun
 *THE FILM ITSELF*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -61,7 +61,7 @@ Coral cards on a white monitor, low sun across a clay wall, a light editor aroun
 
 04. **A warm groove at 112 BPM, 150 interface sounds, no narration, −14 LUFS.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE STORY  
 
@@ -113,7 +113,7 @@ Write a 14-second film for an app of my choice. Four scenes; each turns on one t
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE MOTION  
 
@@ -151,7 +151,7 @@ Animate UI cards like physical objects: enter rotated in 3D perspective, settle 
 
 ```
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  SCENES 01 + 02  
 
@@ -187,7 +187,7 @@ A segmented bar fills, ticking higher with each step, and ends on a check.
 
 All five dishes get a coral sweep and a tick, the total counts up, a badge seals it.
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  SCENES 03 + 04  
 
@@ -236,7 +236,7 @@ Equally means $46.05 each; By item means $52.10, $44.30, $46.40 and $41.40. The 
 
 Maya, Leo and Ana pay $44.30, $46.40 and $41.40, so the ring stops at $132.10.
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  THE CUTS  
 
@@ -286,7 +286,7 @@ No crossfades between UI cards: use a sideways push with a fixed gap, or a 3D fl
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE LOGO  
 
@@ -328,7 +328,7 @@ Check my icon against common signs: no-entry, prohibited, power, pause. If it lo
 
 ```
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE ROOM  
 
@@ -372,7 +372,7 @@ Set up a Blender desk at golden hour: clay wall, low amber sun from the right wi
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  OPENING + EDITOR  
 
@@ -417,7 +417,7 @@ The film fills the phone for the first 0.85 s, then the camera pulls back in a s
 
 Off-axis falloff, black level, a veil and the sun’s reflection make the screen sit in the room.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE VERSIONS  
 
@@ -479,7 +479,7 @@ I have one finished edit. Produce four variants: keep every word, beat and sound
 
 ```
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  SOUND + QA  
 
@@ -488,7 +488,7 @@ STEP 10 / 10  ·  SOUND + QA
 **THE SOUND MAP: 150 SOUNDS OVER A 112 BPM GROOVE**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 12](assets/diagram-page-012-01.webp)
+![Vector figure from page 12](assets/diagram-page-012-01.webp)
 
 **WHOOSH**  
 
@@ -528,7 +528,7 @@ CHANGE FROM EACH FRAME TO THE NEXT, ALL 864 FRAMES
 
 ##### 184.20, 132.10 and the four shares verified before rendering.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

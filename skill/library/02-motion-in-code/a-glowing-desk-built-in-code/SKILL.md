@@ -12,7 +12,7 @@ vector_figure_crops: 3
 
 > Motion design & graphics / code and screen design
 
-### الصفحة 1
+### Page 1
 
 ETHERON STUDIO  ·  FREE GUIDE  
 
@@ -27,9 +27,9 @@ How the reel you just watched was made: a PC and a monitor in Blender, a stock c
 *The edit inside*
 
 
-![صورة مضمّنة من الصفحة 1](assets/image-0002.webp)
+![Embedded image from page 1](assets/image-0002.webp)
 
-### الصفحة 2
+### Page 2
 
 00 — THE RESULT  
 
@@ -42,7 +42,7 @@ How the reel you just watched was made: a PC and a monitor in Blender, a stock c
 *THE EDIT IN THE PLAYER THE REEL YOU SAW*
 
 
-![صورة مضمّنة من الصفحة 2](assets/image-0004.webp)
+![Embedded image from page 2](assets/image-0004.webp)
 
 01. **A phone moving by hand, measured. The camera solved from one rectangle.**
 
@@ -52,7 +52,7 @@ How the reel you just watched was made: a PC and a monitor in Blender, a stock c
 
 04. **An orange and lilac edit in an editor with a Claude panel. 84 sounds.**
 
-### الصفحة 3
+### Page 3
 
 STEP 01 / 10  ·  THE CAMERA  
 
@@ -63,7 +63,7 @@ A monitor filmed on a tripod looks pasted on. So the move comes from a real phon
 THE MEASURED HAND: 268 FRAMES, 8.9 S  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 3](assets/diagram-page-003-01.webp)
+![Vector figure from page 3](assets/diagram-page-003-01.webp)
 
 SIDEWAYS 35 px  
 
@@ -107,7 +107,7 @@ Track the screen in this handheld clip: SIFT on parts that never change, a homog
 
 ```
 
-### الصفحة 4
+### Page 4
 
 STEP 02 / 10  ·  THE PC  
 
@@ -147,7 +147,7 @@ AN LED'S INFRARED, NOT A SCREEN ORANGE
 
 #FF5014 255 80 20
 
-### الصفحة 5
+### Page 5
 
 STEP 03 / 10  ·  THE ROOM  
 
@@ -201,7 +201,7 @@ In Blender from Python: a dark desk, a 27-inch monitor and a black glass PC with
 
 ```
 
-### الصفحة 6
+### Page 6
 
 STEP 04 / 10  ·  THE FOOTAGE  
 
@@ -253,7 +253,7 @@ Cut the person out of this clip with RVM at full resolution plus a guided filter
 
 ```
 
-### الصفحة 7
+### Page 7
 
 STEP 05 / 10  ·  YOUR NOTE  
 
@@ -306,7 +306,7 @@ Want a bigger move? Make the clip in Google Flow (Veo) from one still: an 8-seco
 
 ```
 
-### الصفحة 8
+### Page 8
 
 STEP 06 / 10  ·  THE EDIT  
 
@@ -315,7 +315,7 @@ STEP 06 / 10  ·  THE EDIT
 The edit is drawn in code at full 1080 × 1920. Every move is a formula of time, so the picture and the sound share one clock.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 8](assets/diagram-page-008-02.webp)
+![Vector figure from page 8](assets/diagram-page-008-02.webp)
 
 **Growing profit more work costs**  
 
@@ -372,7 +372,7 @@ COLOUR orange 255, 74, 28 and lilac 184, 158, 255 on near-black
 
 ENTER every element grows from small, out of a blur, with a sound
 
-### الصفحة 9
+### Page 9
 
 STEP 07 / 10  ·  THE EDIT  
 
@@ -424,7 +424,7 @@ Draw an 8.9 s edit in code at 1080x1920, scene by scene: [scenes with times]. En
 
 ```
 
-### الصفحة 10
+### Page 10
 
 STEP 08 / 10  ·  THE SCREEN  
 
@@ -454,7 +454,7 @@ The chat panel holds the prompt and Claude’s reply. The meters move with the r
 
 Dimmer at the far edge, a lifted black, the fans’ red reflected along the right side, faint moiré. Then the phone’s drift on top.
 
-### الصفحة 11
+### Page 11
 
 STEP 09 / 10  ·  THE SOUND  
 
@@ -477,7 +477,7 @@ THE SOUND MAP: 84 SOUNDS IN 8.9 S
 Growing profit more work costs  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-03.webp)
+![Vector figure from page 11](assets/diagram-page-011-03.webp)
 
 **WORDS**  
 
@@ -495,7 +495,7 @@ Growing profit more work costs
 
 **MIX**
 
-### الصفحة 12
+### Page 12
 
 STEP 10 / 10  ·  PICTURE + SOUND  
 
@@ -514,10 +514,10 @@ STEP 10 / 10  ·  PICTURE + SOUND
 *EVERY SCENE, CHECKED ON A CONTACT SHEET*
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0030.webp)
+![Embedded image from page 12](assets/image-0030.webp)
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0031.webp)
+![Embedded image from page 12](assets/image-0031.webp)
 
 Each beat side by side with the reference, frame by frame: timing, size, blur.  
 
@@ -531,7 +531,7 @@ His edge stays clean on the orange, no grey halo.
 
 The first comparison found five things: a weak close-up blur, a late card, a small sphere, a small last shot, a dark room. All five were fixed before anyone saw it.
 
-### الصفحة 13
+### Page 13
 
 **RUN IT ALL WITH CLAUDE**  
 

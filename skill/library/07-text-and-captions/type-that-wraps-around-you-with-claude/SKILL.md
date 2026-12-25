@@ -12,7 +12,7 @@ vector_figure_crops: 5
 
 > Motion design & graphics / typography and graphics
 
-### الصفحة 1
+### Page 1
 
 **Etheron Studio Claude guide**  
 
@@ -36,7 +36,7 @@ vector_figure_crops: 5
 
 **13 prompts 2 reels 9 shots, 88 words**
 
-### الصفحة 2
+### Page 2
 
 #### She sits. TheTYPEmoves.  
 
@@ -124,7 +124,7 @@ The last stack
 
 At the closest moment her face is 4.4 times bigger than at the widest. Shot 4 is under a second, shot 5 lasts five.
 
-### الصفحة 3
+### Page 3
 
 #### What youNEED  
 
@@ -158,7 +158,7 @@ It measures the reel, cuts the voice, builds every frame in Python and mixes the
 
 Film yourself on a tripod, sitting still, with a lot of empty wall above your head. Skip the Flow pages and start at the voice.
 
-### الصفحة 4
+### Page 4
 
 #### A room withEMPTYwalls  
 
@@ -167,7 +167,7 @@ The words need somewhere to live. So the picture is wide, she is small in it, an
 **The big picture**  
 
 
-![صورة مضمّنة من الصفحة 4](assets/image-0012.jpeg)
+![Embedded image from page 4](assets/image-0012.jpeg)
 
 Nano Banana makes the whole room once. Claude enlarges it three times, so the camera can go close and it stays sharp.  
 
@@ -203,7 +203,7 @@ Use the picture above as the reference. A second camera angle from the same shoo
 
 ```
 
-### الصفحة 5
+### Page 5
 
 #### Four takes, oneVOICE  
 
@@ -212,7 +212,7 @@ Veo gives you 8 seconds with sound. We put two or three sentences into each clip
 **the voice of the reel, 25 s**  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 5](assets/diagram-page-005-01.webp)
+![Vector figure from page 5](assets/diagram-page-005-01.webp)
 
 **take 1 take 1 take 2 take 3 take 3 take 2 take 4 take 4 8 pieces, laid end to end**  
 
@@ -234,14 +234,14 @@ Create one video with Veo 3.1 Lite, 720p, 8 seconds, portrait 9:16, with sound, 
 
 ```
 
-### الصفحة 6
+### Page 6
 
 #### Every word hasA FRAME  
 
 First Claude finds the start of every spoken word, to the frame. That list runs the whole edit: the type, the camera and the sounds all wait for her.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 6](assets/diagram-page-006-02.webp)
+![Vector figure from page 6](assets/diagram-page-006-02.webp)
 
 **0 s**  
 
@@ -291,7 +291,7 @@ Play my voice and check your table by ear and by the waveform. List every word t
 
 ```
 
-### الصفحة 7
+### Page 7
 
 #### A camera made ofNUMBERS  
 
@@ -351,7 +351,7 @@ Build a virtual camera over my big room picture with the talking clip laid into 
 
 ```
 
-### الصفحة 8
+### Page 8
 
 #### BehindHER, in front of her  
 
@@ -411,60 +411,60 @@ Cut the person out of every frame of the talking clip, hair included, and save t
 
 ```
 
-### الصفحة 9
+### Page 9
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 9](assets/diagram-page-009-03.webp)
+![Vector figure from page 9](assets/diagram-page-009-03.webp)
 
 #### How a wordARRIVES  
 
 Nearly every word uses one of three entrances. That’s why the reel feels like one hand made it.  
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0023.jpeg)
+![Embedded image from page 9](assets/image-0023.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0024.jpeg)
+![Embedded image from page 9](assets/image-0024.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0025.jpeg)
+![Embedded image from page 9](assets/image-0025.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0026.jpeg)
+![Embedded image from page 9](assets/image-0026.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0027.jpeg)
+![Embedded image from page 9](assets/image-0027.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0028.jpeg)
+![Embedded image from page 9](assets/image-0028.jpeg)
 
 1. **The slide: big white words fly in, blurred, and brake hard**
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0029.jpeg)
+![Embedded image from page 9](assets/image-0029.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0030.jpeg)
+![Embedded image from page 9](assets/image-0030.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0031.jpeg)
+![Embedded image from page 9](assets/image-0031.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0032.jpeg)
+![Embedded image from page 9](assets/image-0032.jpeg)
 
 2. **The flash: a white block for one frame, then the small word**
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0033.jpeg)
+![Embedded image from page 9](assets/image-0033.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0034.jpeg)
+![Embedded image from page 9](assets/image-0034.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0035.jpeg)
+![Embedded image from page 9](assets/image-0035.jpeg)
 
 
-![صورة مضمّنة من الصفحة 9](assets/image-0036.jpeg)
+![Embedded image from page 9](assets/image-0036.jpeg)
 
 3. **The pop: tall letters grow from their feet, one by one**
 
@@ -484,7 +484,7 @@ Give the words three entrances and use nothing else. Slide, for big white words:
 
 ```
 
-### الصفحة 10
+### Page 10
 
 #### Words thatBENDaround her  
 
@@ -509,13 +509,13 @@ A straight caption sits on top of a video. A curved one belongs to the person. T
 *a smile on her chest*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0040.jpeg)
+![Embedded image from page 10](assets/image-0040.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0041.jpeg)
+![Embedded image from page 10](assets/image-0041.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0042.jpeg)
+![Embedded image from page 10](assets/image-0042.jpeg)
 
 
 ![sliding along the circle sliding along the curve](assets/image-0043.jpeg)
@@ -524,10 +524,10 @@ A straight caption sits on top of a video. A curved one belongs to the person. T
 *sliding along the circle sliding along the curve*
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0044.jpeg)
+![Embedded image from page 10](assets/image-0044.jpeg)
 
 
-![صورة مضمّنة من الصفحة 10](assets/image-0045.jpeg)
+![Embedded image from page 10](assets/image-0045.jpeg)
 
 The circle comes from her face.Its center sits between her eyes, so the words follow the shape of her hair.  
 
@@ -547,10 +547,10 @@ Set these words on curves around the person. “[Boiling water]”: letters on a
 
 ```
 
-### الصفحة 11
+### Page 11
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 11](assets/diagram-page-011-04.webp)
+![Vector figure from page 11](assets/diagram-page-011-04.webp)
 
 #### The camera looksUP  
 
@@ -620,7 +620,7 @@ Shot[5]. Start close on her face, pull back in[12]frames. “[pour / once]” co
 
 ```
 
-### الصفحة 12
+### Page 12
 
 
 ![Four smallTRICKS](assets/image-0054.jpeg)
@@ -633,21 +633,21 @@ Shot[5]. Start close on her face, pull back in[12]frames. “[pour / once]” co
 Two wavy bands cross the picture and flip its colors: dark wood turns pale. The big word shines through one of them. It takes 5 frames to run across.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0055.jpeg)
+![Embedded image from page 12](assets/image-0055.jpeg)
 
 ##### Pieces of a face  
 
 Both eyes and the mouth are cut out, made 1.4 times bigger, a little brighter, and laid back on top. They keep moving with her, because they come from the same clip.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0056.jpeg)
+![Embedded image from page 12](assets/image-0056.jpeg)
 
 ##### A box becomes a star  
 
 The small square with one word turns into a star while it flies to the other side. Both shapes have ten points, so one can melt into the other.  
 
 
-![صورة مضمّنة من الصفحة 12](assets/image-0057.jpeg)
+![Embedded image from page 12](assets/image-0057.jpeg)
 
 ##### Cards and a cursor  
 
@@ -663,14 +663,14 @@ Add these to my reel. On frame[255]two wavy horizontal bands run in from the rig
 
 ```
 
-### الصفحة 13
+### Page 13
 
 #### A sound for everyMOVE  
 
 The type looks heavy because it sounds heavy. 97 small sounds in 25 seconds, each one exactly on something you see.  
 
 
-![رسم متجهي مستخرج كقصاصة من الصفحة 13](assets/diagram-page-013-05.webp)
+![Vector figure from page 13](assets/diagram-page-013-05.webp)
 
 **Voice**  
 
@@ -708,7 +708,7 @@ Make the sound. Voice: [voice.wav]. Song: [song.mp3]. Effects: the folder [sound
 
 ```
 
-### الصفحة 14
+### Page 14
 
 #### Or all of itIN ONE GO  
 
@@ -739,24 +739,24 @@ some on curves around my head and lap.
 At the end put my reel next to the example and go through both frame by frame. Fix what you find before you show it to me.
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0058.jpeg)
+![Embedded image from page 14](assets/image-0058.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0059.jpeg)
+![Embedded image from page 14](assets/image-0059.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0060.jpeg)
+![Embedded image from page 14](assets/image-0060.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0061.jpeg)
+![Embedded image from page 14](assets/image-0061.jpeg)
 
 
-![صورة مضمّنة من الصفحة 14](assets/image-0062.jpeg)
+![Embedded image from page 14](assets/image-0062.jpeg)
 
 
 ```
 
-### الصفحة 15
+### Page 15
 
 #### New story, sameMOVES  
 
@@ -769,16 +769,16 @@ The second reel has the same camera, the same type and the same sound files. Onl
 *first reel*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0064.jpeg)
+![Embedded image from page 15](assets/image-0064.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0065.jpeg)
+![Embedded image from page 15](assets/image-0065.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0066.jpeg)
+![Embedded image from page 15](assets/image-0066.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0067.jpeg)
+![Embedded image from page 15](assets/image-0067.jpeg)
 
 
 ![second reel](assets/image-0068.jpeg)
@@ -787,7 +787,7 @@ The second reel has the same camera, the same type and the same sound files. Onl
 *second reel*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0069.jpeg)
+![Embedded image from page 15](assets/image-0069.jpeg)
 
 
 ![first reel second reel where it stands](assets/image-0070.jpeg)
@@ -796,10 +796,10 @@ The second reel has the same camera, the same type and the same sound files. Onl
 *first reel second reel where it stands*
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0071.jpeg)
+![Embedded image from page 15](assets/image-0071.jpeg)
 
 
-![صورة مضمّنة من الصفحة 15](assets/image-0072.jpeg)
+![Embedded image from page 15](assets/image-0072.jpeg)
 
 **look into your that is your small, in front**  
 
@@ -823,7 +823,7 @@ Count the syllables.Then the voice takes the same time and every move still fits
 
 My first reel is done. I want a second one with exactly the same camera, type and entrances, about[my new topic]. First write the script: for every word on screen give me a new word with about the same number of letters, for every sentence about the same number of syllables. It has to sound natural and be true. Show me old and new side by side. After my OK change only the words, the person, the room, the accent color and what’s on the cards. Don’t touch the camera, the fonts, the sizes or the places.
 
-### الصفحة 16
+### Page 16
 
 #### What we gotWRONG  
 
@@ -850,16 +850,16 @@ The first plan was a cream top. White letters would have vanished on it, so she 
 *Whole words, nothing cut by the edge*
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0074.jpeg)
+![Embedded image from page 16](assets/image-0074.jpeg)
 
 
-![صورة مضمّنة من الصفحة 16](assets/image-0075.jpeg)
+![Embedded image from page 16](assets/image-0075.jpeg)
 
 **How to tell Claude**  
 
 “At 8 s the word is cut off on the right. Move it in, don’t make it smaller.” “The camera shakes between 3 and 4 s. Smooth it, keep the speed.”
 
-### الصفحة 17
+### Page 17
 
 #### Before youPOST IT  
 
@@ -900,9 +900,9 @@ Same place on the first and the last frame?
 Person, room, words, colors, song, cards.  
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0076.jpeg)
+![Embedded image from page 17](assets/image-0076.jpeg)
 
 
-![صورة مضمّنة من الصفحة 17](assets/image-0077.jpeg)
+![Embedded image from page 17](assets/image-0077.jpeg)
 
 #####  The green words in brackets are yours to change, the rest can stay.

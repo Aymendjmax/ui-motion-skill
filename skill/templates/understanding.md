@@ -1,6 +1,6 @@
-# فهم المادة
-- المدة / المقاس / fps:
-- الملخص (من البداية للنهاية):
-- مناطق ممنوع تغطيتها:
-| من–إلى (ث) | الكلام | ما يُرى | الحركة/الانتقال | فرصة أو مشكلة | مرجع الصورة |
+# Material understanding
+- Length / size / fps:
+- Summary (start to end):
+- Areas never to cover:
+| From-to (s) | Speech | On screen | Motion/transition | Chance or problem | Image ref |
 |---|---|---|---|---|---|
