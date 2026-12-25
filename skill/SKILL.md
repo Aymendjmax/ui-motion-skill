@@ -6,16 +6,16 @@ description: Build programmatic UI-motion videos (ads, shorts, product promos) o
 
 الفيديو دالة: `render(frame) → صورة`. كل شيء يُحسب من رقم الإطار، بلا حالة متراكمة، فيمكن القفز لأي إطار وتصديره.
 
+## قبل أي شيء
+**اقرأ كل ملفات `00-editor-mindset/`. ممنوع كتابة كود قبل اجتياز البوابات 1–3 في `6-gates.md`.**
+
 ## خط العمل
-1. افهم الطلب والهوية: `01-workflow/brief.md`
-2. النص الصوتي وتوقيت كلماته: `01-workflow/voice-timing.md`
-3. خطط المشاهد وتسليمها لبعضها: `04-scenes/scene-building.md`
-4. نفّذ كل مشهد بالمنحنيات والقواعد
-5. افحص: `08-quality/`
+افهم الطلب (`01-workflow/`) ← معالجة وهوكات ← جدول لقطات ← إطارات نمط ← أنيماتيك بالصوت ← تحريك (`02`–`07`) ← نقد وفحص (`08-quality/`).
 
 ## الفهرس
 | المجلد | المحتوى | الكود |
 |---|---|---|
+| 00-editor-mindset | عقلية الممنتج والبوابات | — |
 | 02-motion | منحنيات الحركة والسرعة، تمويه الحركة | examples/curves.js, blur.js |
 | 03-transitions | الأشكال المتقطعة وباقي الانتقالات | examples/transitions.js |
 | 04-scenes | بناء المشاهد، الطبقات، الخلفيات | examples/depth.js |

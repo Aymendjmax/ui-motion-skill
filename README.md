@@ -20,4 +20,4 @@
 > الخطة **قابلة للتوسّع**: نضيف مراحل ومصادر وتقنيات كلما ظهرت.
 
 ## السكيل
-المسودة الأولى في مجلد [`skill/`](skill/SKILL.md). تجربة الأمثلة: `python3 -m http.server -d skill/examples` ثم افتح `demo.html`.
+المسودة الأولى في مجلد [`skill/`](skill/SKILL.md).
