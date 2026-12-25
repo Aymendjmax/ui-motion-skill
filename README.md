@@ -10,7 +10,8 @@ skill/
   flow/         intake → client → storyboard → build → delivery
   mindset/      how an editor thinks
   craft/        motion, transitions, scenes, text, quality
-  scripts/      contact sheets, motion analysis, word timing, boards, export
+  engine/       scene engine and template
+  scripts/      compositing over footage, contact sheets, motion analysis, word timing, boards, export
   web/          transcription page, option picker, scene player
   templates/    project documents
   primitives/   small helper functions
@@ -18,7 +19,7 @@ skill/
 ```
 
 ## Requirements
-ffmpeg, Python 3 (`pip install pillow requests playwright && playwright install chromium`). A Groq API key is optional, for word timing.
+ffmpeg, Python 3 (`pip install pillow requests playwright && playwright install chromium`). A Groq API key is optional, for word timing. Sound design uses [Resolui motion-sound](https://github.com/Aymendjmax/Resol-ui-motion-sound-skill).
 
 ## Install
 Copy `skill/` into your agent's skills folder as `ui-motion-video`.

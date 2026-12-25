@@ -1,4 +1,6 @@
 # Deliver
-1. `python scripts/export.py video.html --out final.mp4 [--audio voice.mp3]`
-2. Apply `craft/review.md` and `craft/no-ai-checklist.md`: inspect a contact sheet of the whole final file, judged without sound.
-3. Deliver the MP4, the source and `project/`, and state what you could not check (such as audible sync).
+1. New video: `python scripts/export.py project/video.html --out final.mp4`
+   User footage: `python scripts/overlay.py in.mp4 project/video.html --out final.mp4` (keeps the original audio).
+2. Apply `craft/review.md` and `craft/no-ai-checklist.md` on a contact sheet of the whole file.
+3. Sound, if wanted: follow `craft/sound.md`.
+4. Deliver the MP4, the source and `project/`, and state what you could not check (such as audible sync).

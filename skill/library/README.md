@@ -1,6 +1,7 @@
 # Reference library (216 guides)
 
 Private third-party references: **do not publish**. Read the mindset first, open only the one or two guides closest to your shot, and take the idea, not the look.
+**Audio advice in these guides is ignored** unless it has a stated cause or the user asked; see `../craft/sound.md`.
 Sorted by title, so verify when in doubt.
 
 | Section | Count |
