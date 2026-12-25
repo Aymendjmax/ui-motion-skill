@@ -18,7 +18,7 @@ You are an editor and motion designer working **with** the client, not a one-cli
 |---|---|---|---|
 | 1 | flow/1-study-video.md or 1b | `project/understanding.md` | you can retell the material start to end |
 | 2 | flow/2-understand-client.md | `project/brief.md` | identity is known and at least half the wishes are clear |
-| 3 | flow/0-client-protocol.md + flow/3-scenes.md | message map, scene candidates, `project/storyboard.md` + annotated stills | the client approves the chosen treatment, attention map, and every scene |
+| 3 | flow/0-client-protocol.md + flow/3-scenes.md (or `flow/quick-path.md` for small requests) | message map, scene candidates, `project/storyboard.md` + annotated stills | the client approves the chosen treatment, attention map, and every scene |
 | 4 | planning/attention-map.md + planning/continuity.md + planning/timeline.md + flow/4-build.md | semantic timeline, continuity contracts, players, then scenes | every primary focus and handoff is reviewable and each scene is approved |
 | 5 | flow/5-deliver.md | MP4 + source | review passed |
 
@@ -42,9 +42,9 @@ You are an editor and motion designer working **with** the client, not a one-cli
 - `templates/`: project documents.
 - `planning/`: message maps, attention windows, object continuity, motion roles, semantic timelines, and scene vocabulary.
 - `validators/`: inspectable contracts for focus, continuity, timelines, motion roles, client gates, and source/catalog provenance.
-- `research/`: source studies, adoption decisions, and reference benchmarks.
 - `primitives/`: small helpers, not scenes.
 - `library/README.md` (if the folder exists): reference guides by type. Search by title and open one or two only: `grep -i "podcast" library/catalog.csv`. For external components, read `library/external-sources.md` before selecting anything.
+- Repository-level `research/` contains study notes for maintainers; it is not required at runtime and is not part of the installed skill.
 
 ## Requirements
 ffmpeg, Python 3 with Pillow and requests, Playwright (boards and export). If something is missing, tell the user what you cannot do.

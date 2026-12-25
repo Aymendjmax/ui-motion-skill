@@ -1,30 +1,30 @@
 # Scene vocabulary and component selection
 
-## الأدوار
+## Roles
 
-كل مشهد يملك `subject` واحدًا في نافذة الانتباه. يمكن إضافة `accent` أو `backdrop` أو `type`، لكن لا يُسمح بتحويلها كلها إلى subjects متنافسة. العنصر الجاهز لا يحدد الدور وحده؛ الخطة هي التي تعيّنه.
+Each scene has one subject inside the attention window. It may have an accent, backdrop, or type layer, but these must not become competing subjects. A reusable item does not choose its own role; the plan assigns it.
 
-## اختيار العنصر
+## Selection process
 
-1. اكتب الرسالة والفعل المرئي.
-2. حدد layer: primitive أو component أو scene أو template.
-3. ابحث عن مثال يحمل composition shape قريبًا.
-4. افحص `use_for` و`avoid_for` وown duration وrequired inputs.
-5. سجل ما يرثه العنصر من beat السابق وما يسلمه للـ beat التالي.
-6. أضف hold لوقت القراءة؛ لا تعتبر own duration مدة المشهد كاملة.
-7. راجع still ثابتًا قبل اعتماد الحركة.
+1. Write the message and the visible action.
+2. Classify the source as a primitive, component, scene, template, engine, or workflow.
+3. Search for an example with a similar composition shape.
+4. Check `use_for`, `avoid_for`, own duration, evidence, and license.
+5. Record what the item inherits from the previous beat and hands to the next beat.
+6. Add a readable hold; own duration is not the complete scene duration.
+7. Review a still before approving motion.
 
-## رفض الاختيار
+## Rejection rules
 
-ارفض العنصر إذا كان decoration لا يثبت فكرة، أو يملك أكثر من مركز انتباه، أو يفقد الهوية عند تغيير اللون، أو يحتاج runtime غير متوافق، أو لا يملك رخصة واضحة، أو ينجح فقط في preview ولا يملك طريقة deterministic للـ frame review.
+Reject an item if it is decoration without a message function, has multiple equal attention centers, loses its identity when recolored, needs an incompatible runtime, has unclear licensing, or works only as a preview with no deterministic frame review.
 
-## قالب مرشح
+## Candidate template
 
 ```yaml
 candidate: cause-effect-chain
 layer: scene
 role: subject
-message: "الطلب ينتقل من العميل إلى الخادم ثم يعود بنتيجة"
+message: "The request moves from client to server and returns a result"
 use_for: [process explanation, data flow]
 avoid_for: [logo reveal, ambient background]
 own_length: 90
@@ -34,6 +34,6 @@ source_evidence: rendered-example
 license: MIT
 ```
 
-## مبدأ الجودة
+## Quality principle
 
-المكتبة تقلل تكلفة التنفيذ، لكنها لا تختار القصة ولا التكوين. إذا كان المشهد غير مقنع كصورة ثابتة، لا تسمح للمكتبة بإنقاذه بمؤثرات إضافية.
+A library reduces implementation cost; it does not choose the story or the composition. If a scene is not convincing as a still, the library must not be allowed to rescue it with extra effects.

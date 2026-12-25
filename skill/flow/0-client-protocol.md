@@ -23,6 +23,10 @@ The AI chooses implementation details such as curve family, frame count, interpo
 
 Do not advance past a gate when a decision there would force expensive rework later.
 
+## Route selection
+
+Use `flow/quick-path.md` for one scene, a clip up to 15 seconds, a small revision, or an already approved visual direction. Use the full gates above for new identity work, multi-scene narratives, complex composites, external runtimes, or unproven path morphs. The quick path removes ceremony, not focus, deterministic rendering, QA, or client approval.
+
 ## Review language
 
 Accept plain feedback such as “too fast”, “too busy”, “the element has no weight”, “the eye does not know where to go”, “this does not explain the idea”, or “the transition feels pasted on”. Map each comment to scene, attention, continuity, timing, role, curve, source choice, evidence, or content before editing.

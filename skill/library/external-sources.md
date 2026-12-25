@@ -1,39 +1,39 @@
 # External source catalog
 
-هذا المرجع يشرح كيف يستفيد الـ AI من المستودعات الخارجية دون تحويل skill إلى جامع مكونات.
+This reference explains how the AI uses external repositories without turning the skill into a component dump.
 
-## طبقات المصدر
+## Source layers
 
-صنّف كل نتيجة قبل استعمالها: `primitive` لحركة منخفضة المستوى، `component` لعنصر قابل للتخصيص، `scene` لتكوين يحمل رسالة، `template` لبنية فيديو كاملة، `engine` لمحرك، و`workflow` لطريقة عمل agent. لا تستخدم template كأنه primitive، ولا تستخدم engine كأنه scene.
+Classify every result before using it: `primitive` for low-level motion, `component` for a reusable element, `scene` for a composition carrying a message, `template` for a complete video structure, `engine` for a runtime, and `workflow` for an agent method. Do not use a template as a primitive or an engine as a scene.
 
-## ترتيب البحث
+## Search order
 
-ابدأ من الفهرس أو catalog إن كان المصدر يملكه. في Remocn استخدم `Use for` و`Avoid for` وvibe وLength قبل فتح صفحة العنصر. في Remotion Bits ابحث بالنتيجة البصرية، ثم اقرأ example وmetadata وdependency graph. في Opus استخدم `roles`, `useFor`, `bestLength`, `formats`, `loopable`, `weight`, و`pairsWith`. إذا لم توجد metadata، اعتبر المصدر code-only ولا تقدمه كاختيار مؤكد.
+Start from a catalog when the source has one. For Remocn, use `Use for`, `Avoid for`, vibe, and length before opening an item. For Remotion Bits, search by visual outcome, then read the example, metadata, and dependency graph. For Opus, use roles, useFor, bestLength, formats, loopable, weight, and pairings. If metadata is absent, treat the source as code-only and do not present it as a confirmed selection.
 
-## قاعدة example-first
+## Example-first rule
 
-قبل كتابة primitive جديد، ابحث عن مثال كامل قريب من شكل المشهد. خذ منه composition shape والتوقيت والعلاقات، لا اللون أو الهوية أو النص. ارفض المثال إذا كان wall-clock CSS، أو يعتمد على `Math.random()`، أو لا يمكن seek إلى frame محدد، أو يملك license غير محسوم.
+Before writing a new primitive, find a complete example close to the intended composition. Take its composition shape, timing, and relationships—not its identity, colors, or copy. Reject the example if it uses wall-clock CSS, unseeded randomness, no frame seeking, or an unresolved license.
 
-## بطاقة المصدر الإلزامية
+## Required source card
 
-لكل عنصر مرشح سجّل: repository، URL، path، license، layer، category، roles، use_for، avoid_for، own duration، fps basis، timing model، inherited properties، formats، inputs، preview evidence، known risks، وQA checks. استخدم `research/catalog-schema.md` كمرجع الحقول.
+For every candidate record the repository, URL, path, license, layer, category, roles, use_for, avoid_for, own duration, fps basis, timing model, inherited properties, formats, inputs, preview evidence, known risks, and QA checks. The repository-level catalog schema is optional research documentation; the installed skill must remain usable without it.
 
-## قاعدة القرار
+## Decision rule
 
-لا يختار الـ AI عنصرًا لأن اسمه جذاب أو لأن preview جميل. يجب أن يجيب العنصر عن سؤالين: ما الرسالة التي يدفعها إلى الأمام؟ وما الذي سيسلمه بصريًا أو معنويًا إلى beat التالي؟ إذا لم توجد إجابة، يصنف العنصر كـ decoration ويُرفض في المشهد الأساسي.
+The AI must not choose an item because its name is attractive or its preview is polished. It must answer two questions: what message does this item advance, and what visual or semantic property does it hand to the next beat? If neither answer exists, classify it as decoration and reject it from the primary scene.
 
-## التوافق مع المحرك الحالي
+## Compatibility with the current engine
 
-المحرك الحالي frame-deterministic Canvas ويحتاج `render(frame)`. لذلك لا تُدخل React hooks أو wall-clock animations أو WebGL runtime أو stateful browser player مباشرة. اكتب adapter صغيرًا فقط إذا فشل benchmark محدد، وسجّل المصدر والرخصة واختبار frames قبل الدمج.
+The engine is a deterministic Canvas renderer using `render(frame)`. Do not import React hooks, wall-clock animation, uncontrolled WebGL runtime, or stateful browser players directly. Write a small adapter only after a specific benchmark fails, and record the source, license, and frame tests.
 
-## ترتيب المصادر الحالي
+## Current source priorities
 
-- Remocn/remocn: التخطيط، component selection، storyboard، visual review.
-- remotion-bits: searchable catalog، examples، dependencies، MCP/CLI pattern.
-- Opus Motion Library: scene vocabulary، roles، recipes، formats، props metadata.
-- Motion Canvas: hierarchy، scene graph، parent-child continuity.
-- flubber وsvg-path-properties: path geometry وmorph لاحقًا.
-- Remotion official skills: API correctness، rendering، markup.
-- React Bits وMagic UI: UI vocabulary فقط ما لم يثبت توافق runtime والترخيص.
+- Remocn/remocn: planning, component selection, storyboards, and visual review.
+- remotion-bits: searchable catalogs, examples, dependencies, and registry patterns.
+- Opus Motion Library: scene vocabulary, roles, recipes, formats, and prop metadata.
+- Motion Canvas: hierarchy, scene graph, and parent-child continuity.
+- flubber and svg-path-properties: path geometry and future morph work.
+- Official Remotion skills: API correctness, rendering, and markup.
+- React Bits and Magic UI: UI vocabulary only when runtime and file-level licensing are compatible.
 
-الدراسة التفصيلية والمصادر الأصلية موجودة خارج skill في `research/repository-studies-2026-12.md`.
+Repository studies are maintainer documentation, not runtime dependencies of the installed skill.

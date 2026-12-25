@@ -1,22 +1,22 @@
-# License and provenance register — المرحلة الأولى
+# License and provenance register
 
-| المصدر | رخصة المستودع | حالة file-level | ملاحظات |
+| Source | Repository license | File-level status | Notes |
 |---|---|---|---|
-| Remocn/remocn-collections | غير محسومة من القراءة الحالية | غير محسومة | بحث فقط؛ لا نسخ |
-| Remocn/remocn | MIT | تحتاج مراجعة عند نسخ ملف محدد | third-party/dependencies قد تفرض شروطًا إضافية |
-| av/remotion-bits | MIT | تبدو MIT؛ تحقق عند النسخ | package وdocs وregistry ضمن المستودع |
-| motion-canvas/motion-canvas | MIT | MIT | احتفظ بإشعار copyright إذا نُقل كود |
-| GovinduSasanka/opus-motion-library | MIT | mixed حسب `THIRD_PARTY_NOTICES.md` | بعض المواد CC BY/public domain ومصادر MIT |
-| reactvideoeditor/remotion-templates | MIT | README يذكر attribution مستحسن | قوالب مستقلة لكنها ليست معيار جودة |
-| motiondivision/motion | MIT | MIT | runtime web؛ لا يساوي deterministic video engine |
-| DavidHDev/react-bits | MIT + Commons Clause | mixed | third-party notices؛ لا تفترض permissive use لكل asset |
-| magicuidesign/magicui | MIT | تحقق عند الملف | UI-oriented |
-| remotion-dev/skills | لم يُحسم من README وحده | يجب التحقق | مصدر رسمي للممارسات وليس code library للمشاهد |
+| Remocn/remocn-collections | unresolved in the inspected snapshot | unresolved | Research only; do not copy |
+| Remocn/remocn | MIT | review the selected file | Third-party dependencies may add conditions |
+| av/remotion-bits | MIT | appears MIT; verify on copy | Package, docs, and registry are separate surfaces |
+| motion-canvas/motion-canvas | MIT | MIT | Keep copyright notice if code is transferred |
+| GovinduSasanka/opus-motion-library | MIT | mixed by THIRD_PARTY_NOTICES.md | Some material is CC BY or public domain |
+| reactvideoeditor/remotion-templates | MIT | attribution recommended in README | Templates are not quality benchmarks |
+| motiondivision/motion | MIT | MIT | Web runtime; not a deterministic video engine |
+| DavidHDev/react-bits | MIT + Commons Clause | mixed | Check third-party notices per asset |
+| magicuidesign/magicui | MIT | verify per file | UI-oriented |
+| remotion-dev/skills | not decided from README alone | verify before copying | Official practices, not a scene library |
 
-## قواعد التعامل
+## Rules
 
-1. لا نسخ كود إلى `/home/ubuntu/ui-motion-skill-upgraded/` حتى يكون `license` و`path` و`notice` معروفين.
-2. لا يكفي أن يكون المستودع MIT إذا كان الملف يذكر اقتباسًا من مصدر ثالث.
-3. docs/prompts/lessons قد تحمل حقوقًا مختلفة عن الكود؛ نعيد صياغة المعرفة ولا ننسخ نصوصًا طويلة.
-4. عند كتابة adapter مستوحى من فكرة، نسجل المصدر ونكتب implementation مستقلًا deterministic.
-5. عند الشك، يبقى المصدر في `research/` كمرجع، ولا يدخل `primitives/`.
+1. Do not copy code until the license, path, and notices are known.
+2. MIT at repository level is not enough when the selected file credits another source.
+3. Docs, prompts, and lessons may have different rights from code; restate knowledge rather than copying long passages.
+4. When writing an adapter inspired by an idea, record the source and write an independent deterministic implementation.
+5. When in doubt, keep the source in repository-level research and do not move it into `primitives/`.

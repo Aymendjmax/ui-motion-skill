@@ -1,18 +1,18 @@
 # Path motion and semantic morph
 
-## فرّق بين ثلاثة أشياء
+## Three different operations
 
-- **Stroke draw:** كشف مسار واحد على امتداد طوله.
-- **Path follow:** تحريك عنصر على نقطة وتماس مسار.
-- **Semantic morph:** تغيير شكل لهوية جديدة مع الحفاظ على continuity.
+- **Stroke draw:** reveal one path along its length.
+- **Path follow:** move an object along a path and its tangent.
+- **Semantic morph:** change a shape into a new identity while preserving continuity.
 
-لا تسمِّ scale+fade بين شكلين morphًا حقيقيًا. المورف الدلالي يحتاج تمثيلًا مشتركًا، تطبيعًا للحجم والاتجاه، معالجة winding والـ holes، ومحاذاة نقطة البداية أو phase.
+Do not call scale plus fade a real morph. A semantic morph needs a shared representation, normalized scale and orientation, winding and hole handling, and start-point or phase alignment.
 
-## مصدران مرجعيان
+## Reference sources
 
-`svg-path-properties` مرجع لقياس طول المسار، النقطة عند طول معين، tangent، وتقسيم الأجزاء في Canvas/Node. `flubber` مرجع لخوارزمية best-guess بين rings/paths، ولحالات one-to-many وmany-to-one. كلاهما MIT، لكن أي adapter يجب أن يحتفظ بملحوظات المصدر والـ credits المطلوبة.
+`svg-path-properties` is a reference for path length, point-at-length, tangent, and part measurement in Canvas or Node. `flubber` is a reference for best-guess interpolation between rings and paths, including one-to-many and many-to-one cases. Both are MIT, but every adapter must keep source and credit notes.
 
-## عقدة morph
+## Morph contract
 
 ```yaml
 role: transformation
@@ -34,10 +34,10 @@ handoff:
   inherited: [center, color]
 ```
 
-## قواعد التنفيذ
+## Implementation rules
 
-استعمل `clamp`، واجعل interpolation تابعًا للإطار، لا لساعة المتصفح. لا تبدأ action داخل الشكل الجديد قبل أن يستقر silhouette، ولا تترك الشكل القديم يختفي قبل أن يكون الجديد قابلًا للقراءة. اختبر frame البداية، منتصف التحول، frame الاستقرار، وframe handoff.
+Use clamped, frame-based interpolation rather than browser time. Do not start an action inside the new shape until its silhouette has settled, and do not remove the old shape before the new one is readable. Test the start frame, midpoint, settled frame, and handoff frame.
 
-## رفض المورف
+## Rejection rule
 
-إذا لم يكن الشكلان مرتبطين دلاليًا، استخدم انتقالًا صريحًا أو cut. لا تستخدم morph لإخفاء ضعف اختيار المشهد.
+If the shapes are not semantically related, use an explicit transition or cut. Do not use morph to hide a weak scene choice.
