@@ -1,0 +1,37 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استخراج توقيت الكلمات</title>
+<style>body{font-family:system-ui;background:#111;color:#eee;margin:auto;max-width:600px;padding:16px;line-height:1.8}input,button,textarea{width:100%;box-sizing:border-box;padding:8px;margin:6px 0}textarea{height:220px;direction:ltr}</style>
+<h1>توقيت الكلمات</h1>
+<p>مفتاح Groq يُستعمل من متصفحك مباشرة إلى api.groq.com، ولا تحفظه هذه الصفحة.</p>
+<input id="key" type="password" placeholder="Groq API key" autocomplete="off">
+<input id="file" type="file" accept="audio/*,video/*">
+<button id="go">استخرج</button><p id="st"></p><textarea id="out" readonly></textarea><a id="dl" download="words.json" hidden>⬇ تنزيل words.json</a>
+<script>
+async function toWav(f) {                       // 16 kHz mono keeps uploads small
+  const ac = new AudioContext(), src = await ac.decodeAudioData(await f.arrayBuffer()); ac.close();
+  const off = new OfflineAudioContext(1, Math.ceil(src.duration * 16000), 16000), n = off.createBufferSource();
+  n.buffer = src; n.connect(off.destination); n.start();
+  const d = (await off.startRendering()).getChannelData(0), v = new DataView(new ArrayBuffer(44 + d.length * 2));
+  const str = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  str(0, 'RIFF'); v.setUint32(4, 36 + d.length * 2, true); str(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); str(36, 'data'); v.setUint32(40, d.length * 2, true);
+  d.forEach((s, i) => v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, s)) * 32767, true));
+  return new Blob([v], { type: 'audio/wav' });
+}
+go.onclick = async () => {
+  try {
+    if (!key.value || !file.files[0]) throw new Error('أدخل المفتاح واختر الملف');
+    st.textContent = 'أجهّز الصوت…';
+    const wav = await toWav(file.files[0]);
+    if (wav.size > 25e6) throw new Error('الصوت أطول من الحد (نحو 13 دقيقة). قسّم الملف.');
+    const body = new FormData();
+    body.append('file', wav, 'audio.wav'); body.append('model', 'whisper-large-v3');
+    body.append('response_format', 'verbose_json'); body.append('timestamp_granularities[]', 'word');
+    st.textContent = 'أفرّغ…';
+    const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', { method: 'POST', headers: { Authorization: 'Bearer ' + key.value }, body });
+    if (!r.ok) throw new Error('خطأ ' + r.status);
+    out.value = JSON.stringify(await r.json(), null, 1);
+    dl.href = URL.createObjectURL(new Blob([out.value], { type: 'application/json' })); dl.hidden = false; st.textContent = 'تم';
+  } catch (e) { st.textContent = e.message; }
+};
+</script></html>

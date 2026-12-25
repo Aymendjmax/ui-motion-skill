@@ -1,26 +1,30 @@
-# UI Motion Skill — الخطة
+# UI Motion Video Skill
 
-**الهدف:** سكيل يحوّل طلب المستخدم إلى إعلان أو فيديو شورت مصنوع برمجياً، ولا يبان أنه من صنع AI، بل من خبرة.
+An agent skill that works like a motion editor: it studies your footage or idea, agrees on every scene with you using annotated stills, then builds the video in code, scene by scene.
 
-**نقطة البداية:** المستودع الخاص [`Aymendjmax/hazzo-motion-lab`](https://github.com/Aymendjmax/hazzo-motion-lab) (إعلان مرجعي 40.3 ث، تقليد برمجي له، ودروس حركة) + ملف توقيت الكلمات (Groq).
+**Start here:** [`skill/SKILL.md`](skill/SKILL.md)
 
-## المراحل
-1. **خريطة الصوت والحركة:** متى يبدأ كل مشهد ونص مقارنة بكلمته، مقاسة بالفريم.
-2. **قاموس الحركة:** الانتقالات (المتداخلة ذات الفريمات المتقطعة وغيرها)، بناء المشاهد، منحنيات الحركة والسرعة، الخلفيات، الطبقات، العناصر، الكاميرا، النص والخط، دخول وخروج النص، تحوّل العناصر. لكل تقنية: متى تُستعمل، مدتها، منحناها، كودها.
-3. **قائمة «لا يبان AI»:** أخطاء ممنوعة وفحوص إلزامية.
-4. **الاختبار:** إعلان لمنتج مختلف تماماً يثبت أن القواعد عامة.
-5. **التوسيع:** دراسة مستودعات ومراجع أخرى.
-6. **التغليف:** SKILL.md يبدأ بفهم طلب المستخدم، ثم النص الصوتي وتوقيته، ثم المشاهد، ثم الفحص والتصدير.
+```
+skill/
+  SKILL.md      router and rules
+  flow/         intake → client → storyboard → build → delivery
+  mindset/      how an editor thinks
+  craft/        motion, transitions, scenes, text, quality
+  scripts/      contact sheets, motion analysis, word timing, boards, export
+  web/          transcription page, option picker, scene player
+  templates/    project documents
+  primitives/   small helper functions
+  library/      private references (not for publishing)
+```
 
-## قواعد ثابتة
-- نستخلص المبادئ، ولا ندخل أصول أو فيديو المرجع في السكيل العام.
-- كل رقم يُوسم: «مقاس» أو «من كود التقليد» أو «استنتاج».
-- لا تُحفظ مفاتيح أو توكنات في المستودع.
+## Requirements
+ffmpeg, Python 3 (`pip install pillow requests playwright && playwright install chromium`). A Groq API key is optional, for word timing.
 
-> الخطة **قابلة للتوسّع**: نضيف مراحل ومصادر وتقنيات كلما ظهرت.
+## Install
+Copy `skill/` into your agent's skills folder as `ui-motion-video`.
 
-## السكيل
-المسودة الأولى في مجلد [`skill/`](skill/SKILL.md).
+---
+**بالعربية:** سكيل يعمل كممنتج موشن: يدرس مادتك، يتفق معك على كل مشهد بصور مشروحة، ثم ينفذه بالكود مشهدًا مشهدًا. ابدأ من `skill/SKILL.md`.
 
-## المكتبة
-دُمجت مكتبة المهارات في [`skill/library/`](skill/library/README.md) (خاصة، لا تُنشر).
+## Before going public
+`skill/library/` holds third-party material, and it stays in Git history even if deleted. Never flip this repository to public. Run `./make_public.sh ../public-copy` and publish that new folder.

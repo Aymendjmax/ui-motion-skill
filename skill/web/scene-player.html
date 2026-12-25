@@ -1,0 +1,19 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مشغل المشهد</title>
+<style>body{font-family:system-ui;background:#111;color:#eee;margin:auto;max-width:900px;padding:12px}canvas,input{width:100%;direction:ltr}button{padding:6px 18px}</style>
+<canvas id="c" width="1280" height="720"></canvas><input id="s" type="range" min="0" value="0"><button id="b">▶</button> <span id="l"></span>
+<script>
+// Contract used by scripts/export.py: window.FPS, window.TOTAL, window.render(frame)
+window.FPS = 30; window.TOTAL = 90;
+const x = c.getContext('2d');
+window.render = f => {            // replace with the scene; must depend on f only
+  x.fillStyle = '#eee'; x.fillRect(0, 0, c.width, c.height);
+  x.fillStyle = '#222'; x.font = '600 48px system-ui'; x.textAlign = 'center'; x.fillText('frame ' + Math.round(f), 640, 360);
+};
+let f = 0, on = false, last;
+const show = () => { render(f); s.value = f; l.textContent = 'f' + Math.floor(f); };
+s.max = TOTAL - 1; s.oninput = () => { f = +s.value; show(); };
+b.onclick = () => { on = !on; b.textContent = on ? '❚❚' : '▶'; };
+requestAnimationFrame(function loop(t) { if (on) { f = (f + (t - (last || t)) / 1000 * FPS) % TOTAL; show(); } last = t; requestAnimationFrame(loop); });
+show();
+</script></html>
