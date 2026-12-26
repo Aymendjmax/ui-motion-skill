@@ -7,3 +7,5 @@ __pycache__/
 .ui-motion/
 ui-motion-cache/
 *.lock
+
+output/

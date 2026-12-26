@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>UI Motion Text Preset Demonstration</title>
+  <style>html,body{margin:0;background:#080b12;color:#eef3fa;font-family:Inter,system-ui,sans-serif}body{display:grid;place-items:center;min-height:100vh}canvas{display:block;max-width:100vw;max-height:100vh}</style>
+</head>
+<body>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { drawTextMotion, TEXT_MOTION_PRESETS } from '../skill/primitives/text-motion.js';
+
+window.FPS = 30;
+const names = Object.keys(TEXT_MOTION_PRESETS);
+const segmentFrames = 72;
+const transitionFrames = 12;
+window.TOTAL = names.length * segmentFrames;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const W = canvas.width, H = canvas.height;
+const sample = 'Make ideas move';
+
+function clamp(n, a = 0, b = 1) { return Math.max(a, Math.min(b, n)); }
+function ease(n) { n = clamp(n); return 1 - (1 - n) ** 3; }
+function rgba(hex, alpha) {
+  const value = hex.replace('#', '');
+  const r = parseInt(value.slice(0, 2), 16), g = parseInt(value.slice(2, 4), 16), b = parseInt(value.slice(4, 6), 16);
+  return `rgba(${r},${g},${b},${alpha})`;
+}
+function drawBackground(frame) {
+  const gradient = ctx.createLinearGradient(0, 0, W, H);
+  gradient.addColorStop(0, '#0a101d'); gradient.addColorStop(.55, '#0b1220'); gradient.addColorStop(1, '#111a2a');
+  ctx.fillStyle = gradient; ctx.fillRect(0, 0, W, H);
+  const glow = ctx.createRadialGradient(W * .5, H * .54, 20, W * .5, H * .54, 420);
+  glow.addColorStop(0, 'rgba(93,145,235,.16)'); glow.addColorStop(1, 'rgba(93,145,235,0)');
+  ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(140,180,255,.07)'; ctx.lineWidth = 1;
+  for (let x = 40; x < W; x += 80) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+  for (let y = 40; y < H; y += 80) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+}
+function drawText(text, x, y, size, color, alpha = 1, weight = 500) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.font = `${weight} ${size}px Inter,system-ui,sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y); ctx.restore();
+}
+function drawScene(frame, index, alpha, sceneFrame) {
+  const name = names[index]; const spec = TEXT_MOTION_PRESETS[name];
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.fillStyle = '#8ab4ff'; ctx.font = '600 16px Inter,system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('TEXT MOTION PRESET LIBRARY  /  DETERMINISTIC CANVAS', W / 2, 62);
+  ctx.fillStyle = '#eef3fa'; ctx.font = '700 38px Inter,system-ui,sans-serif'; ctx.fillText(spec.label, W / 2, 116);
+  ctx.fillStyle = '#9aa7b8'; ctx.font = '500 17px Inter,system-ui,sans-serif'; ctx.fillText(`${name}  ·  role: ${spec.role}  ·  granularity: ${spec.granularity}`, W / 2, 153);
+  ctx.restore();
+
+  ctx.save();
+  ctx.fillStyle = '#eef3fa';
+  ctx.font = '600 64px Inter,system-ui,sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.globalAlpha = alpha;
+  drawTextMotion(ctx, { preset: name, text: sample, frame: sceneFrame, start: 8, duration: 26, stagger: 4, x: W / 2, y: H / 2 + 25 });
+  ctx.restore();
+}
+function drawFooter(frame) {
+  const i = Math.floor(frame / segmentFrames);
+  const local = frame % segmentFrames;
+  ctx.fillStyle = 'rgba(255,255,255,.12)'; ctx.fillRect(160, H - 88, W - 320, 2);
+  ctx.fillStyle = '#8ab4ff'; ctx.fillRect(160, H - 88, (W - 320) * ((frame + 1) / window.TOTAL), 2);
+  names.forEach((_, dot) => {
+    const x = 160 + (W - 320) * (dot / Math.max(1, names.length - 1));
+    ctx.beginPath(); ctx.arc(x, H - 88, dot === i ? 6 : 3, 0, Math.PI * 2); ctx.fillStyle = dot === i ? '#8ab4ff' : '#52627b'; ctx.fill();
+  });
+  drawText(`${String(i + 1).padStart(2, '0')} / ${String(names.length).padStart(2, '0')}`, 92, H - 86, 15, '#9aa7b8', 1, 600);
+  drawText('Each preset is rendered from an explicit frame function', W / 2, H - 42, 14, '#718097');
+  return local;
+}
+window.render = frame => {
+  frame = Math.max(0, Math.min(window.TOTAL - 1, Math.floor(frame)));
+  drawBackground(frame);
+  const index = Math.floor(frame / segmentFrames);
+  const local = frame % segmentFrames;
+  const inTransition = local >= segmentFrames - transitionFrames && index < names.length - 1;
+  if (inTransition) {
+    const t = ease((local - (segmentFrames - transitionFrames)) / transitionFrames);
+    drawScene(frame, index, 1 - t, local);
+    drawScene(frame, index + 1, t, 0);
+  } else {
+    drawScene(frame, index, 1, local);
+  }
+  drawFooter(frame);
+};
+window.render(0);
+</script>
+</body>
+</html>
